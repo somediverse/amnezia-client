@@ -43,7 +43,8 @@
 - 7 (2026-12-10): manual-relay-block.sh: валидации (пусто/мismatch/IP/домен), успех с 2 upstream, идемпотентный повтор, занятый порт → exit 1 | check: sudo bash /tmp/mb-ok.sh + ss-конфликт | result: pass
 - 8 (2026-12-10): созданы ANALYSIS.ru.md, ARCHITECTURE.ru.md, README.ru.md, TEST-REPORT.ru.md; uninstall оставил систему чистой, /etc/hosts очищен | check: nft list tables; git status | result: pass — только relay/ в git
 - 9 (2026-12-10): коммит и пуш в ветку сессии | check: git push origin arena/db6c995f-amnezia-client | result: pass — 71ced81, новая ветка на origin
-- 10 (2026-12-10T~17:00Z): пользователь подтвердил предварительно: relay работает для одного upstream; запрошен файл состояния и правила | check: test -f AGENT_STATE.md | result: pass — файл создан, T8 DONE
+- 10 (2026-12-10T~17:00Z): пользователь подтвердил предварительно: relay работает для одного upstream; запрошен файл состояния и правила | check: test -f AGENT_STATE.md && grep -c "^# " | result: pass — файл создан (7 секций), T8 DONE
+- 11 (2026-12-10T~17:05Z): push отклонён (non-fast-forward): локальная ветка была разделена с origin (relay/ — untracked, 71ced81 только на origin) | check: git rebase origin/arena/db6c995f-amnezia-client && git push | result: pass — история 7b73625→71ced81→311b725, relay/ идентичен origin, exe-биты 755 сохранены
 
 # Next
 T9 — ждать от пользователя полный обзор relay bash-кода с дополнениями; по получении: сверить со списком задач, внести минимальные изменения в relay/amnezia-relay.sh, прогнать verify T9 (bash -n, shellcheck, netns-тест), обновить этот файл.
