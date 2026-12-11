@@ -1,195 +1,5 @@
 [
   {
-    "hostname": "1.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.ip6.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "10.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "100.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "100.51.198.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "101.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "102.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "103.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "104.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "105.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "106.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "107.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "108.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "109.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "110.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "111.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "112.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "113.0.203.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "113.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "114.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "115.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "116.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "117.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "118.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "119.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "120.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "121.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "122.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "123.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "124.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "125.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "126.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "127.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "127.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "16.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "168.192.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "17.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "18.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "19.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "1917live.red",
     "ips": [
       "185.79.236.160",
@@ -212,11 +22,6 @@
     "ip": "90.156.232.38"
   },
   {
-    "hostname": "1l-hit.vkplay.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "1prime.ru",
     "ips": [
       "194.190.139.16"
@@ -224,83 +29,11 @@
     "ip": "194.190.139.16"
   },
   {
-    "hostname": "2.0.192.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "20.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "21-school.ru",
-    "ips": [
-      "91.221.165.183"
-    ],
-    "ip": "91.221.165.183"
-  },
-  {
-    "hostname": "21.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "22.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "23.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "24.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "24h.tv",
     "ips": [
       "178.248.235.155"
     ],
     "ip": "178.248.235.155"
-  },
-  {
-    "hostname": "25.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "254.169.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "255.255.255.255.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "26.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "27.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "28.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "29.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "2gis.ae",
@@ -338,22 +71,6 @@
     "ip": "91.236.51.50"
   },
   {
-    "hostname": "2gis.com.cy",
-    "ips": [
-      "185.140.12.215",
-      "213.183.59.54"
-    ],
-    "ip": "185.140.12.215"
-  },
-  {
-    "hostname": "2gis.cz",
-    "ips": [
-      "185.140.12.215",
-      "213.183.59.54"
-    ],
-    "ip": "185.140.12.215"
-  },
-  {
     "hostname": "2gis.ge",
     "ips": [
       "91.236.51.50"
@@ -379,15 +96,9 @@
   {
     "hostname": "2gis.ru",
     "ips": [
-      "91.236.51.50",
-      "95.129.232.210"
+      "91.236.51.50"
     ],
     "ip": "91.236.51.50"
-  },
-  {
-    "hostname": "2gis.tech",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "2gis.tj",
@@ -411,28 +122,11 @@
     "ip": "178.130.128.47"
   },
   {
-    "hostname": "30.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "31.172.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "3dnews.ru",
     "ips": [
       "185.65.149.96"
     ],
     "ip": "185.65.149.96"
-  },
-  {
-    "hostname": "3ebra.net",
-    "ips": [
-      "212.109.222.250"
-    ],
-    "ip": "212.109.222.250"
   },
   {
     "hostname": "4c.ru",
@@ -442,70 +136,11 @@
     "ip": "178.130.128.40"
   },
   {
-    "hostname": "4epenaxa.com",
-    "ips": [
-      "185.114.247.43"
-    ],
-    "ip": "185.114.247.43"
-  },
-  {
-    "hostname": "5ka.ru",
-    "ips": [
-      "91.221.164.42"
-    ],
-    "ip": "91.221.164.42"
-  },
-  {
     "hostname": "5post.market",
     "ips": [
       "193.232.108.210"
     ],
     "ip": "193.232.108.210"
-  },
-  {
-    "hostname": "64.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "65.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "66.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "67.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "68.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "69.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "70.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "71.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "72.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "72.ru",
@@ -515,161 +150,6 @@
     "ip": "195.19.220.27"
   },
   {
-    "hostname": "73.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "74.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "75.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "76.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "77.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "78.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "79.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "8.b.d.0.1.0.0.2.ip6.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "8.e.f.ip6.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "80.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "81.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "82.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "83.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "84.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "85.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "86.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "87.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "88.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "89.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "9.e.f.ip6.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "90.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "91.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "92.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "93.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "94.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "95.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "96.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "97.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "98.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "99.100.in-addr.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "a.e.f.ip6.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "a.mts.ru",
     "ips": [
       "213.87.47.6"
@@ -677,32 +157,11 @@
     "ip": "213.87.47.6"
   },
   {
-    "hostname": "abonementx5.ru",
-    "ips": [
-      "158.160.251.118"
-    ],
-    "ip": "158.160.251.118"
-  },
-  {
     "hostname": "abr.ru",
     "ips": [
       "194.226.55.16"
     ],
     "ip": "194.226.55.16"
-  },
-  {
-    "hostname": "absolutbank.ru",
-    "ips": [
-      "194.190.0.220"
-    ],
-    "ip": "194.190.0.220"
-  },
-  {
-    "hostname": "accesspoint.uz",
-    "ips": [
-      "45.138.159.4"
-    ],
-    "ip": "45.138.159.4"
   },
   {
     "hostname": "acmvid.com",
@@ -717,7 +176,6 @@
     "hostname": "activate.activation-v2.kaspersky.com",
     "ips": [
       "77.74.182.140",
-      "80.239.154.151",
       "93.159.229.150"
     ],
     "ip": "77.74.182.140"
@@ -726,7 +184,6 @@
     "hostname": "activation-v2.geo.kaspersky.com",
     "ips": [
       "77.74.182.140",
-      "80.239.154.151",
       "93.159.229.150"
     ],
     "ip": "77.74.182.140"
@@ -735,7 +192,6 @@
     "hostname": "activation-v2.kaspersky.com",
     "ips": [
       "77.74.182.140",
-      "80.239.154.151",
       "93.159.229.150"
     ],
     "ip": "77.74.182.140"
@@ -747,14 +203,6 @@
       "89.191.237.193"
     ],
     "ip": "185.79.236.175"
-  },
-  {
-    "hostname": "ad-cdek.ru",
-    "ips": [
-      "109.70.26.37",
-      "194.85.61.76"
-    ],
-    "ip": "109.70.26.37"
   },
   {
     "hostname": "ad.adriver.ru",
@@ -779,30 +227,11 @@
     "ip": "155.212.203.195"
   },
   {
-    "hostname": "ad.ozone.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "ad4.mail.ru",
     "ips": [
       "155.212.203.195"
     ],
     "ip": "155.212.203.195"
-  },
-  {
-    "hostname": "adblogger.vk.com",
-    "ips": [
-      "95.163.61.52"
-    ],
-    "ip": "95.163.61.52"
-  },
-  {
-    "hostname": "adblogger.vk.ru",
-    "ips": [
-      "95.163.61.52"
-    ],
-    "ip": "95.163.61.52"
   },
   {
     "hostname": "adfox.ru",
@@ -826,11 +255,6 @@
     "ip": "87.250.250.145"
   },
   {
-    "hostname": "admetrica.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "adriver.ru",
     "ips": [
       "195.209.109.60"
@@ -843,13 +267,6 @@
       "185.62.202.4"
     ],
     "ip": "185.62.202.4"
-  },
-  {
-    "hostname": "ads-integration.rustore.ru",
-    "ips": [
-      "95.163.61.56"
-    ],
-    "ip": "95.163.61.56"
   },
   {
     "hostname": "ads-media.wildberries.ru",
@@ -866,23 +283,11 @@
     "ip": "77.88.21.179"
   },
   {
-    "hostname": "ads.dahlmessenger.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "ads.icq.com",
     "ips": [
       "155.212.203.195"
     ],
     "ip": "155.212.203.195"
-  },
-  {
-    "hostname": "ads.rustore.ru",
-    "ips": [
-      "95.163.61.56"
-    ],
-    "ip": "95.163.61.56"
   },
   {
     "hostname": "ads.sber.ru",
@@ -892,28 +297,20 @@
     "ip": "185.163.159.102"
   },
   {
-    "hostname": "ads.viqeo.tv",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "ads.vk.com",
     "ips": [
-      "89.221.236.19"
+      "89.221.236.19",
+      "5.61.21.185"
     ],
     "ip": "89.221.236.19"
   },
   {
     "hostname": "ads.vk.ru",
     "ips": [
-      "89.221.236.19"
+      "89.221.236.19",
+      "5.61.21.185"
     ],
     "ip": "89.221.236.19"
-  },
-  {
-    "hostname": "ads.wildberries.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "ads.x5.ru",
@@ -928,14 +325,6 @@
       "91.206.100.31"
     ],
     "ip": "91.206.100.31"
-  },
-  {
-    "hostname": "ads.yandex",
-    "ips": [
-      "199.60.103.136",
-      "199.60.103.36"
-    ],
-    "ip": "199.60.103.136"
   },
   {
     "hostname": "ads.yandex.com",
@@ -953,8 +342,10 @@
   },
   {
     "hostname": "ads.yango.com",
-    "ips": [],
-    "ip": ""
+    "ips": [
+      "5.45.196.39"
+    ],
+    "ip": "5.45.196.39"
   },
   {
     "hostname": "adsadvisor.io",
@@ -962,23 +353,6 @@
       "45.66.98.33"
     ],
     "ip": "45.66.98.33"
-  },
-  {
-    "hostname": "adsapp.dahlmessenger.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "adsapp.stage.telega.info",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "adsapp.telega.info",
-    "ips": [
-      "178.154.214.121"
-    ],
-    "ip": "178.154.214.121"
   },
   {
     "hostname": "adsdk.yandex.ru",
@@ -994,13 +368,6 @@
       "185.73.195.108"
     ],
     "ip": "185.73.194.77"
-  },
-  {
-    "hostname": "adv.rustore.ru",
-    "ips": [
-      "95.163.61.56"
-    ],
-    "ip": "95.163.61.56"
   },
   {
     "hostname": "adv.vk.com",
@@ -1041,11 +408,6 @@
     "ip": "213.180.204.50"
   },
   {
-    "hostname": "advert-api-sandbox.wb.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "advert-api-sandbox.wildberries.ru",
     "ips": [
       "194.1.214.253"
@@ -1053,21 +415,11 @@
     "ip": "194.1.214.253"
   },
   {
-    "hostname": "advert-api.wb.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "advert-api.wildberries.ru",
     "ips": [
       "194.1.214.253"
     ],
     "ip": "194.1.214.253"
-  },
-  {
-    "hostname": "advert-media-api.wb.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "advert-media-api.wildberries.ru",
@@ -1087,20 +439,6 @@
       "93.186.225.194"
     ],
     "ip": "87.240.129.133"
-  },
-  {
-    "hostname": "adygeya.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "adygtelecom.com",
-    "ips": [
-      "195.24.68.4"
-    ],
-    "ip": "195.24.68.4"
   },
   {
     "hostname": "afisha.ru",
@@ -1135,20 +473,6 @@
     "ip": "185.79.236.160"
   },
   {
-    "hostname": "ai-bank.ru",
-    "ips": [
-      "5.188.29.95"
-    ],
-    "ip": "5.188.29.95"
-  },
-  {
-    "hostname": "aiesa.ru",
-    "ips": [
-      "5.35.120.192"
-    ],
-    "ip": "5.35.120.192"
-  },
-  {
     "hostname": "akbars.ru",
     "ips": [
       "217.198.15.72"
@@ -1165,10 +489,9 @@
   {
     "hostname": "akibank.ru",
     "ips": [
-      "109.232.248.29",
       "217.23.180.86"
     ],
-    "ip": "109.232.248.29"
+    "ip": "217.23.180.86"
   },
   {
     "hostname": "albank.ru",
@@ -1176,13 +499,6 @@
       "37.18.95.14"
     ],
     "ip": "37.18.95.14"
-  },
-  {
-    "hostname": "alefbank.com",
-    "ips": [
-      "87.236.16.238"
-    ],
-    "ip": "87.236.16.238"
   },
   {
     "hostname": "alfa.me",
@@ -1218,11 +534,6 @@
       "178.248.235.86"
     ],
     "ip": "178.248.235.86"
-  },
-  {
-    "hostname": "alice.yandex.net",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "alice.yandex.ru",
@@ -1281,13 +592,6 @@
     "ip": "176.118.30.156"
   },
   {
-    "hostname": "amt-insurance.com",
-    "ips": [
-      "188.225.28.201"
-    ],
-    "ip": "188.225.28.201"
-  },
-  {
     "hostname": "amur.ru",
     "ips": [
       "212.122.0.70"
@@ -1321,17 +625,11 @@
     "ip": "185.73.194.77"
   },
   {
-    "hostname": "analytics-stage.wildberries.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "analytics.mobile.yandex.net",
     "ips": [
-      "141.8.134.77",
       "213.180.193.226"
     ],
-    "ip": "141.8.134.77"
+    "ip": "213.180.193.226"
   },
   {
     "hostname": "analytics.vk.com",
@@ -1367,88 +665,6 @@
     "ip": "213.184.155.75"
   },
   {
-    "hostname": "ankb.ru",
-    "ips": [
-      "190.115.31.252"
-    ],
-    "ip": "190.115.31.252"
-  },
-  {
-    "hostname": "antiphishing.nl",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "antiphishing.ru",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "aodahl.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "api-eu.carrotquest.app",
-    "ips": [
-      "54.246.92.151"
-    ],
-    "ip": "54.246.92.151"
-  },
-  {
-    "hostname": "api-js.mindbox.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "api-ru.carrotquest.app",
-    "ips": [
-      "82.202.218.100",
-      "95.213.158.106",
-      "95.213.158.107"
-    ],
-    "ip": "82.202.218.100"
-  },
-  {
-    "hostname": "api-ru.carrotquest.io",
-    "ips": [
-      "82.202.218.100",
-      "95.213.158.109",
-      "95.213.158.110"
-    ],
-    "ip": "82.202.218.100"
-  },
-  {
-    "hostname": "api-ru.mindbox.cloud",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "api-secure.carrotquest.app",
-    "ips": [
-      "185.178.208.123"
-    ],
-    "ip": "185.178.208.123"
-  },
-  {
-    "hostname": "api-secure.carrottrack.app",
-    "ips": [
-      "185.178.208.87"
-    ],
-    "ip": "185.178.208.87"
-  },
-  {
-    "hostname": "api-staging.mindbox.ru",
-    "ips": [
-      "178.154.202.14"
-    ],
-    "ip": "178.154.202.14"
-  },
-  {
     "hostname": "api.acquisition-gwe.plus.kinopoisk.ru",
     "ips": [
       "5.45.196.40"
@@ -1456,60 +672,11 @@
     "ip": "5.45.196.40"
   },
   {
-    "hostname": "api.carrotquest.app",
-    "ips": [
-      "82.202.218.100",
-      "95.213.158.106",
-      "95.213.158.107"
-    ],
-    "ip": "82.202.218.100"
-  },
-  {
-    "hostname": "api.carrotquest.io",
-    "ips": [
-      "82.202.218.100",
-      "95.213.158.106",
-      "95.213.158.107"
-    ],
-    "ip": "82.202.218.100"
-  },
-  {
-    "hostname": "api.carrottrack.app",
-    "ips": [
-      "82.202.218.100",
-      "95.213.158.106",
-      "95.213.158.107"
-    ],
-    "ip": "82.202.218.100"
-  },
-  {
     "hostname": "api.events.plus.yandex.net",
     "ips": [
       "87.250.254.191"
     ],
     "ip": "87.250.254.191"
-  },
-  {
-    "hostname": "api.mindbox.cloud",
-    "ips": [
-      "23.19.10.46",
-      "23.19.194.158"
-    ],
-    "ip": "23.19.10.46"
-  },
-  {
-    "hostname": "api.mindbox.ru",
-    "ips": [
-      "84.252.130.113"
-    ],
-    "ip": "84.252.130.113"
-  },
-  {
-    "hostname": "apiauto.ru",
-    "ips": [
-      "51.250.126.110"
-    ],
-    "ip": "51.250.126.110"
   },
   {
     "hostname": "apiok.ru",
@@ -1520,13 +687,6 @@
     "ip": "185.16.148.105"
   },
   {
-    "hostname": "apkbank.ru",
-    "ips": [
-      "37.228.112.243"
-    ],
-    "ip": "37.228.112.243"
-  },
-  {
     "hostname": "appmetrica.yandex.com",
     "ips": [
       "93.158.134.167"
@@ -1534,21 +694,11 @@
     "ip": "93.158.134.167"
   },
   {
-    "hostname": "appmetrica.yandex.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "appmetrica.yandex.ru",
     "ips": [
       "93.158.134.167"
     ],
     "ip": "93.158.134.167"
-  },
-  {
-    "hostname": "appmetrica.yango.com",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "appsmail.ru",
@@ -1562,23 +712,10 @@
     "ips": [
       "217.20.147.7",
       "217.20.155.82",
-      "217.20.156.72"
+      "217.20.156.72",
+      "90.156.233.112"
     ],
     "ip": "217.20.147.7"
-  },
-  {
-    "hostname": "apptrackpets.com",
-    "ips": [
-      "87.242.90.59"
-    ],
-    "ip": "87.242.90.59"
-  },
-  {
-    "hostname": "apteka-april.ru",
-    "ips": [
-      "185.165.123.136"
-    ],
-    "ip": "185.165.123.136"
   },
   {
     "hostname": "apteka.ru",
@@ -1617,72 +754,11 @@
     "ip": "213.180.204.188"
   },
   {
-    "hostname": "aresbank.ru",
-    "ips": [
-      "82.202.172.171"
-    ],
-    "ip": "82.202.172.171"
-  },
-  {
-    "hostname": "arkhangelsk.ru",
-    "ips": [
-      "62.122.170.171"
-    ],
-    "ip": "62.122.170.171"
-  },
-  {
     "hostname": "armgs.team",
     "ips": [
       "89.221.236.26"
     ],
     "ip": "89.221.236.26"
-  },
-  {
-    "hostname": "artel.watch",
-    "ips": [
-      "91.218.228.51"
-    ],
-    "ip": "91.218.228.51"
-  },
-  {
-    "hostname": "arteldoc.com",
-    "ips": [
-      "91.218.228.51"
-    ],
-    "ip": "91.218.228.51"
-  },
-  {
-    "hostname": "arteldoc.tv",
-    "ips": [
-      "91.218.228.51"
-    ],
-    "ip": "91.218.228.51"
-  },
-  {
-    "hostname": "asia-pay.ru",
-    "ips": [
-      "45.130.41.101"
-    ],
-    "ip": "45.130.41.101"
-  },
-  {
-    "hostname": "astrakhan.ru",
-    "ips": [
-      "176.100.77.144"
-    ],
-    "ip": "176.100.77.144"
-  },
-  {
-    "hostname": "asusrouter.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "at.ua",
-    "ips": [
-      "31.77.78.74"
-    ],
-    "ip": "31.77.78.74"
   },
   {
     "hostname": "atb.su",
@@ -1714,58 +790,11 @@
     "ip": "89.221.239.2"
   },
   {
-    "hostname": "attachmy.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "auchan.ru",
     "ips": [
       "178.248.232.180"
     ],
     "ip": "178.248.232.180"
-  },
-  {
-    "hostname": "audiohead.ru",
-    "ips": [
-      "87.236.16.32"
-    ],
-    "ip": "87.236.16.32"
-  },
-  {
-    "hostname": "auto.ru",
-    "ips": [
-      "51.250.126.110"
-    ],
-    "ip": "51.250.126.110"
-  },
-  {
-    "hostname": "autofinancebank.ru",
-    "ips": [
-      "185.71.67.102"
-    ],
-    "ip": "185.71.67.102"
-  },
-  {
-    "hostname": "autokreditbank.ru",
-    "ips": [
-      "92.255.105.63"
-    ],
-    "ip": "92.255.105.63"
-  },
-  {
-    "hostname": "autoru.me",
-    "ips": [
-      "84.201.184.215"
-    ],
-    "ip": "84.201.184.215"
-  },
-  {
-    "hostname": "av.ru",
-    "ips": [
-      "109.238.90.194"
-    ],
-    "ip": "109.238.90.194"
   },
   {
     "hostname": "avangard.ru",
@@ -1816,27 +845,6 @@
     "ip": "176.114.120.6"
   },
   {
-    "hostname": "avito.tech",
-    "ips": [
-      "185.165.123.36"
-    ],
-    "ip": "185.165.123.36"
-  },
-  {
-    "hostname": "avto.ru",
-    "ips": [
-      "84.201.184.215"
-    ],
-    "ip": "84.201.184.215"
-  },
-  {
-    "hostname": "avtovokzaly.ru",
-    "ips": [
-      "87.242.111.195"
-    ],
-    "ip": "87.242.111.195"
-  },
-  {
     "hostname": "azbukainterneta.ru",
     "ips": [
       "5.143.229.37",
@@ -1845,56 +853,11 @@
     "ip": "5.143.229.37"
   },
   {
-    "hostname": "azbyka.ru",
-    "ips": [
-      "95.129.237.155"
-    ],
-    "ip": "95.129.237.155"
-  },
-  {
-    "hostname": "b.e.f.ip6.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "b17.ru",
-    "ips": [
-      "91.215.42.213"
-    ],
-    "ip": "91.215.42.213"
-  },
-  {
     "hostname": "b2.mail.ru",
     "ips": [
       "155.212.203.195"
     ],
     "ip": "155.212.203.195"
-  },
-  {
-    "hostname": "b2c-digest.ru",
-    "ips": [
-      "195.209.66.39",
-      "195.209.82.229",
-      "212.193.146.117",
-      "212.193.146.120",
-      "212.193.152.80",
-      "37.220.161.251",
-      "37.220.163.23",
-      "78.41.110.143"
-    ],
-    "ip": "195.209.66.39"
-  },
-  {
-    "hostname": "b37mrtl.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "babki.ru",
-    "ips": [
-      "178.210.92.7"
-    ],
-    "ip": "178.210.92.7"
   },
   {
     "hostname": "baltnews.com",
@@ -1911,25 +874,11 @@
     "ip": "194.190.139.86"
   },
   {
-    "hostname": "bananacall.ru",
-    "ips": [
-      "45.12.65.150"
-    ],
-    "ip": "45.12.65.150"
-  },
-  {
     "hostname": "bancaintesa.ru",
     "ips": [
       "82.202.189.164"
     ],
     "ip": "82.202.189.164"
-  },
-  {
-    "hostname": "bank-arzamas.ru",
-    "ips": [
-      "78.110.50.142"
-    ],
-    "ip": "78.110.50.142"
   },
   {
     "hostname": "bank-credit-suisse-moscow.ru",
@@ -1947,14 +896,6 @@
     "ip": "217.16.29.145"
   },
   {
-    "hostname": "bank.yandex.ru",
-    "ips": [
-      "213.165.196.135",
-      "213.165.196.237"
-    ],
-    "ip": "213.165.196.135"
-  },
-  {
     "hostname": "bank131.ru",
     "ips": [
       "81.161.98.142"
@@ -1967,13 +908,6 @@
       "185.234.216.38"
     ],
     "ip": "185.234.216.38"
-  },
-  {
-    "hostname": "banki.ru",
-    "ips": [
-      "185.71.67.241"
-    ],
-    "ip": "185.71.67.241"
   },
   {
     "hostname": "bankline.ru",
@@ -1990,17 +924,10 @@
     "ip": "82.202.191.2"
   },
   {
-    "hostname": "bankperm.ru",
-    "ips": [
-      "77.246.159.21",
-      "82.202.170.102"
-    ],
-    "ip": "77.246.159.21"
-  },
-  {
     "hostname": "bankstavr.ru",
     "ips": [
-      "212.96.98.162"
+      "212.96.98.162",
+      "146.19.242.101"
     ],
     "ip": "212.96.98.162"
   },
@@ -2021,41 +948,6 @@
     "ip": "185.79.236.51"
   },
   {
-    "hostname": "bargipsy.com",
-    "ips": [
-      "185.215.4.28"
-    ],
-    "ip": "185.215.4.28"
-  },
-  {
-    "hostname": "bashkiria.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "bbr.ru",
-    "ips": [
-      "109.232.248.78"
-    ],
-    "ip": "109.232.248.78"
-  },
-  {
-    "hostname": "bcs-bank.ru",
-    "ips": [
-      "91.206.127.208"
-    ],
-    "ip": "91.206.127.208"
-  },
-  {
-    "hostname": "bcs.ru",
-    "ips": [
-      "109.238.88.230"
-    ],
-    "ip": "109.238.88.230"
-  },
-  {
     "hostname": "beeline.ru",
     "ips": [
       "217.118.87.98"
@@ -2068,89 +960,6 @@
       "80.243.79.211"
     ],
     "ip": "80.243.79.211"
-  },
-  {
-    "hostname": "beesbfl.ru",
-    "ips": [
-      "46.254.21.127"
-    ],
-    "ip": "46.254.21.127"
-  },
-  {
-    "hostname": "beescrm.ru",
-    "ips": [
-      "45.12.65.150"
-    ],
-    "ip": "45.12.65.150"
-  },
-  {
-    "hostname": "beget.app",
-    "ips": [
-      "5.101.158.143"
-    ],
-    "ip": "5.101.158.143"
-  },
-  {
-    "hostname": "beget.cloud",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "beget.com",
-    "ips": [
-      "193.168.47.254"
-    ],
-    "ip": "193.168.47.254"
-  },
-  {
-    "hostname": "beget.de",
-    "ips": [
-      "193.168.47.254"
-    ],
-    "ip": "193.168.47.254"
-  },
-  {
-    "hostname": "beget.email",
-    "ips": [
-      "5.101.158.30",
-      "87.236.19.81"
-    ],
-    "ip": "5.101.158.30"
-  },
-  {
-    "hostname": "beget.hosting",
-    "ips": [
-      "193.168.47.254"
-    ],
-    "ip": "193.168.47.254"
-  },
-  {
-    "hostname": "beget.pro",
-    "ips": [
-      "5.101.158.105"
-    ],
-    "ip": "5.101.158.105"
-  },
-  {
-    "hostname": "beget.ru",
-    "ips": [
-      "193.168.47.254"
-    ],
-    "ip": "193.168.47.254"
-  },
-  {
-    "hostname": "beget.tech",
-    "ips": [
-      "5.101.158.143"
-    ],
-    "ip": "5.101.158.143"
-  },
-  {
-    "hostname": "begetcdn.cloud",
-    "ips": [
-      "5.101.158.143"
-    ],
-    "ip": "5.101.158.143"
   },
   {
     "hostname": "beginners-adv.ozon.ru",
@@ -2182,40 +991,12 @@
     "ip": "87.250.250.250"
   },
   {
-    "hostname": "beserver.ru",
-    "ips": [
-      "193.168.47.254"
-    ],
-    "ip": "193.168.47.254"
-  },
-  {
-    "hostname": "best2pay.net",
-    "ips": [
-      "91.215.41.68"
-    ],
-    "ip": "91.215.41.68"
-  },
-  {
     "hostname": "betboom.ru",
     "ips": [
       "178.248.232.165",
       "178.248.232.25"
     ],
     "ip": "178.248.232.165"
-  },
-  {
-    "hostname": "bfa.ru",
-    "ips": [
-      "81.91.179.61"
-    ],
-    "ip": "81.91.179.61"
-  },
-  {
-    "hostname": "bget.ru",
-    "ips": [
-      "5.101.158.143"
-    ],
-    "ip": "5.101.158.143"
   },
   {
     "hostname": "bilet.nspk.ru",
@@ -2225,39 +1006,11 @@
     "ip": "185.170.3.61"
   },
   {
-    "hostname": "bimsaas.ru",
-    "ips": [
-      "45.12.65.150"
-    ],
-    "ip": "45.12.65.150"
-  },
-  {
-    "hostname": "bir.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
     "hostname": "bitrix.info",
     "ips": [
       "217.16.19.172"
     ],
     "ip": "217.16.19.172"
-  },
-  {
-    "hostname": "bitrix24.com",
-    "ips": [
-      "185.104.211.34"
-    ],
-    "ip": "185.104.211.34"
-  },
-  {
-    "hostname": "bitrix24.net",
-    "ips": [
-      "185.104.208.34"
-    ],
-    "ip": "185.104.208.34"
   },
   {
     "hostname": "bitrix24.ru",
@@ -2274,66 +1027,11 @@
     "ip": "178.248.238.120"
   },
   {
-    "hostname": "bitrix24shop.ru",
-    "ips": [
-      "185.137.235.2"
-    ],
-    "ip": "185.137.235.2"
-  },
-  {
-    "hostname": "bitrix24site.ru",
-    "ips": [
-      "185.137.235.2"
-    ],
-    "ip": "185.137.235.2"
-  },
-  {
-    "hostname": "bitrixphone.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "bitrixsoft.com",
-    "ips": [
-      "99.81.101.35"
-    ],
-    "ip": "99.81.101.35"
-  },
-  {
-    "hostname": "bizmrg.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "bk.ru",
     "ips": [
       "95.163.50.30"
     ],
     "ip": "95.163.50.30"
-  },
-  {
-    "hostname": "bk6bba-resources.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "bk6bba-resources.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "blablacar.ru",
-    "ips": [
-      "84.201.189.234"
-    ],
-    "ip": "84.201.189.234"
-  },
-  {
-    "hostname": "blanc.ru",
-    "ips": [
-      "158.160.120.122"
-    ],
-    "ip": "158.160.120.122"
   },
   {
     "hostname": "bm-bank.ru",
@@ -2348,20 +1046,6 @@
       "185.65.151.214"
     ],
     "ip": "185.65.151.214"
-  },
-  {
-    "hostname": "boc.ru",
-    "ips": [
-      "185.71.67.86"
-    ],
-    "ip": "185.71.67.86"
-  },
-  {
-    "hostname": "book-catalog.ru",
-    "ips": [
-      "91.218.228.51"
-    ],
-    "ip": "91.218.228.51"
   },
   {
     "hostname": "book1917.live",
@@ -2394,13 +1078,6 @@
     "ip": "87.240.129.191"
   },
   {
-    "hostname": "boosty.to",
-    "ips": [
-      "95.181.179.160"
-    ],
-    "ip": "95.181.179.160"
-  },
-  {
     "hostname": "botmechanic.io",
     "ips": [
       "178.248.234.187"
@@ -2410,7 +1087,8 @@
   {
     "hostname": "bps-sberbank.by",
     "ips": [
-      "87.252.232.149"
+      "87.252.232.149",
+      "87.252.232.188"
     ],
     "ip": "87.252.232.149"
   },
@@ -2422,25 +1100,11 @@
     "ip": "178.248.233.140"
   },
   {
-    "hostname": "broker.ru",
-    "ips": [
-      "91.206.127.208"
-    ],
-    "ip": "91.206.127.208"
-  },
-  {
     "hostname": "browser-updater.yandex.net",
     "ips": [
       "93.158.134.121"
     ],
     "ip": "93.158.134.121"
-  },
-  {
-    "hostname": "bryansk.ru",
-    "ips": [
-      "91.107.121.47"
-    ],
-    "ip": "91.107.121.47"
   },
   {
     "hostname": "bs.mail.ru",
@@ -2476,18 +1140,6 @@
     "ip": "185.41.101.5"
   },
   {
-    "hostname": "cabconnect.org",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "callbackkiller.com",
-    "ips": [
-      "45.12.65.150"
-    ],
-    "ip": "45.12.65.150"
-  },
-  {
     "hostname": "cap.ru",
     "ips": [
       "194.226.90.15"
@@ -2509,126 +1161,11 @@
     "ip": "178.130.128.20"
   },
   {
-    "hostname": "carrot-mail.io",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "carrotquest-mail.io",
-    "ips": [
-      "77.244.217.254",
-      "95.213.181.3"
-    ],
-    "ip": "77.244.217.254"
-  },
-  {
-    "hostname": "carrotquest.app",
-    "ips": [
-      "77.244.217.254",
-      "95.213.181.3"
-    ],
-    "ip": "77.244.217.254"
-  },
-  {
-    "hostname": "carrotquest.io",
-    "ips": [
-      "77.244.217.254"
-    ],
-    "ip": "77.244.217.254"
-  },
-  {
-    "hostname": "carrottrack.app",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "cbg.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "cbkiller.com",
-    "ips": [
-      "37.143.11.11"
-    ],
-    "ip": "37.143.11.11"
-  },
-  {
-    "hostname": "cbr.ru",
-    "ips": [
-      "185.178.208.7"
-    ],
-    "ip": "185.178.208.7"
-  },
-  {
-    "hostname": "cdek.ru",
-    "ips": [
-      "91.206.127.236"
-    ],
-    "ip": "91.206.127.236"
-  },
-  {
-    "hostname": "cdek.shopping",
-    "ips": [
-      "195.209.89.191",
-      "195.209.90.75",
-      "37.220.163.228",
-      "46.235.189.241",
-      "78.41.111.190"
-    ],
-    "ip": "195.209.89.191"
-  },
-  {
-    "hostname": "cdn-tinkoff.ru",
-    "ips": [
-      "193.17.93.194"
-    ],
-    "ip": "193.17.93.194"
-  },
-  {
-    "hostname": "cdn-vk.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "cdn-vk.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "cdnmail.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "cdnrrviubnyuntopbez5.svc.cdn.yandex.net",
-    "ips": [
-      "37.9.64.225"
-    ],
-    "ip": "37.9.64.225"
-  },
-  {
-    "hostname": "cdnvideo.ru",
-    "ips": [
-      "151.236.80.22"
-    ],
-    "ip": "151.236.80.22"
-  },
-  {
-    "hostname": "cdnvideohub.com",
-    "ips": [
-      "91.186.199.196"
-    ],
-    "ip": "91.186.199.196"
-  },
-  {
     "hostname": "centraluniversity.ru",
     "ips": [
-      "135.106.152.170"
+      "78.155.198.126"
     ],
-    "ip": "135.106.152.170"
+    "ip": "78.155.198.126"
   },
   {
     "hostname": "centrinvest.ru",
@@ -2643,27 +1180,6 @@
       "178.248.234.187"
     ],
     "ip": "178.248.234.187"
-  },
-  {
-    "hostname": "cert-gib.com",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "cert-gib.ru",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "chat2desk.com",
-    "ips": [
-      "45.130.41.12"
-    ],
-    "ip": "45.130.41.12"
   },
   {
     "hostname": "chel.ru",
@@ -2687,30 +1203,11 @@
     "ip": "193.105.39.118"
   },
   {
-    "hostname": "chelyabinsk-sgo-edu-74.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "chelyabinsk.ru",
     "ips": [
       "195.19.220.45"
     ],
     "ip": "195.19.220.45"
-  },
-  {
-    "hostname": "chipcore.com",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "chipcore.ru",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
   },
   {
     "hostname": "chita.ru",
@@ -2720,44 +1217,11 @@
     "ip": "195.19.220.46"
   },
   {
-    "hostname": "chizhik.club",
-    "ips": [
-      "91.221.164.93"
-    ],
-    "ip": "91.221.164.93"
-  },
-  {
     "hostname": "chukotka.ru",
     "ips": [
       "185.147.81.199"
     ],
     "ip": "185.147.81.199"
-  },
-  {
-    "hostname": "chuvashia.ru",
-    "ips": [
-      "195.16.62.67"
-    ],
-    "ip": "195.16.62.67"
-  },
-  {
-    "hostname": "cian.ru",
-    "ips": [
-      "51.250.123.126"
-    ],
-    "ip": "51.250.123.126"
-  },
-  {
-    "hostname": "cian.site",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "ciangroup.ru",
-    "ips": [
-      "168.113.248.106"
-    ],
-    "ip": "168.113.248.106"
   },
   {
     "hostname": "cibank.ru",
@@ -2772,13 +1236,6 @@
       "178.237.20.20"
     ],
     "ip": "178.237.20.20"
-  },
-  {
-    "hostname": "cifra-bank.ru",
-    "ips": [
-      "155.212.235.176"
-    ],
-    "ip": "155.212.235.176"
   },
   {
     "hostname": "cikrf.ru",
@@ -2840,14 +1297,6 @@
     "ip": "213.180.193.14"
   },
   {
-    "hostname": "clck.yango.com",
-    "ips": [
-      "35.71.177.55",
-      "75.2.111.10"
-    ],
-    "ip": "35.71.177.55"
-  },
-  {
     "hostname": "click.rustore.ru",
     "ips": [
       "217.20.157.129"
@@ -2860,20 +1309,6 @@
       "84.252.151.172"
     ],
     "ip": "84.252.151.172"
-  },
-  {
-    "hostname": "cloud.ru",
-    "ips": [
-      "185.71.64.201"
-    ],
-    "ip": "185.71.64.201"
-  },
-  {
-    "hostname": "cloudru.cn",
-    "ips": [
-      "119.8.117.32"
-    ],
-    "ip": "119.8.117.32"
   },
   {
     "hostname": "clstorage.net",
@@ -2890,53 +1325,11 @@
     "ip": "193.232.108.22"
   },
   {
-    "hostname": "cm.expert",
-    "ips": [
-      "84.201.184.215"
-    ],
-    "ip": "84.201.184.215"
-  },
-  {
     "hostname": "cmrbank.ru",
     "ips": [
       "195.19.6.44"
     ],
     "ip": "195.19.6.44"
-  },
-  {
-    "hostname": "cnconf.ru",
-    "ips": [
-      "89.108.90.34"
-    ],
-    "ip": "89.108.90.34"
-  },
-  {
-    "hostname": "cnews.ru",
-    "ips": [
-      "89.108.90.34"
-    ],
-    "ip": "89.108.90.34"
-  },
-  {
-    "hostname": "cnewsforum.ru",
-    "ips": [
-      "89.108.90.34"
-    ],
-    "ip": "89.108.90.34"
-  },
-  {
-    "hostname": "coalmetbank.ru",
-    "ips": [
-      "92.53.121.234"
-    ],
-    "ip": "92.53.121.234"
-  },
-  {
-    "hostname": "code-class.ru",
-    "ips": [
-      "185.215.4.52"
-    ],
-    "ip": "185.215.4.52"
   },
   {
     "hostname": "codeseason.by",
@@ -2946,64 +1339,11 @@
     "ip": "185.47.153.33"
   },
   {
-    "hostname": "commerzbank.ru",
-    "ips": [
-      "79.174.77.35"
-    ],
-    "ip": "79.174.77.35"
-  },
-  {
-    "hostname": "comss.net",
-    "ips": [
-      "178.154.221.58"
-    ],
-    "ip": "178.154.221.58"
-  },
-  {
-    "hostname": "comss.online",
-    "ips": [
-      "80.87.202.97"
-    ],
-    "ip": "80.87.202.97"
-  },
-  {
-    "hostname": "comss.org",
-    "ips": [
-      "94.126.206.113"
-    ],
-    "ip": "94.126.206.113"
-  },
-  {
     "hostname": "comss.ru",
     "ips": [
       "178.248.239.174"
     ],
     "ip": "178.248.239.174"
-  },
-  {
-    "hostname": "coolera.ru",
-    "ips": [
-      "90.156.201.47",
-      "90.156.201.60",
-      "90.156.201.66",
-      "90.156.201.84"
-    ],
-    "ip": "90.156.201.47"
-  },
-  {
-    "hostname": "copymonkey.app",
-    "ips": [
-      "87.236.16.29"
-    ],
-    "ip": "87.236.16.29"
-  },
-  {
-    "hostname": "corp.express",
-    "ips": [
-      "158.160.155.117",
-      "201.24.57.220"
-    ],
-    "ip": "158.160.155.117"
   },
   {
     "hostname": "counter.yandex.ru",
@@ -3013,26 +1353,11 @@
     "ip": "213.180.204.242"
   },
   {
-    "hostname": "cplsb.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "crazedns.ru",
     "ips": [
-      "178.250.154.58",
-      "5.35.2.42",
-      "87.228.71.67",
-      "95.213.212.50"
+      "178.250.154.58"
     ],
     "ip": "178.250.154.58"
-  },
-  {
-    "hostname": "credistory.ru",
-    "ips": [
-      "91.206.127.169"
-    ],
-    "ip": "91.206.127.169"
   },
   {
     "hostname": "crediteurope.ru",
@@ -3042,20 +1367,6 @@
     "ip": "195.14.106.70"
   },
   {
-    "hostname": "creditural.ru",
-    "ips": [
-      "185.71.64.128"
-    ],
-    "ip": "185.71.64.128"
-  },
-  {
-    "hostname": "crimea.ru",
-    "ips": [
-      "78.110.50.145"
-    ],
-    "ip": "78.110.50.145"
-  },
-  {
     "hostname": "crl.kaspersky.com",
     "ips": [
       "193.238.132.7",
@@ -3063,7 +1374,6 @@
       "212.8.233.173",
       "37.203.128.12",
       "37.203.129.7",
-      "4.28.136.45",
       "79.133.169.9",
       "95.167.139.3"
     ],
@@ -3072,9 +1382,9 @@
   {
     "hostname": "cu.ru",
     "ips": [
-      "135.106.152.170"
+      "78.155.198.112"
     ],
-    "ip": "135.106.152.170"
+    "ip": "78.155.198.112"
   },
   {
     "hostname": "cups.online",
@@ -3098,72 +1408,11 @@
     "ip": "90.156.232.30"
   },
   {
-    "hostname": "cybercrimecon.com",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "cybersport.ru",
-    "ips": [
-      "84.201.161.127"
-    ],
-    "ip": "84.201.161.127"
-  },
-  {
-    "hostname": "d.f.ip6.arpa",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "dagestan.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "dahl.su",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "dahlmessenger.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "dashlytrack.app",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "data-tscbank.ru",
     "ips": [
       "178.130.129.56"
     ],
     "ip": "178.130.129.56"
-  },
-  {
-    "hostname": "databank.ru",
-    "ips": [
-      "31.31.198.144"
-    ],
-    "ip": "31.31.198.144"
-  },
-  {
-    "hostname": "datacloudmy.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "dbmoscow.ru",
-    "ips": [
-      "217.73.57.77",
-      "217.73.58.141"
-    ],
-    "ip": "217.73.57.77"
   },
   {
     "hostname": "dbo-dengi.online",
@@ -3201,7 +1450,9 @@
       "79.133.171.22",
       "79.133.171.54",
       "79.133.171.57",
-      "79.133.171.60"
+      "79.133.171.60",
+      "37.203.128.18",
+      "37.203.129.88"
     ],
     "ip": "193.238.132.54"
   },
@@ -3230,7 +1481,9 @@
       "79.133.171.22",
       "79.133.171.54",
       "79.133.171.57",
-      "79.133.171.60"
+      "79.133.171.60",
+      "37.203.128.18",
+      "37.203.129.88"
     ],
     "ip": "193.238.132.57"
   },
@@ -3284,7 +1537,9 @@
       "79.133.170.5",
       "79.133.170.63",
       "79.133.171.22",
-      "79.133.171.57"
+      "79.133.171.57",
+      "37.203.128.18",
+      "37.203.129.88"
     ],
     "ip": "193.238.132.54"
   },
@@ -3316,22 +1571,15 @@
       "79.133.170.69",
       "79.133.171.22",
       "79.133.171.54",
-      "79.133.171.57"
+      "79.133.171.57",
+      "37.203.128.18"
     ],
     "ip": "193.238.132.54"
   },
   {
-    "hostname": "dcapital.ru",
-    "ips": [
-      "185.149.120.79"
-    ],
-    "ip": "185.149.120.79"
-  },
-  {
     "hostname": "de-rt.com",
     "ips": [
-      "185.79.236.191",
-      "91.215.41.16"
+      "185.79.236.191"
     ],
     "ip": "185.79.236.191"
   },
@@ -3367,11 +1615,6 @@
     "ip": "87.250.254.102"
   },
   {
-    "hostname": "deltacredit.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "depository.ru",
     "ips": [
       "178.130.128.39"
@@ -3403,52 +1646,6 @@
     "ip": "185.79.236.191"
   },
   {
-    "hostname": "derzhava.ru",
-    "ips": [
-      "91.215.42.60"
-    ],
-    "ip": "91.215.42.60"
-  },
-  {
-    "hostname": "detmir.ru",
-    "ips": [
-      "95.129.232.159"
-    ],
-    "ip": "95.129.232.159"
-  },
-  {
-    "hostname": "deutsche-bank.ru",
-    "ips": [
-      "178.210.66.101"
-    ],
-    "ip": "178.210.66.101"
-  },
-  {
-    "hostname": "deutschebank.ru",
-    "ips": [
-      "178.210.66.101"
-    ],
-    "ip": "178.210.66.101"
-  },
-  {
-    "hostname": "dev-my.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "dev-my.games",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "dialogx5.ru",
-    "ips": [
-      "109.70.26.37",
-      "194.85.61.76"
-    ],
-    "ip": "109.70.26.37"
-  },
-  {
     "hostname": "digital-wb.ru",
     "ips": [
       "194.1.214.201"
@@ -3470,75 +1667,58 @@
     "ip": "178.248.233.46"
   },
   {
-    "hostname": "dmir.ru",
-    "ips": [
-      "51.250.123.126"
-    ],
-    "ip": "51.250.123.126"
-  },
-  {
     "hostname": "dnl-00.geo.kaspersky.com",
     "ips": [
-      "66.46.92.163",
       "93.191.13.100"
     ],
-    "ip": "66.46.92.163"
+    "ip": "93.191.13.100"
   },
   {
     "hostname": "dnl-01.geo.kaspersky.com",
     "ips": [
-      "66.46.92.163",
       "93.191.13.100"
     ],
-    "ip": "66.46.92.163"
+    "ip": "93.191.13.100"
   },
   {
     "hostname": "dnl-02.geo.kaspersky.com",
     "ips": [
-      "209.170.92.166",
-      "4.28.136.38",
       "93.191.13.100"
     ],
-    "ip": "209.170.92.166"
+    "ip": "93.191.13.100"
   },
   {
     "hostname": "dnl-03.geo.kaspersky.com",
     "ips": [
-      "209.51.171.230",
-      "4.28.136.38",
       "62.76.91.139"
     ],
-    "ip": "209.51.171.230"
+    "ip": "62.76.91.139"
   },
   {
     "hostname": "dnl-04.geo.kaspersky.com",
     "ips": [
-      "209.51.171.230",
       "62.76.91.139"
     ],
-    "ip": "209.51.171.230"
+    "ip": "62.76.91.139"
   },
   {
     "hostname": "dnl-05.geo.kaspersky.com",
     "ips": [
-      "209.51.171.230",
       "95.167.139.13"
     ],
-    "ip": "209.51.171.230"
+    "ip": "95.167.139.13"
   },
   {
     "hostname": "dnl-06.geo.kaspersky.com",
     "ips": [
-      "209.170.92.166",
       "95.167.139.13"
     ],
-    "ip": "209.170.92.166"
+    "ip": "95.167.139.13"
   },
   {
     "hostname": "dnl-07.geo.kaspersky.com",
     "ips": [
       "193.238.132.3",
-      "209.170.92.166",
       "93.191.13.211"
     ],
     "ip": "193.238.132.3"
@@ -3547,7 +1727,6 @@
     "hostname": "dnl-08.geo.kaspersky.com",
     "ips": [
       "193.238.132.3",
-      "209.170.92.168",
       "93.191.13.211"
     ],
     "ip": "193.238.132.3"
@@ -3556,7 +1735,6 @@
     "hostname": "dnl-09.geo.kaspersky.com",
     "ips": [
       "193.238.133.3",
-      "209.170.92.168",
       "93.191.13.211"
     ],
     "ip": "193.238.133.3"
@@ -3566,7 +1744,8 @@
     "ips": [
       "193.238.133.3",
       "37.203.128.10",
-      "46.46.184.59"
+      "46.46.184.59",
+      "37.203.129.5"
     ],
     "ip": "193.238.133.3"
   },
@@ -3575,7 +1754,8 @@
     "ips": [
       "193.238.133.3",
       "37.203.128.10",
-      "46.46.184.59"
+      "46.46.184.59",
+      "37.203.129.5"
     ],
     "ip": "193.238.133.3"
   },
@@ -3584,23 +1764,25 @@
     "ips": [
       "193.238.132.3",
       "193.238.133.3",
-      "209.170.92.166"
+      "37.203.128.10",
+      "37.203.129.5"
     ],
     "ip": "193.238.132.3"
   },
   {
     "hostname": "dnl-13.geo.kaspersky.com",
     "ips": [
-      "209.170.92.168",
-      "95.167.139.6"
+      "95.167.139.6",
+      "91.198.230.5"
     ],
-    "ip": "209.170.92.168"
+    "ip": "95.167.139.6"
   },
   {
     "hostname": "dnl-14.geo.kaspersky.com",
     "ips": [
       "79.133.169.7",
-      "91.198.230.5"
+      "91.198.230.5",
+      "91.198.230.7"
     ],
     "ip": "79.133.169.7"
   },
@@ -3616,17 +1798,18 @@
     "hostname": "dnl-16.geo.kaspersky.com",
     "ips": [
       "193.238.132.3",
-      "91.198.230.7"
+      "91.198.230.7",
+      "185.201.0.5"
     ],
     "ip": "193.238.132.3"
   },
   {
     "hostname": "dnl-17.geo.kaspersky.com",
     "ips": [
-      "212.73.221.217",
-      "46.46.184.59"
+      "46.46.184.59",
+      "185.201.1.104"
     ],
-    "ip": "212.73.221.217"
+    "ip": "46.46.184.59"
   },
   {
     "hostname": "dnl-18.geo.kaspersky.com",
@@ -3640,17 +1823,9 @@
     "hostname": "dnl-19.geo.kaspersky.com",
     "ips": [
       "212.8.233.167",
-      "80.239.197.106",
       "95.167.139.6"
     ],
     "ip": "212.8.233.167"
-  },
-  {
-    "hostname": "dns-com.ru",
-    "ips": [
-      "176.65.136.6"
-    ],
-    "ip": "176.65.136.6"
   },
   {
     "hostname": "dns-shop.ru",
@@ -3660,60 +1835,12 @@
     "ip": "185.65.148.196"
   },
   {
-    "hostname": "doctorhead.ru",
-    "ips": [
-      "185.178.208.245"
-    ],
-    "ip": "185.178.208.245"
-  },
-  {
-    "hostname": "dodois.com",
-    "ips": [
-      "150.171.109.193",
-      "150.171.110.114",
-      "150.171.110.115",
-      "150.171.110.177",
-      "150.171.110.212"
-    ],
-    "ip": "150.171.109.193"
-  },
-  {
-    "hostname": "dodois.io",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "dodopizza.com",
-    "ips": [
-      "91.221.165.34"
-    ],
-    "ip": "91.221.165.34"
-  },
-  {
-    "hostname": "dodopizza.ru",
-    "ips": [
-      "91.221.164.120"
-    ],
-    "ip": "91.221.164.120"
-  },
-  {
-    "hostname": "dodostatic.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "dolyame.ru",
     "ips": [
-      "178.130.128.42"
+      "178.130.128.42",
+      "178.130.129.253"
     ],
     "ip": "178.130.128.42"
-  },
-  {
-    "hostname": "dom.ru",
-    "ips": [
-      "194.190.0.234"
-    ],
-    "ip": "194.190.0.234"
   },
   {
     "hostname": "domrfbank.ru",
@@ -3723,23 +1850,11 @@
     "ip": "91.232.6.132"
   },
   {
-    "hostname": "donationalerts.com",
-    "ips": [
-      "95.181.179.165"
-    ],
-    "ip": "95.181.179.165"
-  },
-  {
     "hostname": "dostaevsky.ru",
     "ips": [
       "178.248.236.74"
     ],
     "ip": "178.248.236.74"
-  },
-  {
-    "hostname": "driveawaytaxi.org",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "drobbox.pro",
@@ -3813,13 +1928,6 @@
     "ip": "195.15.214.48"
   },
   {
-    "hostname": "drweb.kz",
-    "ips": [
-      "185.100.65.56"
-    ],
-    "ip": "185.100.65.56"
-  },
-  {
     "hostname": "drweb.ru",
     "ips": [
       "178.248.232.183"
@@ -3855,14 +1963,6 @@
     "ip": "95.163.78.25"
   },
   {
-    "hostname": "dtf.ru",
-    "ips": [
-      "5.188.161.116",
-      "5.188.161.118"
-    ],
-    "ip": "5.188.161.116"
-  },
-  {
     "hostname": "dvbank.ru",
     "ips": [
       "93.92.113.118"
@@ -3877,11 +1977,6 @@
     "ip": "95.163.218.220"
   },
   {
-    "hostname": "dzeninfra.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "e-yakutia.ru",
     "ips": [
       "91.201.237.94"
@@ -3889,23 +1984,11 @@
     "ip": "91.201.237.94"
   },
   {
-    "hostname": "e.mindbox.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "e1.ru",
     "ips": [
       "195.19.220.24"
     ],
     "ip": "195.19.220.24"
-  },
-  {
-    "hostname": "e5.ru",
-    "ips": [
-      "188.72.103.101"
-    ],
-    "ip": "188.72.103.101"
   },
   {
     "hostname": "eadaily.com",
@@ -3929,37 +2012,11 @@
     "ip": "178.250.152.34"
   },
   {
-    "hostname": "eadaily.org",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "eadaily.su",
     "ips": [
       "178.250.152.34"
     ],
     "ip": "178.250.152.34"
-  },
-  {
-    "hostname": "eaptechka.online",
-    "ips": [
-      "37.140.192.68"
-    ],
-    "ip": "37.140.192.68"
-  },
-  {
-    "hostname": "eapteka.ru",
-    "ips": [
-      "195.209.81.113",
-      "195.209.81.215",
-      "195.209.82.243",
-      "195.209.83.135",
-      "212.193.147.238",
-      "212.193.155.44",
-      "212.193.155.92",
-      "37.220.162.231"
-    ],
-    "ip": "195.209.81.113"
   },
   {
     "hostname": "ebs.ru",
@@ -3983,7 +2040,6 @@
       "212.8.233.173",
       "37.203.128.12",
       "37.203.129.7",
-      "4.28.136.45",
       "79.133.169.9",
       "95.167.139.3"
     ],
@@ -3995,11 +2051,6 @@
       "188.19.122.186"
     ],
     "ip": "188.19.122.186"
-  },
-  {
-    "hostname": "edu.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "edu.tinkoff.ru",
@@ -4023,20 +2074,6 @@
     "ip": "178.130.129.247"
   },
   {
-    "hostname": "efbank.ru",
-    "ips": [
-      "185.71.67.96"
-    ],
-    "ip": "185.71.67.96"
-  },
-  {
-    "hostname": "efin.ru",
-    "ips": [
-      "85.198.73.19"
-    ],
-    "ip": "85.198.73.19"
-  },
-  {
     "hostname": "ekat.ru",
     "ips": [
       "195.19.220.24"
@@ -4051,36 +2088,11 @@
     "ip": "194.213.117.42"
   },
   {
-    "hostname": "elama.ru",
-    "ips": [
-      "109.71.14.59",
-      "87.228.96.143"
-    ],
-    "ip": "109.71.14.59"
-  },
-  {
     "hostname": "electronicsignature.ru",
     "ips": [
       "178.130.128.39"
     ],
     "ip": "178.130.128.39"
-  },
-  {
-    "hostname": "eligens.cl",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "eligens.com.br",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "eligens.io",
-    "ips": [
-      "23.227.38.74"
-    ],
-    "ip": "23.227.38.74"
   },
   {
     "hostname": "emb.ru",
@@ -4134,69 +2146,6 @@
     "ip": "178.130.129.194"
   },
   {
-    "hostname": "envybox.company",
-    "ips": [
-      "109.234.156.244"
-    ],
-    "ip": "109.234.156.244"
-  },
-  {
-    "hostname": "envybox.family",
-    "ips": [
-      "185.87.195.228"
-    ],
-    "ip": "185.87.195.228"
-  },
-  {
-    "hostname": "envybox.io",
-    "ips": [
-      "109.234.156.244"
-    ],
-    "ip": "109.234.156.244"
-  },
-  {
-    "hostname": "envybox.kg",
-    "ips": [
-      "185.215.4.60"
-    ],
-    "ip": "185.215.4.60"
-  },
-  {
-    "hostname": "envybox.su",
-    "ips": [
-      "109.234.156.244"
-    ],
-    "ip": "109.234.156.244"
-  },
-  {
-    "hostname": "envycdp.com",
-    "ips": [
-      "95.143.189.227"
-    ],
-    "ip": "95.143.189.227"
-  },
-  {
-    "hostname": "envycdp.ru",
-    "ips": [
-      "95.143.189.227"
-    ],
-    "ip": "95.143.189.227"
-  },
-  {
-    "hostname": "envycrm.com",
-    "ips": [
-      "45.12.65.150"
-    ],
-    "ip": "45.12.65.150"
-  },
-  {
-    "hostname": "envyday.ru",
-    "ips": [
-      "185.87.196.12"
-    ],
-    "ip": "185.87.196.12"
-  },
-  {
     "hostname": "epicevents.gg",
     "ips": [
       "178.177.58.156"
@@ -4211,31 +2160,12 @@
     "ip": "178.130.128.39"
   },
   {
-    "hostname": "error-tracking.megamarket.tech",
-    "ips": [
-      "91.206.127.218"
-    ],
-    "ip": "91.206.127.218"
-  },
-  {
     "hostname": "es-rt.com",
     "ips": [
       "185.79.236.175",
       "89.191.237.193"
     ],
     "ip": "185.79.236.175"
-  },
-  {
-    "hostname": "esforce.com",
-    "ips": [
-      "84.201.161.127"
-    ],
-    "ip": "84.201.161.127"
-  },
-  {
-    "hostname": "esforce.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "esrt.online",
@@ -4283,18 +2213,6 @@
     "ip": "178.176.128.128"
   },
   {
-    "hostname": "etna.ai",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "etradebook.ru",
-    "ips": [
-      "77.222.40.7"
-    ],
-    "ip": "77.222.40.7"
-  },
-  {
     "hostname": "eurasiadaily.su",
     "ips": [
       "178.250.152.34"
@@ -4309,42 +2227,11 @@
     "ip": "217.197.238.66"
   },
   {
-    "hostname": "evrofinance.ru",
-    "ips": [
-      "185.71.64.174"
-    ],
-    "ip": "185.71.64.174"
-  },
-  {
-    "hostname": "ewisdom.us.kg",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "example",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "eximbank.ru",
     "ips": [
       "82.202.190.107"
     ],
     "ip": "82.202.190.107"
-  },
-  {
-    "hostname": "expobank.ru",
-    "ips": [
-      "185.71.67.65"
-    ],
-    "ip": "185.71.67.65"
-  },
-  {
-    "hostname": "express.ms",
-    "ips": [
-      "158.160.244.143"
-    ],
-    "ip": "158.160.244.143"
   },
   {
     "hostname": "ext-strm-rugoj01rtk-01.strm.yandex.net",
@@ -4366,44 +2253,6 @@
       "185.205.130.37"
     ],
     "ip": "185.205.130.37"
-  },
-  {
-    "hostname": "f6.dev",
-    "ips": [
-      "82.202.250.76",
-      "82.202.250.77",
-      "82.202.250.78",
-      "82.202.250.79"
-    ],
-    "ip": "82.202.250.76"
-  },
-  {
-    "hostname": "f6.ru",
-    "ips": [
-      "84.38.188.134",
-      "84.38.189.59"
-    ],
-    "ip": "84.38.188.134"
-  },
-  {
-    "hostname": "f6.security",
-    "ips": [
-      "84.38.188.134",
-      "84.38.189.59"
-    ],
-    "ip": "84.38.188.134"
-  },
-  {
-    "hostname": "facct.email",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "facct.ru",
-    "ips": [
-      "77.223.101.245"
-    ],
-    "ip": "77.223.101.245"
   },
   {
     "hostname": "farmlend.ru",
@@ -4438,13 +2287,6 @@
       "81.19.72.55"
     ],
     "ip": "81.19.72.52"
-  },
-  {
-    "hostname": "finambank.ru",
-    "ips": [
-      "185.169.155.231"
-    ],
-    "ip": "185.169.155.231"
   },
   {
     "hostname": "finance.ozon.ru",
@@ -4502,58 +2344,11 @@
     "ip": "90.156.212.3"
   },
   {
-    "hostname": "flowwow-images.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "flowwow.com",
-    "ips": [
-      "109.238.88.51"
-    ],
-    "ip": "109.238.88.51"
-  },
-  {
-    "hostname": "fon.bet",
-    "ips": [
-      "185.169.155.31"
-    ],
-    "ip": "185.169.155.31"
-  },
-  {
-    "hostname": "fon.promo",
-    "ips": [
-      "161.104.53.124"
-    ],
-    "ip": "161.104.53.124"
-  },
-  {
     "hostname": "foodfox.ru",
     "ips": [
       "87.250.251.213"
     ],
     "ip": "87.250.251.213"
-  },
-  {
-    "hostname": "forabank.ru",
-    "ips": [
-      "185.71.64.140"
-    ],
-    "ip": "185.71.64.140"
-  },
-  {
-    "hostname": "forshtadt.ru",
-    "ips": [
-      "185.178.208.139"
-    ],
-    "ip": "185.178.208.139"
-  },
-  {
-    "hostname": "foto-planeta.com",
-    "ips": [
-      "94.103.88.167"
-    ],
-    "ip": "94.103.88.167"
   },
   {
     "hostname": "freeassange.tech",
@@ -4578,60 +2373,6 @@
       "89.191.237.195"
     ],
     "ip": "185.79.236.191"
-  },
-  {
-    "hostname": "funpay.com",
-    "ips": [
-      "185.104.210.59"
-    ],
-    "ip": "185.104.210.59"
-  },
-  {
-    "hostname": "funpay.ru",
-    "ips": [
-      "185.104.210.59"
-    ],
-    "ip": "185.104.210.59"
-  },
-  {
-    "hostname": "future-cs.ru",
-    "ips": [
-      "77.223.101.245"
-    ],
-    "ip": "77.223.101.245"
-  },
-  {
-    "hostname": "g-ib.ae",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "g-ib.ru",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "g-ib.sg",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "g-ib.us",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "g.mindbox.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "gainstech.ru",
@@ -4665,25 +2406,6 @@
     "ip": "81.19.72.0"
   },
   {
-    "hostname": "gazetarussa.com.br",
-    "ips": [
-      "207.244.75.117"
-    ],
-    "ip": "207.244.75.117"
-  },
-  {
-    "hostname": "gazfond-pn.ru",
-    "ips": [
-      "111.88.247.95"
-    ],
-    "ip": "111.88.247.95"
-  },
-  {
-    "hostname": "gazprombank.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "gazprombank.investments",
     "ips": [
       "178.248.234.156"
@@ -4696,13 +2418,6 @@
       "82.202.190.240"
     ],
     "ip": "82.202.190.240"
-  },
-  {
-    "hostname": "gaztransbank.ru",
-    "ips": [
-      "109.232.248.118"
-    ],
-    "ip": "109.232.248.118"
   },
   {
     "hostname": "gb.ru",
@@ -4726,39 +2441,11 @@
     "ip": "178.248.236.139"
   },
   {
-    "hostname": "genetic-technologies.am",
-    "ips": [
-      "161.97.154.98"
-    ],
-    "ip": "161.97.154.98"
-  },
-  {
-    "hostname": "genotek.am",
-    "ips": [
-      "84.201.185.214"
-    ],
-    "ip": "84.201.185.214"
-  },
-  {
-    "hostname": "genotek.es",
-    "ips": [
-      "84.201.185.214"
-    ],
-    "ip": "84.201.185.214"
-  },
-  {
     "hostname": "genotek.eu",
     "ips": [
       "146.185.208.135"
     ],
     "ip": "146.185.208.135"
-  },
-  {
-    "hostname": "genotek.health",
-    "ips": [
-      "158.160.168.150"
-    ],
-    "ip": "158.160.168.150"
   },
   {
     "hostname": "genotek.ru",
@@ -4768,49 +2455,11 @@
     "ip": "138.16.240.67"
   },
   {
-    "hostname": "geobasket.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "gerwin.io",
-    "ips": [
-      "130.49.150.174",
-      "130.49.150.205",
-      "168.222.192.113"
-    ],
-    "ip": "130.49.150.174"
-  },
-  {
     "hostname": "getsynapse.io",
     "ips": [
       "178.248.233.99"
     ],
     "ip": "178.248.233.99"
-  },
-  {
-    "hostname": "gib-global.com",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "gib.sg",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "gibdev.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "gibtds.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "giga.chat",
@@ -4820,44 +2469,11 @@
     "ip": "178.248.234.251"
   },
   {
-    "hostname": "gismeteo.by",
-    "ips": [
-      "31.172.76.57",
-      "31.172.76.59"
-    ],
-    "ip": "31.172.76.57"
-  },
-  {
-    "hostname": "gismeteo.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "gismeteo.ru",
-    "ips": [
-      "31.172.76.57",
-      "31.172.76.58",
-      "31.172.76.59",
-      "31.172.76.60"
-    ],
-    "ip": "31.172.76.57"
-  },
-  {
-    "hostname": "gismeteo.st",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "gitverse.ru",
     "ips": [
       "178.248.234.76"
     ],
     "ip": "178.248.234.76"
-  },
-  {
-    "hostname": "gogettaxi.org",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "goicq.org",
@@ -4882,13 +2498,6 @@
     "ip": "82.202.190.155"
   },
   {
-    "hostname": "gorzdrav.org",
-    "ips": [
-      "185.71.64.131"
-    ],
-    "ip": "185.71.64.131"
-  },
-  {
     "hostname": "gorzdrav.spb.ru",
     "ips": [
       "46.243.177.93"
@@ -4905,7 +2514,8 @@
   {
     "hostname": "goskey.ru",
     "ips": [
-      "193.162.30.87"
+      "193.162.30.87",
+      "193.162.30.71"
     ],
     "ip": "193.162.30.87"
   },
@@ -4916,19 +2526,6 @@
       "213.59.254.7"
     ],
     "ip": "213.59.253.7"
-  },
-  {
-    "hostname": "goup.ai",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "gov.ru",
-    "ips": [
-      "95.173.128.89",
-      "95.173.128.90"
-    ],
-    "ip": "95.173.128.89"
   },
   {
     "hostname": "government.ru",
@@ -4968,20 +2565,6 @@
     "ip": "77.88.21.175"
   },
   {
-    "hostname": "green-box-tv.com",
-    "ips": [
-      "91.218.228.51"
-    ],
-    "ip": "91.218.228.51"
-  },
-  {
-    "hostname": "greywallpass.com",
-    "ips": [
-      "81.26.191.25"
-    ],
-    "ip": "81.26.191.25"
-  },
-  {
     "hostname": "grfc.ru",
     "ips": [
       "212.192.156.10"
@@ -4989,112 +2572,9 @@
     "ip": "212.192.156.10"
   },
   {
-    "hostname": "group-ib.ae",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "group-ib.co.uk",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "group-ib.de",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "group-ib.eu",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "group-ib.ru",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "group-ib.sg",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "group-ib.us",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "groupib.ae",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "groupib.sg",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "groupib.us",
-    "ips": [
-      "95.217.24.6"
-    ],
-    "ip": "95.217.24.6"
-  },
-  {
-    "hostname": "grozny.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "gu-st.ru",
-    "ips": [
-      "212.193.152.230",
-      "212.193.152.75",
-      "212.193.153.0",
-      "212.193.153.34",
-      "212.193.156.205",
-      "212.193.156.251",
-      "37.220.161.236",
-      "46.235.184.152",
-      "46.235.184.195",
-      "46.235.185.169",
-      "46.235.188.129",
-      "46.235.188.171",
-      "46.235.189.44",
-      "46.235.189.79",
-      "93.93.91.103",
-      "93.93.91.187",
-      "93.93.91.201",
-      "93.93.91.220",
-      "93.93.91.88"
-    ],
-    "ip": "212.193.152.230"
-  },
-  {
     "hostname": "gw2ru.com",
     "ips": [
       "185.79.236.51",
-      "38.134.148.170",
       "89.191.237.151"
     ],
     "ip": "185.79.236.51"
@@ -5105,27 +2585,6 @@
       "178.248.236.145"
     ],
     "ip": "178.248.236.145"
-  },
-  {
-    "hostname": "haicomdc.com",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "haicomdc.ru",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "haicomgroup.ru",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
   },
   {
     "hostname": "halvacard.ru",
@@ -5143,35 +2602,6 @@
       "81.19.72.55"
     ],
     "ip": "81.19.72.52"
-  },
-  {
-    "hostname": "hayya.ae",
-    "ips": [
-      "35.71.159.45",
-      "75.2.53.3"
-    ],
-    "ip": "35.71.159.45"
-  },
-  {
-    "hostname": "hello-doc.ru",
-    "ips": [
-      "153.51.115.133"
-    ],
-    "ip": "153.51.115.133"
-  },
-  {
-    "hostname": "hellodoc.app",
-    "ips": [
-      "153.51.115.133"
-    ],
-    "ip": "153.51.115.133"
-  },
-  {
-    "hostname": "hellodoc.ru",
-    "ips": [
-      "153.51.115.133"
-    ],
-    "ip": "153.51.115.133"
   },
   {
     "hostname": "hh.by",
@@ -5229,28 +2659,31 @@
       "36.189.230.50",
       "36.189.230.51",
       "36.189.230.52",
-      "45.253.17.31",
-      "45.253.17.32",
-      "45.253.17.33",
-      "45.253.17.34",
-      "45.253.17.35",
-      "45.253.17.36",
-      "45.253.17.37",
-      "45.253.17.38",
       "59.36.45.10",
       "59.36.45.11",
       "59.36.45.12",
       "59.36.45.13",
       "59.36.45.14",
       "59.36.45.15",
-      "59.36.45.17"
+      "59.36.45.17",
+      "124.166.228.91",
+      "124.166.228.92",
+      "124.166.228.93",
+      "124.166.228.94",
+      "124.166.228.95",
+      "124.166.228.96",
+      "124.166.228.97",
+      "124.166.228.98",
+      "222.192.186.75",
+      "222.192.186.76",
+      "222.192.186.77",
+      "222.192.186.78",
+      "222.192.186.83",
+      "222.192.186.84",
+      "222.192.186.93",
+      "222.192.186.94"
     ],
     "ip": "117.162.44.151"
-  },
-  {
-    "hostname": "home.arpa",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "home.bank",
@@ -5265,13 +2698,6 @@
       "178.248.233.80"
     ],
     "ip": "178.248.233.80"
-  },
-  {
-    "hostname": "hostland.ru",
-    "ips": [
-      "185.26.122.131"
-    ],
-    "ip": "185.26.122.131"
   },
   {
     "hostname": "hrtek.ru",
@@ -5296,28 +2722,6 @@
       "91.217.180.164"
     ],
     "ip": "91.217.180.161"
-  },
-  {
-    "hostname": "i-ola.ru",
-    "ips": [
-      "45.10.218.34"
-    ],
-    "ip": "45.10.218.34"
-  },
-  {
-    "hostname": "ibamoscow.ru",
-    "ips": [
-      "90.156.201.101",
-      "90.156.201.108",
-      "90.156.201.36",
-      "90.156.201.42"
-    ],
-    "ip": "90.156.201.101"
-  },
-  {
-    "hostname": "icbcmoscow.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "icq-download.com",
@@ -5409,11 +2813,6 @@
       "95.163.254.24"
     ],
     "ip": "95.163.254.24"
-  },
-  {
-    "hostname": "icq.lt",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "icq.mobi",
@@ -5521,11 +2920,6 @@
     "ip": "95.163.61.101"
   },
   {
-    "hostname": "icqmail.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "icqonline.com",
     "ips": [
       "178.237.20.20"
@@ -5603,44 +2997,11 @@
     "ip": "178.237.20.20"
   },
   {
-    "hostname": "id.ru",
-    "ips": [
-      "185.71.64.201"
-    ],
-    "ip": "185.71.64.201"
-  },
-  {
-    "hostname": "ideco.dev",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "ideco.ru",
-    "ips": [
-      "176.57.65.48"
-    ],
-    "ip": "176.57.65.48"
-  },
-  {
-    "hostname": "idecosoftware.ru",
-    "ips": [
-      "185.215.4.13"
-    ],
-    "ip": "185.215.4.13"
-  },
-  {
     "hostname": "idx5.ru",
     "ips": [
       "193.232.108.22"
     ],
     "ip": "193.232.108.22"
-  },
-  {
-    "hostname": "iguides.ru",
-    "ips": [
-      "31.184.219.213"
-    ],
-    "ip": "31.184.219.213"
   },
   {
     "hostname": "ilovesakura.ru",
@@ -5688,13 +3049,6 @@
     "ip": "213.180.204.177"
   },
   {
-    "hostname": "ingobank.ru",
-    "ips": [
-      "185.71.67.240"
-    ],
-    "ip": "185.71.67.240"
-  },
-  {
     "hostname": "inosmi.ru",
     "ips": [
       "194.190.139.41"
@@ -5709,34 +3063,12 @@
     "ip": "185.20.78.124"
   },
   {
-    "hostname": "insideok.ru",
-    "ips": [
-      "81.163.21.113"
-    ],
-    "ip": "81.163.21.113"
-  },
-  {
-    "hostname": "instant.arubanetworks.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "internal",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "internet.ru",
     "ips": [
       "89.221.239.2",
       "90.156.232.41"
     ],
     "ip": "89.221.239.2"
-  },
-  {
-    "hostname": "invalid",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "investpay.ru",
@@ -5751,13 +3083,6 @@
       "5.45.196.64"
     ],
     "ip": "5.45.196.64"
-  },
-  {
-    "hostname": "irk.ru",
-    "ips": [
-      "91.215.42.22"
-    ],
-    "ip": "91.215.42.22"
   },
   {
     "hostname": "irkutsk.ru",
@@ -5781,20 +3106,6 @@
     "ip": "178.130.128.54"
   },
   {
-    "hostname": "it-picnic.ru",
-    "ips": [
-      "5.35.16.82"
-    ],
-    "ip": "5.35.16.82"
-  },
-  {
-    "hostname": "it-piknik.ru",
-    "ips": [
-      "5.35.5.76"
-    ],
-    "ip": "5.35.5.76"
-  },
-  {
     "hostname": "it-territory.com",
     "ips": [
       "45.66.96.155"
@@ -5807,13 +3118,6 @@
       "178.248.238.12"
     ],
     "ip": "178.248.238.12"
-  },
-  {
-    "hostname": "itirex.ru",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
   },
   {
     "hostname": "ivanovo.ru",
@@ -5850,42 +3154,6 @@
     "ip": "80.67.43.1"
   },
   {
-    "hostname": "ixbt.com",
-    "ips": [
-      "91.208.42.67"
-    ],
-    "ip": "91.208.42.67"
-  },
-  {
-    "hostname": "ixbt.games",
-    "ips": [
-      "91.208.42.76"
-    ],
-    "ip": "91.208.42.76"
-  },
-  {
-    "hostname": "ixbt.market",
-    "ips": [
-      "91.208.42.123"
-    ],
-    "ip": "91.208.42.123"
-  },
-  {
-    "hostname": "ixbt.media",
-    "ips": [
-      "185.215.4.27"
-    ],
-    "ip": "185.215.4.27"
-  },
-  {
-    "hostname": "ixbt.pro",
-    "ips": [
-      "92.223.84.84",
-      "92.38.145.145"
-    ],
-    "ip": "92.223.84.84"
-  },
-  {
     "hostname": "ixbt.ru",
     "ips": [
       "81.19.72.52",
@@ -5894,25 +3162,6 @@
       "81.19.72.55"
     ],
     "ip": "81.19.72.52"
-  },
-  {
-    "hostname": "ixbt.shop",
-    "ips": [
-      "176.57.64.62"
-    ],
-    "ip": "176.57.64.62"
-  },
-  {
-    "hostname": "ixbt.site",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "ixbt.video",
-    "ips": [
-      "91.208.42.123"
-    ],
-    "ip": "91.208.42.123"
   },
   {
     "hostname": "izbirkom.ru",
@@ -5934,11 +3183,6 @@
       "88.205.249.1"
     ],
     "ip": "88.205.249.1"
-  },
-  {
-    "hostname": "jar.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "jfn.su",
@@ -5964,121 +3208,100 @@
   {
     "hostname": "jivo.chat",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivo.ru",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivochat.co.in",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivochat.co.za",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivochat.com",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivochat.com.br",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivochat.com.co",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivochat.com.pe",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivochat.com.tr",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivochat.de",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivochat.es",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivochat.ru",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivosite.com",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
   },
   {
     "hostname": "jivosite.ru",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
-  },
-  {
-    "hostname": "joyreactor.cc",
-    "ips": [
-      "51.68.155.228"
-    ],
-    "ip": "51.68.155.228"
   },
   {
     "hostname": "jpmorgan.ru",
@@ -6104,18 +3327,6 @@
     "ip": "178.130.128.39"
   },
   {
-    "hostname": "justveryok.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "jx5.ru",
-    "ips": [
-      "188.72.103.101"
-    ],
-    "ip": "188.72.103.101"
-  },
-  {
     "hostname": "k-bnk.ru",
     "ips": [
       "194.84.19.25"
@@ -6123,37 +3334,11 @@
     "ip": "194.84.19.25"
   },
   {
-    "hostname": "kakpishem.ru",
-    "ips": [
-      "92.53.96.143"
-    ],
-    "ip": "92.53.96.143"
-  },
-  {
-    "hostname": "kalmykia.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
     "hostname": "kaluga.ru",
     "ips": [
       "62.148.128.14"
     ],
     "ip": "62.148.128.14"
-  },
-  {
-    "hostname": "kamchatka.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "kamkombank.ru",
-    "ips": [
-      "91.215.42.8"
-    ],
-    "ip": "91.215.42.8"
   },
   {
     "hostname": "kanzlerdaddy.ru",
@@ -6176,18 +3361,6 @@
       "178.130.128.40"
     ],
     "ip": "178.130.128.40"
-  },
-  {
-    "hostname": "kartaslov.ru",
-    "ips": [
-      "212.41.8.150"
-    ],
-    "ip": "212.41.8.150"
-  },
-  {
-    "hostname": "kaspersky-labs.com",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "kaspersky.be",
@@ -6281,13 +3454,6 @@
     "ip": "185.85.15.46"
   },
   {
-    "hostname": "kaspersky.com.pl",
-    "ips": [
-      "87.98.236.253"
-    ],
-    "ip": "87.98.236.253"
-  },
-  {
     "hostname": "kaspersky.com.tr",
     "ips": [
       "185.85.15.46"
@@ -6328,13 +3494,6 @@
       "185.85.15.46"
     ],
     "ip": "185.85.15.46"
-  },
-  {
-    "hostname": "kaspersky.dz",
-    "ips": [
-      "54.36.111.50"
-    ],
-    "ip": "54.36.111.50"
   },
   {
     "hostname": "kaspersky.es",
@@ -6435,13 +3594,6 @@
     "ip": "185.85.15.46"
   },
   {
-    "hostname": "kazanexpress.ru",
-    "ips": [
-      "158.160.102.60"
-    ],
-    "ip": "158.160.102.60"
-  },
-  {
     "hostname": "kbb.ru",
     "ips": [
       "185.65.148.128"
@@ -6456,13 +3608,6 @@
     "ip": "85.172.190.133"
   },
   {
-    "hostname": "kchr.ru",
-    "ips": [
-      "91.215.43.43"
-    ],
-    "ip": "91.215.43.43"
-  },
-  {
     "hostname": "kemerovo.ru",
     "ips": [
       "178.248.239.182"
@@ -6470,21 +3615,11 @@
     "ip": "178.248.239.182"
   },
   {
-    "hostname": "keyboardmen.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "keyx5.ru",
     "ips": [
       "193.232.108.22"
     ],
     "ip": "193.232.108.22"
-  },
-  {
-    "hostname": "khabarovsk.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "khakassia.ru",
@@ -6509,13 +3644,6 @@
     "ip": "212.19.3.133"
   },
   {
-    "hostname": "killercb.ru",
-    "ips": [
-      "46.254.21.127"
-    ],
-    "ip": "46.254.21.127"
-  },
-  {
     "hostname": "kinescopecdn.net",
     "ips": [
       "193.238.46.247",
@@ -6538,14 +3666,6 @@
     "ip": "213.180.199.9"
   },
   {
-    "hostname": "kinorium.com",
-    "ips": [
-      "178.72.155.244",
-      "52.212.68.201"
-    ],
-    "ip": "178.72.155.244"
-  },
-  {
     "hostname": "kion.ru",
     "ips": [
       "185.65.148.187"
@@ -6560,20 +3680,6 @@
     "ip": "87.226.192.100"
   },
   {
-    "hostname": "kis.v2.scr.kaspersky-labs.com",
-    "ips": [
-      "185.85.13.154"
-    ],
-    "ip": "185.85.13.154"
-  },
-  {
-    "hostname": "klinikabudzdorov.ru",
-    "ips": [
-      "95.129.238.92"
-    ],
-    "ip": "95.129.238.92"
-  },
-  {
     "hostname": "knightspeak.com",
     "ips": [
       "45.66.96.36"
@@ -6581,35 +3687,11 @@
     "ip": "45.66.96.36"
   },
   {
-    "hostname": "kod.ru",
-    "ips": [
-      "95.129.238.47"
-    ],
-    "ip": "95.129.238.47"
-  },
-  {
-    "hostname": "koddobra.ru",
-    "ips": [
-      "185.165.123.206"
-    ],
-    "ip": "185.165.123.206"
-  },
-  {
-    "hostname": "koenig.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "kontur-inc.com",
     "ips": [
       "46.17.203.154"
     ],
     "ip": "46.17.203.154"
-  },
-  {
-    "hostname": "kontur.host",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "kontur.ru",
@@ -6635,37 +3717,11 @@
     "ip": "178.130.128.20"
   },
   {
-    "hostname": "koshelev-bank.ru",
-    "ips": [
-      "188.225.19.29"
-    ],
-    "ip": "188.225.19.29"
-  },
-  {
     "hostname": "kostroma.ru",
     "ips": [
       "85.113.212.69"
     ],
     "ip": "85.113.212.69"
-  },
-  {
-    "hostname": "kp.yandex.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "krasnodar.su",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "krasnoeibeloe.ru",
-    "ips": [
-      "95.181.177.105"
-    ],
-    "ip": "95.181.177.105"
   },
   {
     "hostname": "krasnoyarsk.ru",
@@ -6682,13 +3738,6 @@
       "95.173.136.72"
     ],
     "ip": "95.173.136.70"
-  },
-  {
-    "hostname": "kremlinbank.ru",
-    "ips": [
-      "91.215.42.238"
-    ],
-    "ip": "91.215.42.238"
   },
   {
     "hostname": "ksn-cinfo-geo.kaspersky-labs.com",
@@ -6798,7 +3847,9 @@
       "79.133.169.64",
       "79.133.169.70",
       "79.133.170.25",
-      "79.133.170.48"
+      "79.133.170.48",
+      "37.203.128.96",
+      "37.203.129.85"
     ],
     "ip": "193.238.132.73"
   },
@@ -6817,7 +3868,9 @@
       "79.133.170.48",
       "79.133.171.3",
       "79.133.171.34",
-      "79.133.171.38"
+      "79.133.171.38",
+      "37.203.128.75",
+      "37.203.129.65"
     ],
     "ip": "193.238.133.21"
   },
@@ -6855,7 +3908,9 @@
       "79.133.170.3",
       "79.133.171.3",
       "79.133.171.34",
-      "79.133.171.38"
+      "79.133.171.38",
+      "37.203.128.96",
+      "37.203.129.72"
     ],
     "ip": "193.238.132.24"
   },
@@ -6888,7 +3943,11 @@
       "79.133.170.48",
       "79.133.171.3",
       "79.133.171.34",
-      "79.133.171.42"
+      "79.133.171.42",
+      "37.203.128.66",
+      "37.203.128.75",
+      "37.203.128.81",
+      "37.203.129.85"
     ],
     "ip": "193.238.132.24"
   },
@@ -6910,7 +3969,10 @@
       "79.133.169.84",
       "79.133.170.25",
       "79.133.170.3",
-      "79.133.170.48"
+      "79.133.170.48",
+      "37.203.128.75",
+      "37.203.128.96",
+      "37.203.129.65"
     ],
     "ip": "193.238.132.24"
   },
@@ -6931,7 +3993,10 @@
       "79.133.168.40",
       "79.133.169.22",
       "79.133.169.46",
-      "79.133.170.3"
+      "79.133.170.3",
+      "37.203.128.75",
+      "37.203.128.96",
+      "37.203.129.65"
     ],
     "ip": "193.238.132.71"
   },
@@ -6962,7 +4027,9 @@
       "79.133.170.69",
       "79.133.171.22",
       "79.133.171.54",
-      "79.133.171.57"
+      "79.133.171.57",
+      "37.203.128.18",
+      "37.203.129.88"
     ],
     "ip": "193.238.132.54"
   },
@@ -6997,7 +4064,9 @@
       "79.133.170.69",
       "79.133.171.22",
       "79.133.171.54",
-      "79.133.171.60"
+      "79.133.171.60",
+      "37.203.128.18",
+      "37.203.129.88"
     ],
     "ip": "193.238.132.54"
   },
@@ -7029,7 +4098,8 @@
       "79.133.170.69",
       "79.133.171.22",
       "79.133.171.54",
-      "79.133.171.57"
+      "79.133.171.57",
+      "37.203.128.18"
     ],
     "ip": "193.238.132.54"
   },
@@ -7067,7 +4137,8 @@
       "79.133.170.23",
       "79.133.170.38",
       "79.133.170.48",
-      "79.133.171.42"
+      "79.133.171.42",
+      "37.203.129.69"
     ],
     "ip": "193.238.132.24"
   },
@@ -7107,7 +4178,10 @@
       "79.133.170.38",
       "79.133.170.48",
       "79.133.171.42",
-      "79.133.171.47"
+      "79.133.171.47",
+      "37.203.128.66",
+      "37.203.128.87",
+      "37.203.129.69"
     ],
     "ip": "193.238.132.24"
   },
@@ -7184,7 +4258,9 @@
       "79.133.168.12",
       "79.133.169.64",
       "79.133.169.70",
-      "79.133.170.48"
+      "79.133.170.48",
+      "37.203.128.96",
+      "37.203.129.85"
     ],
     "ip": "193.238.132.73"
   },
@@ -7207,7 +4283,9 @@
       "79.133.170.25",
       "79.133.170.3",
       "79.133.171.3",
-      "79.133.171.34"
+      "79.133.171.34",
+      "37.203.129.85",
+      "37.203.129.91"
     ],
     "ip": "193.238.132.73"
   },
@@ -7231,7 +4309,8 @@
       "79.133.170.48",
       "79.133.171.3",
       "79.133.171.34",
-      "79.133.171.38"
+      "79.133.171.38",
+      "37.203.128.75"
     ],
     "ip": "193.238.133.21"
   },
@@ -7289,7 +4368,9 @@
       "79.133.170.48",
       "79.133.171.3",
       "79.133.171.34",
-      "79.133.171.38"
+      "79.133.171.38",
+      "37.203.128.96",
+      "37.203.129.72"
     ],
     "ip": "193.238.132.24"
   },
@@ -7327,7 +4408,9 @@
       "79.133.170.43",
       "79.133.170.48",
       "79.133.171.34",
-      "79.133.171.38"
+      "79.133.171.38",
+      "37.203.128.96",
+      "37.203.129.72"
     ],
     "ip": "193.238.132.24"
   },
@@ -7362,7 +4445,11 @@
       "79.133.170.38",
       "79.133.170.48",
       "79.133.171.34",
-      "79.133.171.42"
+      "79.133.171.42",
+      "37.203.128.66",
+      "37.203.128.75",
+      "37.203.128.81",
+      "37.203.129.85"
     ],
     "ip": "193.238.132.24"
   },
@@ -7394,14 +4481,13 @@
       "79.133.170.29",
       "79.133.170.48",
       "79.133.171.34",
-      "79.133.171.42"
+      "79.133.171.42",
+      "37.203.128.66",
+      "37.203.128.75",
+      "37.203.128.81",
+      "37.203.129.85"
     ],
     "ip": "193.238.132.24"
-  },
-  {
-    "hostname": "ktalk.host",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "ktalk.ru",
@@ -7411,18 +4497,6 @@
     "ip": "46.17.203.9"
   },
   {
-    "hostname": "ktech.team",
-    "ips": [
-      "91.218.228.51"
-    ],
-    "ip": "91.218.228.51"
-  },
-  {
-    "hostname": "kuban.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "kubankredit.ru",
     "ips": [
       "178.248.238.35"
@@ -7430,58 +4504,11 @@
     "ip": "178.248.238.35"
   },
   {
-    "hostname": "kuper.ru",
-    "ips": [
-      "194.190.0.50"
-    ],
-    "ip": "194.190.0.50"
-  },
-  {
     "hostname": "kurgan.ru",
     "ips": [
       "141.8.192.184"
     ],
     "ip": "141.8.192.184"
-  },
-  {
-    "hostname": "kursk.ru",
-    "ips": [
-      "185.71.67.154"
-    ],
-    "ip": "185.71.67.154"
-  },
-  {
-    "hostname": "kuzbank.ru",
-    "ips": [
-      "185.129.101.97"
-    ],
-    "ip": "185.129.101.97"
-  },
-  {
-    "hostname": "lamoda.ru",
-    "ips": [
-      "91.221.165.156"
-    ],
-    "ip": "91.221.165.156"
-  },
-  {
-    "hostname": "lan",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "lanta.ru",
-    "ips": [
-      "185.71.67.174"
-    ],
-    "ip": "185.71.67.174"
-  },
-  {
-    "hostname": "leike.cc",
-    "ips": [
-      "47.96.63.184"
-    ],
-    "ip": "47.96.63.184"
   },
   {
     "hostname": "lenta.com",
@@ -7505,32 +4532,11 @@
     "ip": "178.248.233.150"
   },
   {
-    "hostname": "lexgarant.com",
-    "ips": [
-      "185.26.114.51"
-    ],
-    "ip": "185.26.114.51"
-  },
-  {
     "hostname": "lifestyle-tec.ru",
     "ips": [
       "178.130.128.39"
     ],
     "ip": "178.130.128.39"
-  },
-  {
-    "hostname": "ligadobra.ru",
-    "ips": [
-      "176.57.67.28"
-    ],
-    "ip": "176.57.67.28"
-  },
-  {
-    "hostname": "ligastavok-csr.ru",
-    "ips": [
-      "95.163.244.136"
-    ],
-    "ip": "95.163.244.136"
   },
   {
     "hostname": "ligastavok.ru",
@@ -7566,11 +4572,6 @@
     "ip": "193.26.19.101"
   },
   {
-    "hostname": "local",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "local.adguard.org",
     "ips": [
       "94.140.14.247"
@@ -7578,39 +4579,10 @@
     "ip": "94.140.14.247"
   },
   {
-    "hostname": "localdomain",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "localhost",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "localhost.ptlogin2.qq.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "localhost.sec.qq.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "localhost.weixin.qq.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "localhost.work.weixin.qq.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "lockobank.ru",
     "ips": [
-      "91.205.183.83"
+      "91.205.183.83",
+      "91.205.181.83"
     ],
     "ip": "91.205.183.83"
   },
@@ -7620,18 +4592,6 @@
       "95.163.218.201"
     ],
     "ip": "95.163.218.201"
-  },
-  {
-    "hostname": "log.strm.yandex.ru",
-    "ips": [
-      "141.8.134.77"
-    ],
-    "ip": "141.8.134.77"
-  },
-  {
-    "hostname": "lovina.app",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "loyalnost-adv.ozon.ru",
@@ -7647,28 +4607,6 @@
       "212.14.192.143"
     ],
     "ip": "212.14.192.143"
-  },
-  {
-    "hostname": "magnit.com",
-    "ips": [
-      "45.89.26.245"
-    ],
-    "ip": "45.89.26.245"
-  },
-  {
-    "hostname": "magnit.ru",
-    "ips": [
-      "155.212.234.29"
-    ],
-    "ip": "155.212.234.29"
-  },
-  {
-    "hostname": "mail-carrotquest.io",
-    "ips": [
-      "77.244.217.254",
-      "95.213.181.3"
-    ],
-    "ip": "77.244.217.254"
   },
   {
     "hostname": "mail.ru",
@@ -7687,13 +4625,6 @@
     "ip": "178.237.20.20"
   },
   {
-    "hostname": "malotogo.ru",
-    "ips": [
-      "185.114.247.102"
-    ],
-    "ip": "185.114.247.102"
-  },
-  {
     "hostname": "mari-el.ru",
     "ips": [
       "85.193.74.45",
@@ -7707,13 +4638,6 @@
       "77.40.0.2"
     ],
     "ip": "77.40.0.2"
-  },
-  {
-    "hostname": "marine.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
   },
   {
     "hostname": "maritimebank.com",
@@ -7769,11 +4693,6 @@
     "ip": "77.88.21.119"
   },
   {
-    "hostname": "mc.yandex.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "mc.yandex.ru",
     "ips": [
       "77.88.21.119",
@@ -7788,23 +4707,6 @@
       "45.87.133.80"
     ],
     "ip": "45.87.133.80"
-  },
-  {
-    "hostname": "mcbank.ru",
-    "ips": [
-      "185.71.64.167"
-    ],
-    "ip": "185.71.64.167"
-  },
-  {
-    "hostname": "mcc250.pub.3gppnetwork.org",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "mcs.st",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "mdd.yandex.net",
@@ -7839,41 +4741,6 @@
     "ip": "193.238.132.71"
   },
   {
-    "hostname": "medflex.ru",
-    "ips": [
-      "95.143.186.230"
-    ],
-    "ip": "95.143.186.230"
-  },
-  {
-    "hostname": "mediumquality.ru",
-    "ips": [
-      "176.57.67.103"
-    ],
-    "ip": "176.57.67.103"
-  },
-  {
-    "hostname": "medlock.ru",
-    "ips": [
-      "5.188.57.75"
-    ],
-    "ip": "5.188.57.75"
-  },
-  {
-    "hostname": "medrocket.me",
-    "ips": [
-      "5.188.57.75"
-    ],
-    "ip": "5.188.57.75"
-  },
-  {
-    "hostname": "medrocket.ru",
-    "ips": [
-      "5.188.57.75"
-    ],
-    "ip": "5.188.57.75"
-  },
-  {
     "hostname": "medsi-premium.ru",
     "ips": [
       "212.109.215.240"
@@ -7888,30 +4755,11 @@
     "ip": "212.109.215.240"
   },
   {
-    "hostname": "medsi.pro",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "medsi.ru",
     "ips": [
       "212.109.215.214"
     ],
     "ip": "212.109.215.214"
-  },
-  {
-    "hostname": "medtochka.ru",
-    "ips": [
-      "82.202.251.59"
-    ],
-    "ip": "82.202.251.59"
-  },
-  {
-    "hostname": "megabitus.com",
-    "ips": [
-      "51.250.84.255"
-    ],
-    "ip": "51.250.84.255"
   },
   {
     "hostname": "megafon.com",
@@ -7938,18 +4786,6 @@
     "ip": "193.232.168.26"
   },
   {
-    "hostname": "megamarket.ru",
-    "ips": [
-      "91.206.127.39"
-    ],
-    "ip": "91.206.127.39"
-  },
-  {
-    "hostname": "megamarket.tech",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "megapteka.ru",
     "ips": [
       "178.248.238.243"
@@ -7957,37 +4793,11 @@
     "ip": "178.248.238.243"
   },
   {
-    "hostname": "mel.fm",
-    "ips": [
-      "185.137.232.148"
-    ],
-    "ip": "185.137.232.148"
-  },
-  {
-    "hostname": "melfm.ru",
-    "ips": [
-      "185.137.232.148"
-    ],
-    "ip": "185.137.232.148"
-  },
-  {
-    "hostname": "memealerts.com",
-    "ips": [
-      "91.215.42.81"
-    ],
-    "ip": "91.215.42.81"
-  },
-  {
     "hostname": "metallinvestbank.ru",
     "ips": [
       "194.84.190.148"
     ],
     "ip": "194.84.190.148"
-  },
-  {
-    "hostname": "meteofor.st",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "meteoinfo.ru",
@@ -8009,13 +4819,6 @@
       "194.84.190.148"
     ],
     "ip": "194.84.190.148"
-  },
-  {
-    "hostname": "metrics.21-school.ru",
-    "ips": [
-      "91.221.165.183"
-    ],
-    "ip": "91.221.165.183"
   },
   {
     "hostname": "metrics.viqeo.tv",
@@ -8041,51 +4844,11 @@
     "ip": "87.250.251.77"
   },
   {
-    "hostname": "metrika.yandex.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "metrika.yandex.ru",
     "ips": [
       "87.250.251.77"
     ],
     "ip": "87.250.251.77"
-  },
-  {
-    "hostname": "metro-cc.ru",
-    "ips": [
-      "95.181.177.3"
-    ],
-    "ip": "95.181.177.3"
-  },
-  {
-    "hostname": "metro.spb.ru",
-    "ips": [
-      "178.176.229.209"
-    ],
-    "ip": "178.176.229.209"
-  },
-  {
-    "hostname": "mfa.center",
-    "ips": [
-      "85.193.71.82"
-    ],
-    "ip": "85.193.71.82"
-  },
-  {
-    "hostname": "mfk-bank.ru",
-    "ips": [
-      "194.58.89.97"
-    ],
-    "ip": "194.58.89.97"
-  },
-  {
-    "hostname": "mfk-t-finance.ru",
-    "ips": [
-      "178.210.92.7"
-    ],
-    "ip": "178.210.92.7"
   },
   {
     "hostname": "mgfn.ru",
@@ -8103,23 +4866,6 @@
     "ip": "195.133.255.86"
   },
   {
-    "hostname": "mhcb.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "mhcbr.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "mil.ru",
-    "ips": [
-      "212.192.156.38"
-    ],
-    "ip": "212.192.156.38"
-  },
-  {
     "hostname": "mind-box.ru",
     "ips": [
       "178.248.234.187"
@@ -8132,13 +4878,6 @@
       "178.248.234.187"
     ],
     "ip": "178.248.234.187"
-  },
-  {
-    "hostname": "mindbox.cloud",
-    "ips": [
-      "158.160.211.37"
-    ],
-    "ip": "158.160.211.37"
   },
   {
     "hostname": "mindbox.group",
@@ -8183,18 +4922,6 @@
     "ip": "178.237.20.20"
   },
   {
-    "hostname": "mironline.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "mirpayonline.ru",
-    "ips": [
-      "185.80.234.174"
-    ],
-    "ip": "185.80.234.174"
-  },
-  {
     "hostname": "mkb.ru",
     "ips": [
       "93.92.113.12"
@@ -8207,20 +4934,6 @@
       "185.5.138.249"
     ],
     "ip": "185.5.138.249"
-  },
-  {
-    "hostname": "mm.ru",
-    "ips": [
-      "158.160.102.60"
-    ],
-    "ip": "158.160.102.60"
-  },
-  {
-    "hostname": "mnogolososya.ru",
-    "ips": [
-      "158.160.150.74"
-    ],
-    "ip": "158.160.150.74"
   },
   {
     "hostname": "mobile-bb.com",
@@ -8245,13 +4958,6 @@
     "ip": "178.237.20.20"
   },
   {
-    "hostname": "modulbank.ru",
-    "ips": [
-      "185.169.155.187"
-    ],
-    "ip": "185.169.155.187"
-  },
-  {
     "hostname": "moex.com",
     "ips": [
       "85.118.181.8"
@@ -8273,23 +4979,6 @@
     "ip": "185.111.86.11"
   },
   {
-    "hostname": "mordovia.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "more.tv",
-    "ips": [
-      "212.193.147.144",
-      "212.193.147.145",
-      "212.193.153.131",
-      "212.193.153.139"
-    ],
-    "ip": "212.193.147.144"
-  },
-  {
     "hostname": "mos.ru",
     "ips": [
       "212.11.151.56",
@@ -8308,11 +4997,6 @@
     "ip": "91.198.98.140"
   },
   {
-    "hostname": "moscow",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "mosgorzdrav.ru",
     "ips": [
       "212.45.30.1",
@@ -8329,25 +5013,6 @@
     "ip": "178.178.127.20"
   },
   {
-    "hostname": "mosmetro.tech",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "mospat.ru",
-    "ips": [
-      "176.99.9.44"
-    ],
-    "ip": "176.99.9.44"
-  },
-  {
-    "hostname": "mosreg.ru",
-    "ips": [
-      "185.169.155.145"
-    ],
-    "ip": "185.169.155.145"
-  },
-  {
     "hostname": "movika.com",
     "ips": [
       "217.20.155.54"
@@ -8362,36 +5027,11 @@
     "ip": "185.62.202.8"
   },
   {
-    "hostname": "mpgw-my.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "mradx.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "mrgcdn.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "ms.dzen.ru",
     "ips": [
       "95.163.218.255"
     ],
     "ip": "95.163.218.255"
-  },
-  {
-    "hostname": "ms.vk.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "ms.vk.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "mspbank.ru",
@@ -8406,11 +5046,6 @@
       "37.130.193.75"
     ],
     "ip": "37.130.193.75"
-  },
-  {
-    "hostname": "mts-ws.net",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "mts.ru",
@@ -8434,40 +5069,12 @@
     "ip": "185.163.159.154"
   },
   {
-    "hostname": "mtsmedia.ru",
-    "ips": [
-      "185.161.67.201"
-    ],
-    "ip": "185.161.67.201"
-  },
-  {
-    "hostname": "multifactor.ru",
-    "ips": [
-      "31.31.197.11"
-    ],
-    "ip": "31.31.197.11"
-  },
-  {
-    "hostname": "murmansk.ru",
-    "ips": [
-      "77.222.55.71"
-    ],
-    "ip": "77.222.55.71"
-  },
-  {
     "hostname": "mvideo.edna.io",
     "ips": [
       "91.213.158.233",
       "91.213.158.234"
     ],
     "ip": "91.213.158.233"
-  },
-  {
-    "hostname": "mvideo.ru",
-    "ips": [
-      "185.71.67.88"
-    ],
-    "ip": "185.71.67.88"
   },
   {
     "hostname": "mvk.com",
@@ -8482,31 +5089,11 @@
     "ip": "87.240.129.133"
   },
   {
-    "hostname": "mvs-bank.ru",
-    "ips": [
-      "195.161.62.167"
-    ],
-    "ip": "195.161.62.167"
-  },
-  {
-    "hostname": "my-manager-account.com",
-    "ips": [
-      "35.71.159.45",
-      "75.2.53.3"
-    ],
-    "ip": "35.71.159.45"
-  },
-  {
     "hostname": "my-tbank.ru",
     "ips": [
       "178.130.129.101"
     ],
     "ip": "178.130.129.101"
-  },
-  {
-    "hostname": "my.com",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "my.games",
@@ -8515,16 +5102,6 @@
       "95.163.135.67"
     ],
     "ip": "45.66.97.60"
-  },
-  {
-    "hostname": "my.router",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "myadx.net",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "myapelsin.ru",
@@ -8543,39 +5120,11 @@
     "ip": "217.20.152.226"
   },
   {
-    "hostname": "myenvy.ru",
-    "ips": [
-      "185.87.196.12"
-    ],
-    "ip": "185.87.196.12"
-  },
-  {
     "hostname": "mymts.ru",
     "ips": [
       "178.248.238.27"
     ],
     "ip": "178.248.238.27"
-  },
-  {
-    "hostname": "myoffice.ru",
-    "ips": [
-      "193.32.60.27"
-    ],
-    "ip": "193.32.60.27"
-  },
-  {
-    "hostname": "myoffice.team",
-    "ips": [
-      "193.32.63.30"
-    ],
-    "ip": "193.32.63.30"
-  },
-  {
-    "hostname": "myspar.ru",
-    "ips": [
-      "185.165.123.103"
-    ],
-    "ip": "185.165.123.103"
   },
   {
     "hostname": "mytopf.com",
@@ -8592,27 +5141,6 @@
     "ip": "90.156.232.26"
   },
   {
-    "hostname": "nalchik.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "nalog.ru",
-    "ips": [
-      "195.208.66.236"
-    ],
-    "ip": "195.208.66.236"
-  },
-  {
-    "hostname": "narod.ru",
-    "ips": [
-      "31.77.78.74"
-    ],
-    "ip": "31.77.78.74"
-  },
-  {
     "hostname": "nationalclearingcentre.ru",
     "ips": [
       "85.118.181.6"
@@ -8627,54 +5155,25 @@
     "ip": "87.250.251.92"
   },
   {
-    "hostname": "nbki.ru",
-    "ips": [
-      "185.178.208.109"
-    ],
-    "ip": "185.178.208.109"
-  },
-  {
-    "hostname": "neon.click",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "netcraze.club",
     "ips": [
-      "178.250.154.58",
-      "87.228.71.67",
-      "95.213.212.50"
+      "178.250.154.58"
     ],
     "ip": "178.250.154.58"
   },
   {
     "hostname": "netcraze.link",
     "ips": [
-      "178.250.154.58",
-      "5.35.2.42",
-      "87.228.71.67",
-      "95.213.212.50"
+      "178.250.154.58"
     ],
     "ip": "178.250.154.58"
   },
   {
     "hostname": "netcraze.pro",
     "ips": [
-      "178.250.154.58",
-      "5.35.2.42",
-      "87.228.71.67",
-      "95.213.212.50"
+      "178.250.154.58"
     ],
     "ip": "178.250.154.58"
-  },
-  {
-    "hostname": "netcraze.ru",
-    "ips": [
-      "5.35.2.35",
-      "84.38.177.194",
-      "95.213.212.60"
-    ],
-    "ip": "5.35.2.35"
   },
   {
     "hostname": "netmonet.co",
@@ -8697,39 +5196,6 @@
       "185.73.195.108"
     ],
     "ip": "185.73.194.77"
-  },
-  {
-    "hostname": "ngenix.net",
-    "ips": [
-      "195.209.80.63",
-      "195.209.80.89",
-      "46.235.184.196",
-      "46.235.184.44",
-      "46.235.184.55",
-      "46.235.185.8",
-      "46.235.189.127"
-    ],
-    "ip": "195.209.80.63"
-  },
-  {
-    "hostname": "nic.ru",
-    "ips": [
-      "31.177.76.4",
-      "31.177.80.4"
-    ],
-    "ip": "31.177.76.4"
-  },
-  {
-    "hostname": "nichost.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "nico-bank.ru",
-    "ips": [
-      "91.215.42.53"
-    ],
-    "ip": "91.215.42.53"
   },
   {
     "hostname": "nipbank.ru",
@@ -8760,13 +5226,6 @@
     "ip": "185.65.150.164"
   },
   {
-    "hostname": "norvikbank.ru",
-    "ips": [
-      "95.181.181.57"
-    ],
-    "ip": "95.181.181.57"
-  },
-  {
     "hostname": "noticias-rt.com",
     "ips": [
       "185.79.236.175",
@@ -8775,26 +5234,12 @@
     "ip": "185.79.236.175"
   },
   {
-    "hostname": "notik.ru",
-    "ips": [
-      "164.138.100.243"
-    ],
-    "ip": "164.138.100.243"
-  },
-  {
     "hostname": "notimundo.press",
     "ips": [
       "185.79.236.175",
       "89.191.237.193"
     ],
     "ip": "185.79.236.175"
-  },
-  {
-    "hostname": "nov.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
   },
   {
     "hostname": "novikom.ru",
@@ -8818,13 +5263,6 @@
     "ip": "89.251.96.76"
   },
   {
-    "hostname": "ns-bank.ru",
-    "ips": [
-      "212.109.197.151"
-    ],
-    "ip": "212.109.197.151"
-  },
-  {
     "hostname": "nsd.ru",
     "ips": [
       "85.118.181.77"
@@ -8839,58 +5277,12 @@
     "ip": "89.251.96.76"
   },
   {
-    "hostname": "nskbl.ru",
-    "ips": [
-      "109.232.248.72"
-    ],
-    "ip": "109.232.248.72"
-  },
-  {
-    "hostname": "nspk.ru",
-    "ips": [
-      "194.190.0.23"
-    ],
-    "ip": "194.190.0.23"
-  },
-  {
     "hostname": "o-courier.ru",
     "ips": [
       "185.73.193.68",
       "185.73.194.82"
     ],
     "ip": "185.73.193.68"
-  },
-  {
-    "hostname": "o3.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "o3t.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "o3team.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "oasisauth.h3c.com",
-    "ips": [
-      "101.42.30.13"
-    ],
-    "ip": "101.42.30.13"
-  },
-  {
-    "hostname": "obr03.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "obs.mts.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "ocourier.ru",
@@ -8915,11 +5307,6 @@
       "5.61.21.121"
     ],
     "ip": "217.20.157.145"
-  },
-  {
-    "hostname": "odnoklasniki.ua",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "odnoklassniki.am",
@@ -8978,13 +5365,6 @@
     "ip": "217.20.157.145"
   },
   {
-    "hostname": "ognihome.com",
-    "ips": [
-      "91.201.52.210"
-    ],
-    "ip": "91.201.52.210"
-  },
-  {
     "hostname": "ok.me",
     "ips": [
       "217.20.155.6",
@@ -9002,13 +5382,6 @@
     "ip": "217.20.157.145"
   },
   {
-    "hostname": "okbank.ru",
-    "ips": [
-      "185.71.64.153"
-    ],
-    "ip": "185.71.64.153"
-  },
-  {
     "hostname": "okcdn.ru",
     "ips": [
       "217.20.152.226",
@@ -9018,30 +5391,11 @@
     "ip": "217.20.152.226"
   },
   {
-    "hostname": "okko.sport",
-    "ips": [
-      "109.238.90.217"
-    ],
-    "ip": "109.238.90.217"
-  },
-  {
-    "hostname": "okko.tv",
-    "ips": [
-      "185.169.155.118"
-    ],
-    "ip": "185.169.155.118"
-  },
-  {
     "hostname": "okkoapi.tv",
     "ips": [
       "31.132.34.2"
     ],
     "ip": "31.132.34.2"
-  },
-  {
-    "hostname": "okl.lt",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "oknovrossiu.ru",
@@ -9071,44 +5425,11 @@
     "ip": "217.20.147.7"
   },
   {
-    "hostname": "oms.karelia.ru",
-    "ips": [
-      "77.222.57.5"
-    ],
-    "ip": "77.222.57.5"
-  },
-  {
     "hostname": "omsk.ru",
     "ips": [
       "217.151.17.30"
     ],
     "ip": "217.151.17.30"
-  },
-  {
-    "hostname": "on-media.ru",
-    "ips": [
-      "83.217.221.247"
-    ],
-    "ip": "83.217.221.247"
-  },
-  {
-    "hostname": "oneme.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "onlyjobs.ru",
-    "ips": [
-      "95.163.244.134"
-    ],
-    "ip": "95.163.244.134"
-  },
-  {
-    "hostname": "ooc-school.ru",
-    "ips": [
-      "185.105.110.4"
-    ],
-    "ip": "185.105.110.4"
   },
   {
     "hostname": "opennet.dev",
@@ -9130,18 +5451,6 @@
       "193.169.35.202"
     ],
     "ip": "193.169.35.202"
-  },
-  {
-    "hostname": "orbank.ru",
-    "ips": [
-      "185.178.208.87"
-    ],
-    "ip": "185.178.208.87"
-  },
-  {
-    "hostname": "oryol.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "oskelly.ru",
@@ -9167,24 +5476,9 @@
   {
     "hostname": "otello.ru",
     "ips": [
-      "185.129.102.38",
       "91.236.51.50"
     ],
-    "ip": "185.129.102.38"
-  },
-  {
-    "hostname": "otpbank.ru",
-    "ips": [
-      "91.221.165.177"
-    ],
-    "ip": "91.221.165.177"
-  },
-  {
-    "hostname": "otzovik.com",
-    "ips": [
-      "31.41.158.200"
-    ],
-    "ip": "31.41.158.200"
+    "ip": "91.236.51.50"
   },
   {
     "hostname": "ovcl.ru",
@@ -9241,26 +5535,6 @@
     "ip": "194.9.211.128"
   },
   {
-    "hostname": "ozon-dostavka.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "ozon-tech.ru",
-    "ips": [
-      "95.163.244.138"
-    ],
-    "ip": "95.163.244.138"
-  },
-  {
-    "hostname": "ozon.app",
-    "ips": [
-      "13.248.169.48",
-      "76.223.54.146"
-    ],
-    "ip": "13.248.169.48"
-  },
-  {
     "hostname": "ozon.by",
     "ips": [
       "185.73.194.77",
@@ -9285,11 +5559,6 @@
     "ip": "185.99.142.184"
   },
   {
-    "hostname": "ozon.com.kz",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "ozon.dev",
     "ips": [
       "185.73.194.77",
@@ -9306,11 +5575,6 @@
     "ip": "185.73.194.77"
   },
   {
-    "hostname": "ozon.global",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "ozon.kz",
     "ips": [
       "188.0.150.134"
@@ -9323,11 +5587,6 @@
       "185.4.65.75"
     ],
     "ip": "185.4.65.75"
-  },
-  {
-    "hostname": "ozon.market",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "ozon.ru",
@@ -9386,11 +5645,6 @@
     "ip": "185.99.142.184"
   },
   {
-    "hostname": "ozoncorporate.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "ozone.ru",
     "ips": [
       "185.73.193.119",
@@ -9413,11 +5667,6 @@
       "185.99.142.185"
     ],
     "ip": "185.99.142.184"
-  },
-  {
-    "hostname": "ozonpartners.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "ozonrocet.by",
@@ -9484,74 +5733,58 @@
     "ip": "185.73.194.77"
   },
   {
-    "hostname": "ozonusercontent.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "p00.upd.kaspersky.com",
     "ips": [
-      "4.28.136.38",
       "93.191.13.100"
     ],
-    "ip": "4.28.136.38"
+    "ip": "93.191.13.100"
   },
   {
     "hostname": "p01.upd.kaspersky.com",
     "ips": [
-      "4.28.136.38",
       "93.191.13.100"
     ],
-    "ip": "4.28.136.38"
+    "ip": "93.191.13.100"
   },
   {
     "hostname": "p02.upd.kaspersky.com",
     "ips": [
-      "209.51.171.230",
-      "66.46.92.163",
       "93.191.13.100"
     ],
-    "ip": "209.51.171.230"
+    "ip": "93.191.13.100"
   },
   {
     "hostname": "p03.upd.kaspersky.com",
     "ips": [
-      "209.51.171.230",
-      "62.76.91.139",
-      "66.46.92.163"
+      "62.76.91.139"
     ],
-    "ip": "209.51.171.230"
+    "ip": "62.76.91.139"
   },
   {
     "hostname": "p04.upd.kaspersky.com",
     "ips": [
-      "209.170.92.166",
       "62.76.91.139"
     ],
-    "ip": "209.170.92.166"
+    "ip": "62.76.91.139"
   },
   {
     "hostname": "p05.upd.kaspersky.com",
     "ips": [
-      "209.170.92.166",
       "95.167.139.13"
     ],
-    "ip": "209.170.92.166"
+    "ip": "95.167.139.13"
   },
   {
     "hostname": "p06.upd.kaspersky.com",
     "ips": [
-      "66.46.92.163",
       "95.167.139.13"
     ],
-    "ip": "66.46.92.163"
+    "ip": "95.167.139.13"
   },
   {
     "hostname": "p07.upd.kaspersky.com",
     "ips": [
       "193.238.132.3",
-      "209.170.92.168",
-      "66.46.92.163",
       "93.191.13.211"
     ],
     "ip": "193.238.132.3"
@@ -9560,7 +5793,6 @@
     "hostname": "p08.upd.kaspersky.com",
     "ips": [
       "193.238.133.3",
-      "209.170.92.168",
       "93.191.13.211"
     ],
     "ip": "193.238.133.3"
@@ -9569,8 +5801,6 @@
     "hostname": "p09.upd.kaspersky.com",
     "ips": [
       "193.238.133.3",
-      "209.170.92.168",
-      "209.51.171.230",
       "93.191.13.211"
     ],
     "ip": "193.238.133.3"
@@ -9589,43 +5819,46 @@
     "ips": [
       "193.238.132.3",
       "193.238.133.3",
-      "37.203.128.10"
+      "37.203.128.10",
+      "37.203.129.5"
     ],
     "ip": "193.238.132.3"
   },
   {
     "hostname": "p12.upd.kaspersky.com",
     "ips": [
-      "209.170.92.166",
       "46.46.184.59",
-      "93.191.13.211"
+      "93.191.13.211",
+      "37.203.129.5"
     ],
-    "ip": "209.170.92.166"
+    "ip": "46.46.184.59"
   },
   {
     "hostname": "p13.upd.kaspersky.com",
     "ips": [
-      "209.170.92.168",
       "212.8.233.167",
-      "95.167.139.6"
+      "95.167.139.6",
+      "37.203.128.10",
+      "37.203.129.5",
+      "91.198.230.7"
     ],
-    "ip": "209.170.92.168"
+    "ip": "212.8.233.167"
   },
   {
     "hostname": "p14.upd.kaspersky.com",
     "ips": [
-      "66.46.92.163",
       "79.133.169.7",
-      "91.198.230.5"
+      "91.198.230.5",
+      "91.198.230.7"
     ],
-    "ip": "66.46.92.163"
+    "ip": "79.133.169.7"
   },
   {
     "hostname": "p15.upd.kaspersky.com",
     "ips": [
       "185.201.0.5",
-      "209.170.92.168",
-      "95.167.139.6"
+      "95.167.139.6",
+      "91.198.230.5"
     ],
     "ip": "185.201.0.5"
   },
@@ -9634,7 +5867,6 @@
     "ips": [
       "185.201.0.5",
       "193.238.132.3",
-      "212.73.221.217",
       "46.46.184.59"
     ],
     "ip": "185.201.0.5"
@@ -9652,26 +5884,16 @@
     "hostname": "p18.upd.kaspersky.com",
     "ips": [
       "185.201.1.104",
-      "79.133.169.7",
-      "80.239.197.106"
+      "79.133.169.7"
     ],
     "ip": "185.201.1.104"
   },
   {
     "hostname": "p19.upd.kaspersky.com",
     "ips": [
-      "213.155.156.92",
-      "80.231.123.131",
       "95.167.139.6"
     ],
-    "ip": "213.155.156.92"
-  },
-  {
-    "hostname": "patriarchia.ru",
-    "ips": [
-      "95.129.232.101"
-    ],
-    "ip": "95.129.232.101"
+    "ip": "95.167.139.6"
   },
   {
     "hostname": "payecom.ru",
@@ -9688,14 +5910,10 @@
     "ip": "87.250.250.136"
   },
   {
-    "hostname": "payment.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "paywb.com",
     "ips": [
-      "185.62.201.65"
+      "185.62.201.65",
+      "194.1.214.65"
     ],
     "ip": "185.62.201.65"
   },
@@ -9721,18 +5939,6 @@
     "ip": "80.95.34.56"
   },
   {
-    "hostname": "perekrestok.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "perekrestok.ru",
-    "ips": [
-      "109.238.90.201"
-    ],
-    "ip": "109.238.90.201"
-  },
-  {
     "hostname": "perm.ru",
     "ips": [
       "194.61.67.86"
@@ -9740,22 +5946,13 @@
     "ip": "194.61.67.86"
   },
   {
-    "hostname": "pervbank.ru",
-    "ips": [
-      "109.232.248.131"
-    ],
-    "ip": "109.232.248.131"
-  },
-  {
     "hostname": "phicomm.me",
     "ips": [
-      "172.241.213.96",
-      "192.157.56.140",
       "212.92.104.5",
-      "37.48.72.213",
-      "37.48.77.83"
+      "208.115.249.237",
+      "64.31.3.237"
     ],
-    "ip": "172.241.213.96"
+    "ip": "212.92.104.5"
   },
   {
     "hostname": "phoenix-ca.ru",
@@ -9763,27 +5960,6 @@
       "178.130.128.39"
     ],
     "ip": "178.130.128.39"
-  },
-  {
-    "hostname": "pikabu.ru",
-    "ips": [
-      "185.178.210.201"
-    ],
-    "ip": "185.178.210.201"
-  },
-  {
-    "hostname": "pikhtabank.ru",
-    "ips": [
-      "158.160.206.49"
-    ],
-    "ip": "158.160.206.49"
-  },
-  {
-    "hostname": "pishi-pravilno.ru",
-    "ips": [
-      "91.201.52.28"
-    ],
-    "ip": "91.201.52.28"
   },
   {
     "hostname": "pixel.rustore.ru",
@@ -9802,9 +5978,9 @@
   {
     "hostname": "pixonic.com",
     "ips": [
-      "37.48.109.58"
+      "45.66.96.36"
     ],
-    "ip": "37.48.109.58"
+    "ip": "45.66.96.36"
   },
   {
     "hostname": "planetazdorovo.ru",
@@ -9826,11 +6002,6 @@
       "178.18.218.7"
     ],
     "ip": "178.18.218.7"
-  },
-  {
-    "hostname": "plex.direct",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "pobeda.page",
@@ -9872,29 +6043,6 @@
     "ip": "178.57.78.35"
   },
   {
-    "hostname": "polyclinika.ru",
-    "ips": [
-      "185.129.103.112"
-    ],
-    "ip": "185.129.103.112"
-  },
-  {
-    "hostname": "polza.ai",
-    "ips": [
-      "185.71.67.14"
-    ],
-    "ip": "185.71.67.14"
-  },
-  {
-    "hostname": "ponyexpress.ru",
-    "ips": [
-      "185.71.64.15",
-      "185.71.64.43",
-      "185.71.64.74"
-    ],
-    "ip": "185.71.64.15"
-  },
-  {
     "hostname": "popmechanic.io",
     "ips": [
       "178.248.234.187"
@@ -9909,27 +6057,11 @@
     "ip": "178.248.234.187"
   },
   {
-    "hostname": "posledovania.ru",
-    "ips": [
-      "185.31.113.248",
-      "78.159.249.192",
-      "91.231.236.240"
-    ],
-    "ip": "185.31.113.248"
-  },
-  {
-    "hostname": "poudobnee.com",
-    "ips": [
-      "176.57.66.25"
-    ],
-    "ip": "176.57.66.25"
-  },
-  {
     "hostname": "pravilno-pishem.ru",
     "ips": [
-      "80.85.143.130"
+      "48.103.149.225"
     ],
-    "ip": "80.85.143.130"
+    "ip": "48.103.149.225"
   },
   {
     "hostname": "pravmir.com",
@@ -9955,18 +6087,9 @@
   {
     "hostname": "premier.one",
     "ips": [
-      "155.212.235.231",
       "185.65.149.69"
     ],
-    "ip": "155.212.235.231"
-  },
-  {
-    "hostname": "premiumlive.site",
-    "ips": [
-      "185.11.145.145",
-      "185.11.145.254"
-    ],
-    "ip": "185.11.145.145"
+    "ip": "185.65.149.69"
   },
   {
     "hostname": "pressria.ru",
@@ -9991,23 +6114,10 @@
     "ip": "212.164.140.100"
   },
   {
-    "hostname": "priobye.ru",
-    "ips": [
-      "92.53.96.170"
-    ],
-    "ip": "92.53.96.170"
-  },
-  {
-    "hostname": "priovtb.com",
-    "ips": [
-      "91.215.42.85"
-    ],
-    "ip": "91.215.42.85"
-  },
-  {
     "hostname": "privacy-cs.mail.ru",
     "ips": [
-      "95.163.52.89"
+      "95.163.52.89",
+      "90.156.232.15"
     ],
     "ip": "95.163.52.89"
   },
@@ -10019,73 +6129,12 @@
     "ip": "178.130.128.28"
   },
   {
-    "hostname": "probolezny.ru",
-    "ips": [
-      "5.188.57.101"
-    ],
-    "ip": "5.188.57.101"
-  },
-  {
-    "hostname": "prod-my.games",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "prodcontest.com",
-    "ips": [
-      "176.57.66.227"
-    ],
-    "ip": "176.57.66.227"
-  },
-  {
-    "hostname": "prodoctorov.ru",
-    "ips": [
-      "91.221.164.73"
-    ],
-    "ip": "91.221.164.73"
-  },
-  {
-    "hostname": "prodota.ru",
-    "ips": [
-      "186.2.163.139"
-    ],
-    "ip": "186.2.163.139"
-  },
-  {
     "hostname": "prodvizhenie-adv.ozon.ru",
     "ips": [
       "185.73.194.77",
       "185.73.195.108"
     ],
     "ip": "185.73.194.77"
-  },
-  {
-    "hostname": "promodj.com",
-    "ips": [
-      "91.213.196.100"
-    ],
-    "ip": "91.213.196.100"
-  },
-  {
-    "hostname": "protabletky.ru",
-    "ips": [
-      "5.188.57.102"
-    ],
-    "ip": "5.188.57.102"
-  },
-  {
-    "hostname": "prvbank.ru",
-    "ips": [
-      "92.53.96.22"
-    ],
-    "ip": "92.53.96.22"
-  },
-  {
-    "hostname": "psb-ocenka.ru",
-    "ips": [
-      "81.163.22.182"
-    ],
-    "ip": "81.163.22.182"
   },
   {
     "hostname": "psb.ru",
@@ -10116,20 +6165,6 @@
     "ip": "193.238.118.80"
   },
   {
-    "hostname": "pskov.ru",
-    "ips": [
-      "91.215.42.140"
-    ],
-    "ip": "91.215.42.140"
-  },
-  {
-    "hostname": "ptcloud.ru",
-    "ips": [
-      "84.201.181.62"
-    ],
-    "ip": "84.201.181.62"
-  },
-  {
     "hostname": "ptsecurity.com",
     "ips": [
       "178.248.239.151"
@@ -10142,33 +6177,6 @@
       "194.85.173.212"
     ],
     "ip": "194.85.173.212"
-  },
-  {
-    "hostname": "public.express",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "pushgrow.io",
-    "ips": [
-      "77.244.217.254",
-      "95.213.181.3"
-    ],
-    "ip": "77.244.217.254"
-  },
-  {
-    "hostname": "pvubank.com",
-    "ips": [
-      "185.215.4.66"
-    ],
-    "ip": "185.215.4.66"
-  },
-  {
-    "hostname": "pz.help",
-    "ips": [
-      "87.242.111.192"
-    ],
-    "ip": "87.242.111.192"
   },
   {
     "hostname": "qms.ru",
@@ -10184,13 +6192,6 @@
       "185.73.195.108"
     ],
     "ip": "185.73.194.77"
-  },
-  {
-    "hostname": "quizlink.ru",
-    "ips": [
-      "45.12.65.150"
-    ],
-    "ip": "45.12.65.150"
   },
   {
     "hostname": "r.mail.ru",
@@ -10214,24 +6215,11 @@
     "ip": "94.100.180.12"
   },
   {
-    "hostname": "r01.ru",
-    "ips": [
-      "31.177.76.40",
-      "31.177.80.40"
-    ],
-    "ip": "31.177.76.40"
-  },
-  {
     "hostname": "r1.mail.ru",
     "ips": [
       "155.212.203.196"
     ],
     "ip": "155.212.203.196"
-  },
-  {
-    "hostname": "rabbitcounter.com",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "rabota.by",
@@ -10247,7 +6235,8 @@
       "95.163.59.234",
       "95.163.59.239",
       "95.163.59.249",
-      "95.163.59.255"
+      "95.163.59.255",
+      "95.163.59.194"
     ],
     "ip": "95.163.50.129"
   },
@@ -10282,13 +6271,6 @@
     "ip": "81.19.82.0"
   },
   {
-    "hostname": "randomgodbot.com",
-    "ips": [
-      "185.203.72.14"
-    ],
-    "ip": "185.203.72.14"
-  },
-  {
     "hostname": "rbcollect.ru",
     "ips": [
       "178.130.128.39"
@@ -10301,11 +6283,6 @@
       "178.130.128.39"
     ],
     "ip": "178.130.128.39"
-  },
-  {
-    "hostname": "rbsgate.com",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "rbsuat.com",
@@ -10323,13 +6300,6 @@
     "ip": "185.79.236.51"
   },
   {
-    "hostname": "rdb.ru",
-    "ips": [
-      "91.215.42.41"
-    ],
-    "ip": "91.215.42.41"
-  },
-  {
     "hostname": "rdrom.ru",
     "ips": [
       "185.65.149.115"
@@ -10344,49 +6314,12 @@
     "ip": "213.180.204.188"
   },
   {
-    "hostname": "reaviz.com",
-    "ips": [
-      "194.190.0.94"
-    ],
-    "ip": "194.190.0.94"
-  },
-  {
-    "hostname": "reaviz.ru",
-    "ips": [
-      "91.221.164.2"
-    ],
-    "ip": "91.221.164.2"
-  },
-  {
     "hostname": "refresh-bkg.activation-v2.kaspersky.com",
     "ips": [
       "77.74.182.140",
-      "80.239.154.151",
       "93.159.229.150"
     ],
     "ip": "77.74.182.140"
-  },
-  {
-    "hostname": "reg.cloud",
-    "ips": [
-      "194.67.72.28",
-      "194.67.72.29"
-    ],
-    "ip": "194.67.72.28"
-  },
-  {
-    "hostname": "reg.com",
-    "ips": [
-      "194.67.72.13"
-    ],
-    "ip": "194.67.72.13"
-  },
-  {
-    "hostname": "reg.ru",
-    "ips": [
-      "194.67.72.31"
-    ],
-    "ip": "194.67.72.31"
   },
   {
     "hostname": "regard.ru",
@@ -10394,11 +6327,6 @@
       "62.152.39.2"
     ],
     "ip": "62.152.39.2"
-  },
-  {
-    "hostname": "regionvideo.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "reklama.mail.ru",
@@ -10415,20 +6343,6 @@
     "ip": "95.163.43.46"
   },
   {
-    "hostname": "rencapbank.ru",
-    "ips": [
-      "155.212.235.48"
-    ],
-    "ip": "155.212.235.48"
-  },
-  {
-    "hostname": "rencredit.ru",
-    "ips": [
-      "109.238.90.130"
-    ],
-    "ip": "109.238.90.130"
-  },
-  {
     "hostname": "renins.com",
     "ips": [
       "194.190.22.241"
@@ -10436,38 +6350,11 @@
     "ip": "194.190.22.241"
   },
   {
-    "hostname": "renins.ru",
-    "ips": [
-      "155.212.234.79"
-    ],
-    "ip": "155.212.234.79"
-  },
-  {
-    "hostname": "report-megafon.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "report.ap.yandex-net.ru",
     "ips": [
-      "141.8.134.77",
       "213.180.193.226"
     ],
-    "ip": "141.8.134.77"
-  },
-  {
-    "hostname": "reso-med.com",
-    "ips": [
-      "185.71.67.195"
-    ],
-    "ip": "185.71.67.195"
-  },
-  {
-    "hostname": "reso-med.ru",
-    "ips": [
-      "90.156.201.108"
-    ],
-    "ip": "90.156.201.108"
+    "ip": "213.180.193.226"
   },
   {
     "hostname": "resocreditbank.ru",
@@ -10475,32 +6362,6 @@
       "77.220.210.20"
     ],
     "ip": "77.220.210.20"
-  },
-  {
-    "hostname": "restnproducts.ru",
-    "ips": [
-      "94.131.80.134"
-    ],
-    "ip": "94.131.80.134"
-  },
-  {
-    "hostname": "restream-media.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "restream.ru",
-    "ips": [
-      "212.193.153.152",
-      "212.193.153.157",
-      "212.193.155.246",
-      "212.193.155.251",
-      "37.220.163.154",
-      "46.235.186.246",
-      "93.93.89.131",
-      "93.93.89.132"
-    ],
-    "ip": "212.193.153.152"
   },
   {
     "hostname": "ria.ru",
@@ -10512,7 +6373,8 @@
   {
     "hostname": "rkomi.ru",
     "ips": [
-      "91.227.93.155"
+      "91.227.93.155",
+      "91.227.93.52"
     ],
     "ip": "91.227.93.155"
   },
@@ -10525,40 +6387,11 @@
     "ip": "195.242.82.13"
   },
   {
-    "hostname": "rncoluminis.ru",
-    "ips": [
-      "90.156.201.103",
-      "90.156.201.111",
-      "90.156.201.36",
-      "90.156.201.48"
-    ],
-    "ip": "90.156.201.103"
-  },
-  {
-    "hostname": "rnd.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "ro-edu.ru",
     "ips": [
       "84.47.134.154"
     ],
     "ip": "84.47.134.154"
-  },
-  {
-    "hostname": "robohall.tech",
-    "ips": [
-      "92.53.96.169"
-    ],
-    "ip": "92.53.96.169"
-  },
-  {
-    "hostname": "robotext.io",
-    "ips": [
-      "192.70.196.194"
-    ],
-    "ip": "192.70.196.194"
   },
   {
     "hostname": "rocketozon.by",
@@ -10569,43 +6402,12 @@
     "ip": "185.99.142.184"
   },
   {
-    "hostname": "roistat.com",
-    "ips": [
-      "82.202.249.162"
-    ],
-    "ip": "82.202.249.162"
-  },
-  {
     "hostname": "romanovs100.com",
     "ips": [
       "185.79.236.160",
       "89.191.237.183"
     ],
     "ip": "185.79.236.160"
-  },
-  {
-    "hostname": "rosbank-auto.ru",
-    "ips": [
-      "155.212.183.153"
-    ],
-    "ip": "155.212.183.153"
-  },
-  {
-    "hostname": "rosbank-capital.ru",
-    "ips": [
-      "155.212.183.153"
-    ],
-    "ip": "155.212.183.153"
-  },
-  {
-    "hostname": "rosbank-credit.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "rosbank-dom.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "rosbank-leasing.ru",
@@ -10620,13 +6422,6 @@
       "178.130.129.27"
     ],
     "ip": "178.130.129.27"
-  },
-  {
-    "hostname": "rosdorbank.ru",
-    "ips": [
-      "185.233.186.97"
-    ],
-    "ip": "185.233.186.97"
   },
   {
     "hostname": "rossiyasegodnya.com",
@@ -10650,56 +6445,11 @@
     "ip": "87.226.162.216"
   },
   {
-    "hostname": "rostics.ru",
-    "ips": [
-      "212.193.146.119",
-      "212.193.146.223",
-      "212.193.152.243",
-      "212.193.157.159",
-      "212.193.157.24",
-      "37.220.161.187",
-      "46.235.188.128"
-    ],
-    "ip": "212.193.146.119"
-  },
-  {
-    "hostname": "router.asus.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "router.ctc",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "routerlogin.com",
-    "ips": [
-      "75.2.84.193",
-      "99.83.191.32"
-    ],
-    "ip": "75.2.84.193"
-  },
-  {
-    "hostname": "rrtp.ru",
-    "ips": [
-      "91.232.246.112"
-    ],
-    "ip": "91.232.246.112"
-  },
-  {
     "hostname": "rs.mail.ru",
     "ips": [
       "155.212.203.196"
     ],
     "ip": "155.212.203.196"
-  },
-  {
-    "hostname": "rsb.ru",
-    "ips": [
-      "185.71.67.233"
-    ],
-    "ip": "185.71.67.233"
   },
   {
     "hostname": "rshb.ru",
@@ -10716,32 +6466,11 @@
     "ip": "178.177.17.227"
   },
   {
-    "hostname": "rt.com",
-    "ips": [
-      "91.215.41.4"
-    ],
-    "ip": "91.215.41.4"
-  },
-  {
-    "hostname": "rt.rs",
-    "ips": [
-      "91.215.41.13"
-    ],
-    "ip": "91.215.41.13"
-  },
-  {
     "hostname": "rt.ru",
     "ips": [
       "87.226.162.216"
     ],
     "ip": "87.226.162.216"
-  },
-  {
-    "hostname": "rtarabic.com",
-    "ips": [
-      "91.215.41.18"
-    ],
-    "ip": "91.215.41.18"
   },
   {
     "hostname": "rtarabic.net",
@@ -10768,16 +6497,10 @@
     "ip": "185.79.236.173"
   },
   {
-    "hostname": "rtbcdn.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "rtbrasil.com",
     "ips": [
       "185.79.236.157",
-      "89.191.237.157",
-      "91.215.41.11"
+      "89.191.237.157"
     ],
     "ip": "185.79.236.157"
   },
@@ -10804,11 +6527,6 @@
       "89.191.237.195"
     ],
     "ip": "185.79.236.191"
-  },
-  {
-    "hostname": "rtde.express",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "rtde.info",
@@ -10958,8 +6676,7 @@
     "hostname": "rtdoc.tv",
     "ips": [
       "185.79.236.160",
-      "89.191.237.183",
-      "91.215.41.11"
+      "89.191.237.183"
     ],
     "ip": "185.79.236.160"
   },
@@ -10970,18 +6687,6 @@
       "89.191.237.183"
     ],
     "ip": "185.79.236.160"
-  },
-  {
-    "hostname": "rteam.dev",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "rteam.tech",
-    "ips": [
-      "91.218.228.51"
-    ],
-    "ip": "91.218.228.51"
   },
   {
     "hostname": "rtenafrique.tv",
@@ -10995,8 +6700,7 @@
     "hostname": "rtenfrancais.tv",
     "ips": [
       "185.79.236.192",
-      "89.191.237.196",
-      "91.215.41.17"
+      "89.191.237.196"
     ],
     "ip": "185.79.236.192"
   },
@@ -11014,13 +6718,6 @@
       "89.191.237.193"
     ],
     "ip": "185.79.236.175"
-  },
-  {
-    "hostname": "rtfestival.ru",
-    "ips": [
-      "45.130.41.50"
-    ],
-    "ip": "45.130.41.50"
   },
   {
     "hostname": "rtfrance.tv",
@@ -11087,11 +6784,6 @@
     "ip": "185.79.236.174"
   },
   {
-    "hostname": "rttv.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "rttv.ru",
     "ips": [
       "109.73.15.186"
@@ -11107,38 +6799,17 @@
     "ip": "185.79.236.160"
   },
   {
-    "hostname": "ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "ru.ccb.com",
     "ips": [
       "42.240.21.45",
       "42.240.21.60",
       "42.240.22.23",
-      "42.240.22.38"
+      "42.240.22.38",
+      "119.36.223.85",
+      "124.126.72.25",
+      "124.126.73.25"
     ],
     "ip": "42.240.21.45"
-  },
-  {
-    "hostname": "ru.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "ru.net",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "rugpt.io",
-    "ips": [
-      "91.221.164.48"
-    ],
-    "ip": "91.221.164.48"
   },
   {
     "hostname": "ruhub.tv",
@@ -11158,22 +6829,9 @@
   {
     "hostname": "ruptly.agency",
     "ips": [
-      "5.101.71.74",
-      "95.181.182.182"
+      "5.101.71.74"
     ],
     "ip": "5.101.71.74"
-  },
-  {
-    "hostname": "ruptly.tv",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "ruptly.video",
-    "ips": [
-      "135.106.158.220"
-    ],
-    "ip": "135.106.158.220"
   },
   {
     "hostname": "rurtnews.com",
@@ -11182,20 +6840,6 @@
       "89.191.237.192"
     ],
     "ip": "185.79.236.174"
-  },
-  {
-    "hostname": "rusfinance.ru",
-    "ips": [
-      "155.212.183.153"
-    ],
-    "ip": "155.212.183.153"
-  },
-  {
-    "hostname": "rusfinancebank.ru",
-    "ips": [
-      "155.212.183.153"
-    ],
-    "ip": "155.212.183.153"
   },
   {
     "hostname": "russiabeyond.com",
@@ -11214,40 +6858,12 @@
     "ip": "185.79.236.51"
   },
   {
-    "hostname": "russiandesigncup.ru",
-    "ips": [
-      "77.223.111.188"
-    ],
-    "ip": "77.223.111.188"
-  },
-  {
-    "hostname": "russiatoday.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "russiatoday.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "russiatoday.ru",
     "ips": [
       "185.79.236.176",
-      "89.191.237.194",
-      "91.215.41.19"
+      "89.191.237.194"
     ],
     "ip": "185.79.236.176"
-  },
-  {
-    "hostname": "russiatoday.tv",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "russieactuelle.fr",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "russoutdoor.ru",
@@ -11255,27 +6871,6 @@
       "185.62.202.10"
     ],
     "ip": "185.62.202.10"
-  },
-  {
-    "hostname": "rustore.ru",
-    "ips": [
-      "95.163.61.31"
-    ],
-    "ip": "95.163.61.31"
-  },
-  {
-    "hostname": "rustore.team",
-    "ips": [
-      "95.163.61.31"
-    ],
-    "ip": "95.163.61.31"
-  },
-  {
-    "hostname": "rustore.tv",
-    "ips": [
-      "95.163.61.56"
-    ],
-    "ip": "95.163.61.56"
   },
   {
     "hostname": "rutaxi.ru",
@@ -11287,16 +6882,14 @@
   {
     "hostname": "rutube.ru",
     "ips": [
-      "109.238.90.239",
       "178.248.233.148"
     ],
-    "ip": "109.238.90.239"
+    "ip": "178.248.233.148"
   },
   {
     "hostname": "rutube.sport",
     "ips": [
-      "178.248.237.55",
-      "185.71.67.50"
+      "178.248.237.55"
     ],
     "ip": "178.248.237.55"
   },
@@ -11349,13 +6942,6 @@
     "ip": "212.26.224.65"
   },
   {
-    "hostname": "rzd-bonus.ru",
-    "ips": [
-      "185.71.67.111"
-    ],
-    "ip": "185.71.67.111"
-  },
-  {
     "hostname": "rzd.ru",
     "ips": [
       "212.164.138.120",
@@ -11376,83 +6962,65 @@
     "ip": "212.164.138.120"
   },
   {
-    "hostname": "s.mindbox.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "s00.upd.kaspersky.com",
     "ips": [
-      "209.170.92.166",
       "93.191.13.100"
     ],
-    "ip": "209.170.92.166"
+    "ip": "93.191.13.100"
   },
   {
     "hostname": "s01.upd.kaspersky.com",
     "ips": [
-      "209.170.92.166",
       "93.191.13.100"
     ],
-    "ip": "209.170.92.166"
+    "ip": "93.191.13.100"
   },
   {
     "hostname": "s02.upd.kaspersky.com",
     "ips": [
-      "209.51.171.230",
       "93.191.13.100"
     ],
-    "ip": "209.51.171.230"
+    "ip": "93.191.13.100"
   },
   {
     "hostname": "s03.upd.kaspersky.com",
     "ips": [
-      "62.76.91.139",
-      "66.46.92.163"
+      "62.76.91.139"
     ],
     "ip": "62.76.91.139"
   },
   {
     "hostname": "s04.upd.kaspersky.com",
     "ips": [
-      "4.28.136.38",
-      "62.76.91.139",
-      "66.46.92.163"
+      "62.76.91.139"
     ],
-    "ip": "4.28.136.38"
+    "ip": "62.76.91.139"
   },
   {
     "hostname": "s05.upd.kaspersky.com",
     "ips": [
-      "4.28.136.38",
-      "66.46.92.163",
       "95.167.139.13"
     ],
-    "ip": "4.28.136.38"
+    "ip": "95.167.139.13"
   },
   {
     "hostname": "s06.upd.kaspersky.com",
     "ips": [
-      "209.170.92.168",
       "95.167.139.13"
     ],
-    "ip": "209.170.92.168"
+    "ip": "95.167.139.13"
   },
   {
     "hostname": "s07.upd.kaspersky.com",
     "ips": [
-      "209.170.92.168",
-      "209.51.171.230",
       "46.46.184.59"
     ],
-    "ip": "209.170.92.168"
+    "ip": "46.46.184.59"
   },
   {
     "hostname": "s08.upd.kaspersky.com",
     "ips": [
       "193.238.133.3",
-      "209.170.92.168",
-      "4.28.136.38",
       "93.191.13.211"
     ],
     "ip": "193.238.133.3"
@@ -11460,16 +7028,16 @@
   {
     "hostname": "s09.upd.kaspersky.com",
     "ips": [
-      "4.28.136.38",
       "93.191.13.211"
     ],
-    "ip": "4.28.136.38"
+    "ip": "93.191.13.211"
   },
   {
     "hostname": "s10.upd.kaspersky.com",
     "ips": [
       "193.238.132.3",
-      "37.203.128.10"
+      "37.203.128.10",
+      "37.203.129.5"
     ],
     "ip": "193.238.132.3"
   },
@@ -11477,7 +7045,6 @@
     "hostname": "s11.upd.kaspersky.com",
     "ips": [
       "193.238.133.3",
-      "209.170.92.168",
       "37.203.128.10",
       "93.191.13.211"
     ],
@@ -11488,9 +7055,9 @@
     "ips": [
       "193.238.132.3",
       "193.238.133.3",
-      "209.170.92.168",
       "37.203.128.10",
-      "93.191.13.211"
+      "93.191.13.211",
+      "37.203.129.5"
     ],
     "ip": "193.238.132.3"
   },
@@ -11498,67 +7065,66 @@
     "hostname": "s13.upd.kaspersky.com",
     "ips": [
       "91.198.230.5",
-      "95.167.139.6"
+      "95.167.139.6",
+      "37.203.129.5",
+      "91.198.230.7"
     ],
     "ip": "91.198.230.5"
   },
   {
     "hostname": "s14.upd.kaspersky.com",
     "ips": [
-      "209.51.171.230",
       "212.8.233.167",
-      "79.133.169.7"
+      "79.133.169.7",
+      "185.201.0.5",
+      "91.198.230.5"
     ],
-    "ip": "209.51.171.230"
+    "ip": "212.8.233.167"
   },
   {
     "hostname": "s15.upd.kaspersky.com",
     "ips": [
-      "209.51.171.230",
       "79.133.169.7",
-      "91.198.230.7"
+      "91.198.230.7",
+      "185.201.0.5"
     ],
-    "ip": "209.51.171.230"
+    "ip": "79.133.169.7"
   },
   {
     "hostname": "s16.upd.kaspersky.com",
     "ips": [
       "185.201.0.5",
-      "193.238.132.3"
+      "193.238.132.3",
+      "91.198.230.7"
     ],
     "ip": "185.201.0.5"
   },
   {
     "hostname": "s17.upd.kaspersky.com",
     "ips": [
-      "4.28.136.38",
       "46.46.184.59",
-      "79.133.169.7"
+      "79.133.169.7",
+      "91.198.230.5",
+      "91.198.230.7"
     ],
-    "ip": "4.28.136.38"
+    "ip": "46.46.184.59"
   },
   {
     "hostname": "s18.upd.kaspersky.com",
     "ips": [
-      "66.46.92.163",
-      "79.133.169.7"
+      "79.133.169.7",
+      "91.198.230.5",
+      "91.198.230.7"
     ],
-    "ip": "66.46.92.163"
+    "ip": "79.133.169.7"
   },
   {
     "hostname": "s19.upd.kaspersky.com",
     "ips": [
-      "212.73.221.217",
-      "212.8.233.167"
+      "212.8.233.167",
+      "185.201.1.104"
     ],
-    "ip": "212.73.221.217"
-  },
-  {
-    "hostname": "saas-support.com",
-    "ips": [
-      "45.12.65.150"
-    ],
-    "ip": "45.12.65.150"
+    "ip": "212.8.233.167"
   },
   {
     "hostname": "safeliner.tech",
@@ -11582,13 +7148,6 @@
     "ip": "195.72.250.74"
   },
   {
-    "hostname": "samokat.ru",
-    "ips": [
-      "109.238.88.243"
-    ],
-    "ip": "109.238.88.243"
-  },
-  {
     "hostname": "saratov.ru",
     "ips": [
       "95.141.199.9"
@@ -11596,14 +7155,10 @@
     "ip": "95.141.199.9"
   },
   {
-    "hostname": "sayeasy.eu",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "sber-bank.by",
     "ips": [
-      "87.252.232.149"
+      "87.252.232.149",
+      "87.252.232.188"
     ],
     "ip": "87.252.232.149"
   },
@@ -11620,20 +7175,6 @@
       "84.252.149.198"
     ],
     "ip": "84.252.149.198"
-  },
-  {
-    "hostname": "sberauto.com",
-    "ips": [
-      "185.169.155.9"
-    ],
-    "ip": "185.169.155.9"
-  },
-  {
-    "hostname": "sberbank-insurance.ru",
-    "ips": [
-      "185.169.155.195"
-    ],
-    "ip": "185.169.155.195"
   },
   {
     "hostname": "sberbank-tele.com",
@@ -11657,11 +7198,6 @@
     "ip": "84.252.149.206"
   },
   {
-    "hostname": "sberbankaktivno.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "sberbankins.ru",
     "ips": [
       "85.112.98.143"
@@ -11669,79 +7205,11 @@
     "ip": "85.112.98.143"
   },
   {
-    "hostname": "sbercloud.ru",
-    "ips": [
-      "185.71.64.201"
-    ],
-    "ip": "185.71.64.201"
-  },
-  {
-    "hostname": "sbercloud.tech",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "sberdevices.ru",
-    "ips": [
-      "95.181.177.60"
-    ],
-    "ip": "95.181.177.60"
-  },
-  {
-    "hostname": "sberdisk.ru",
-    "ips": [
-      "185.71.64.55"
-    ],
-    "ip": "185.71.64.55"
-  },
-  {
-    "hostname": "sberfactoring.ru",
-    "ips": [
-      "91.221.165.244"
-    ],
-    "ip": "91.221.165.244"
-  },
-  {
-    "hostname": "sberhealth.ru",
-    "ips": [
-      "91.206.127.224"
-    ],
-    "ip": "91.206.127.224"
-  },
-  {
     "hostname": "sberindex.ru",
     "ips": [
       "84.252.151.90"
     ],
     "ip": "84.252.151.90"
-  },
-  {
-    "hostname": "sberleasing.ru",
-    "ips": [
-      "185.71.64.66"
-    ],
-    "ip": "185.71.64.66"
-  },
-  {
-    "hostname": "sberlogistics.ru",
-    "ips": [
-      "185.169.155.141"
-    ],
-    "ip": "185.169.155.141"
-  },
-  {
-    "hostname": "sbermarketing.ru",
-    "ips": [
-      "185.71.64.196"
-    ],
-    "ip": "185.71.64.196"
-  },
-  {
-    "hostname": "sbermegamarket.ru",
-    "ips": [
-      "91.206.127.39"
-    ],
-    "ip": "91.206.127.39"
   },
   {
     "hostname": "sbermobile.ru",
@@ -11758,13 +7226,6 @@
     "ip": "84.252.147.67"
   },
   {
-    "hostname": "sberpro.vedomosti.ru",
-    "ips": [
-      "185.216.195.147"
-    ],
-    "ip": "185.216.195.147"
-  },
-  {
     "hostname": "sberspasibo.ru",
     "ips": [
       "178.248.236.183"
@@ -11777,25 +7238,6 @@
       "185.65.149.227"
     ],
     "ip": "185.65.149.227"
-  },
-  {
-    "hostname": "sbertroika.ru",
-    "ips": [
-      "185.215.4.43"
-    ],
-    "ip": "185.215.4.43"
-  },
-  {
-    "hostname": "sbibankllc.ru",
-    "ips": [
-      "185.178.210.213"
-    ],
-    "ip": "185.178.210.213"
-  },
-  {
-    "hostname": "sbpvtb.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "sbrf.ru",
@@ -11820,13 +7262,6 @@
     "ip": "132.243.177.3"
   },
   {
-    "hostname": "sdm.ru",
-    "ips": [
-      "185.71.67.122"
-    ],
-    "ip": "185.71.67.122"
-  },
-  {
     "hostname": "seb.ru",
     "ips": [
       "89.208.226.21"
@@ -11848,96 +7283,11 @@
     "ip": "178.248.236.145"
   },
   {
-    "hostname": "selcdn.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "selectel.academy",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "selectel.blog",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "selectel.com",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "selectel.dev",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "selectel.info",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "selectel.io",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "selectel.live",
-    "ips": [
-      "95.129.233.90"
-    ],
-    "ip": "95.129.233.90"
-  },
-  {
-    "hostname": "selectel.ru",
-    "ips": [
-      "85.119.149.3"
-    ],
-    "ip": "85.119.149.3"
-  },
-  {
-    "hostname": "selectelix.ru",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "selectelpro.ru",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "selkombank.ru",
-    "ips": [
-      "87.236.16.247"
-    ],
-    "ip": "87.236.16.247"
-  },
-  {
     "hostname": "sentry-ng.g.smailru.net",
     "ips": [
       "89.221.236.9"
     ],
     "ip": "89.221.236.9"
-  },
-  {
-    "hostname": "sentry.dev-my.com",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "sentry.dev-my.games",
@@ -11962,13 +7312,6 @@
     "ip": "46.17.203.17"
   },
   {
-    "hostname": "sentry.mindbox.ru",
-    "ips": [
-      "158.160.192.125"
-    ],
-    "ip": "158.160.192.125"
-  },
-  {
     "hostname": "sentry.ozon.ru",
     "ips": [
       "185.73.194.77",
@@ -11982,18 +7325,6 @@
       "178.248.234.187"
     ],
     "ip": "178.248.234.187"
-  },
-  {
-    "hostname": "sentry.rustore.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "sentry.sberauto.com",
-    "ips": [
-      "185.169.155.9"
-    ],
-    "ip": "185.169.155.9"
   },
   {
     "hostname": "sentry.viqeo.tv",
@@ -12017,39 +7348,11 @@
     "ip": "91.206.100.17"
   },
   {
-    "hostname": "servercore.com",
-    "ips": [
-      "186.2.165.32"
-    ],
-    "ip": "186.2.165.32"
-  },
-  {
-    "hostname": "servercore.live",
-    "ips": [
-      "186.2.165.27"
-    ],
-    "ip": "186.2.165.27"
-  },
-  {
     "hostname": "servernews.ru",
     "ips": [
       "185.65.149.96"
     ],
     "ip": "185.65.149.96"
-  },
-  {
-    "hostname": "servicepipe.ru",
-    "ips": [
-      "91.206.127.56"
-    ],
-    "ip": "91.206.127.56"
-  },
-  {
-    "hostname": "servicepipe.tech",
-    "ips": [
-      "155.212.234.5"
-    ],
-    "ip": "155.212.234.5"
   },
   {
     "hostname": "setka.ru",
@@ -12059,27 +7362,12 @@
     "ip": "94.124.200.0"
   },
   {
-    "hostname": "setmeup.arubanetworks.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "sevastopol.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "sevnb.ru",
     "ips": [
       "62.33.223.50",
       "78.37.83.34"
     ],
     "ip": "62.33.223.50"
-  },
-  {
-    "hostname": "sferum-dev.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "sferum.ru",
@@ -12094,23 +7382,6 @@
     "ip": "79.137.183.48"
   },
   {
-    "hostname": "sfunpay.com",
-    "ips": [
-      "185.104.210.59"
-    ],
-    "ip": "185.104.210.59"
-  },
-  {
-    "hostname": "sgcheck.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "sgo-egov66.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "sgo.tvobr.ru",
     "ips": [
       "80.246.95.204"
@@ -12118,32 +7389,11 @@
     "ip": "80.246.95.204"
   },
   {
-    "hostname": "sgo12.ru",
-    "ips": [
-      "185.195.26.54"
-    ],
-    "ip": "185.195.26.54"
-  },
-  {
-    "hostname": "sgo171.ru",
-    "ips": [
-      "185.195.26.54"
-    ],
-    "ip": "185.195.26.54"
-  },
-  {
     "hostname": "sgo41.ru",
     "ips": [
       "212.164.137.112"
     ],
     "ip": "212.164.137.112"
-  },
-  {
-    "hostname": "sgoedu74.ru",
-    "ips": [
-      "217.144.191.185"
-    ],
-    "ip": "217.144.191.185"
   },
   {
     "hostname": "shedevrum.ai",
@@ -12167,25 +7417,6 @@
     "ip": "87.250.254.169"
   },
   {
-    "hostname": "shop-rt.com",
-    "ips": [
-      "91.215.41.3"
-    ],
-    "ip": "91.215.41.3"
-  },
-  {
-    "hostname": "sibsoc.ru",
-    "ips": [
-      "144.31.107.195"
-    ],
-    "ip": "144.31.107.195"
-  },
-  {
-    "hostname": "simbirsk.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "sinara.ru",
     "ips": [
       "213.5.86.44"
@@ -12198,11 +7429,6 @@
       "176.118.29.215"
     ],
     "ip": "176.118.29.215"
-  },
-  {
-    "hostname": "skbx.pro",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "skillbox.pro",
@@ -12219,13 +7445,6 @@
     "ip": "185.65.148.253"
   },
   {
-    "hostname": "skillfactory.ru",
-    "ips": [
-      "176.57.67.55"
-    ],
-    "ip": "176.57.67.55"
-  },
-  {
     "hostname": "sky.pro",
     "ips": [
       "178.248.234.206"
@@ -12240,41 +7459,12 @@
     "ip": "178.248.234.206"
   },
   {
-    "hostname": "slavbank.ru",
-    "ips": [
-      "90.156.201.113",
-      "90.156.201.32",
-      "90.156.201.55",
-      "90.156.201.98"
-    ],
-    "ip": "90.156.201.113"
-  },
-  {
     "hostname": "slavicstar.com",
     "ips": [
       "185.79.236.51",
       "89.191.237.151"
     ],
     "ip": "185.79.236.51"
-  },
-  {
-    "hostname": "slbank.ru",
-    "ips": [
-      "109.232.248.86"
-    ],
-    "ip": "109.232.248.86"
-  },
-  {
-    "hostname": "slc.tl",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "smailru.net",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "smartmed.pro",
@@ -12297,13 +7487,6 @@
       "87.226.155.72"
     ],
     "ip": "87.226.155.72"
-  },
-  {
-    "hostname": "smena.cafe",
-    "ips": [
-      "82.202.171.85"
-    ],
-    "ip": "82.202.171.85"
   },
   {
     "hostname": "smolensk.ru",
@@ -12335,20 +7518,6 @@
     "ip": "91.194.174.8"
   },
   {
-    "hostname": "sngb.ru",
-    "ips": [
-      "109.232.248.99"
-    ],
-    "ip": "109.232.248.99"
-  },
-  {
-    "hostname": "socium-bank.ru",
-    "ips": [
-      "31.31.198.149"
-    ],
-    "ip": "31.31.198.149"
-  },
-  {
     "hostname": "sokolov.io",
     "ips": [
       "94.139.247.42"
@@ -12363,13 +7532,6 @@
     "ip": "178.248.232.167"
   },
   {
-    "hostname": "solid.ru",
-    "ips": [
-      "92.255.104.140"
-    ],
-    "ip": "92.255.104.140"
-  },
-  {
     "hostname": "solidbank.ru",
     "ips": [
       "147.45.161.213"
@@ -12377,25 +7539,11 @@
     "ip": "147.45.161.213"
   },
   {
-    "hostname": "sourcecraft.dev",
-    "ips": [
-      "158.160.46.143"
-    ],
-    "ip": "158.160.46.143"
-  },
-  {
     "hostname": "sovcombank.ru",
     "ips": [
       "178.248.233.80"
     ],
     "ip": "178.248.233.80"
-  },
-  {
-    "hostname": "sozvezdie-dobra.ru",
-    "ips": [
-      "31.128.51.146"
-    ],
-    "ip": "31.128.51.146"
   },
   {
     "hostname": "spasibo.digital",
@@ -12412,35 +7560,11 @@
     "ip": "178.248.236.183"
   },
   {
-    "hostname": "spasibobonus.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "spasibosb.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "spasibosberbank.ru",
     "ips": [
       "178.248.236.183"
     ],
     "ip": "178.248.236.183"
-  },
-  {
-    "hostname": "spb.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "spbexchange.ru",
-    "ips": [
-      "185.71.64.226"
-    ],
-    "ip": "185.71.64.226"
   },
   {
     "hostname": "spboms.ru",
@@ -12457,32 +7581,11 @@
     "ip": "185.180.201.199"
   },
   {
-    "hostname": "sprut.io",
-    "ips": [
-      "5.101.158.188"
-    ],
-    "ip": "5.101.158.188"
-  },
-  {
     "hostname": "sputnikglobe.com",
     "ips": [
       "194.190.139.3"
     ],
     "ip": "194.190.139.3"
-  },
-  {
-    "hostname": "sputnikimages.com",
-    "ips": [
-      "91.206.127.25"
-    ],
-    "ip": "91.206.127.25"
-  },
-  {
-    "hostname": "sputnikmediabank.com",
-    "ips": [
-      "91.206.127.25"
-    ],
-    "ip": "91.206.127.25"
   },
   {
     "hostname": "sputniknews.com",
@@ -12492,32 +7595,11 @@
     "ip": "194.190.139.3"
   },
   {
-    "hostname": "spvb.ru",
-    "ips": [
-      "91.215.41.30"
-    ],
-    "ip": "91.215.41.30"
-  },
-  {
     "hostname": "srch-telemeter10.g.smailru.net",
     "ips": [
       "217.69.133.208"
     ],
     "ip": "217.69.133.208"
-  },
-  {
-    "hostname": "srv-hub.org",
-    "ips": [
-      "193.17.93.93"
-    ],
-    "ip": "193.17.93.93"
-  },
-  {
-    "hostname": "ssb.msk.ru",
-    "ips": [
-      "91.189.114.8"
-    ],
-    "ip": "91.189.114.8"
   },
   {
     "hostname": "st-ok-pts.cdn-vk.ru",
@@ -12552,7 +7634,17 @@
       "95.163.58.214",
       "95.163.58.215",
       "95.163.58.219",
-      "95.163.60.61"
+      "95.163.60.61",
+      "95.163.58.193",
+      "95.163.58.197",
+      "95.163.58.199",
+      "95.163.58.201",
+      "95.163.58.202",
+      "95.163.58.209",
+      "95.163.58.216",
+      "95.163.58.218",
+      "95.163.60.62",
+      "95.163.60.63"
     ],
     "ip": "185.32.248.224"
   },
@@ -12592,7 +7684,14 @@
       "95.163.58.219",
       "95.163.60.61",
       "95.163.60.62",
-      "95.163.60.63"
+      "95.163.60.63",
+      "95.163.58.194",
+      "95.163.58.195",
+      "95.163.58.201",
+      "95.163.58.204",
+      "95.163.58.207",
+      "95.163.58.210",
+      "95.163.58.212"
     ],
     "ip": "185.32.248.224"
   },
@@ -12632,11 +7731,6 @@
     "ip": "87.250.251.92"
   },
   {
-    "hostname": "staticmy.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "stats.avito.ru",
     "ips": [
       "176.114.120.2",
@@ -12646,28 +7740,11 @@
     "ip": "176.114.120.2"
   },
   {
-    "hostname": "stats.dahlmessenger.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "stats.dev.telega.info",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "stats.rustore.ru",
     "ips": [
-      "95.163.61.56"
+      "90.156.232.47"
     ],
-    "ip": "95.163.61.56"
-  },
-  {
-    "hostname": "stats.telega.info",
-    "ips": [
-      "158.160.224.173"
-    ],
-    "ip": "158.160.224.173"
+    "ip": "90.156.232.47"
   },
   {
     "hostname": "stats.vk-portal.net",
@@ -12675,18 +7752,6 @@
       "87.240.129.132"
     ],
     "ip": "87.240.129.132"
-  },
-  {
-    "hostname": "stavropol.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "stolichki.ru",
-    "ips": [
-      "109.238.88.146"
-    ],
-    "ip": "109.238.88.146"
   },
   {
     "hostname": "strm-m9-148.strm.yandex.net",
@@ -12724,46 +7789,11 @@
     "ip": "87.250.254.45"
   },
   {
-    "hostname": "stv.ru",
-    "ips": [
-      "109.70.26.37",
-      "194.85.61.76"
-    ],
-    "ip": "109.70.26.37"
-  },
-  {
-    "hostname": "su",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "summerstage.ru",
-    "ips": [
-      "87.236.16.105"
-    ],
-    "ip": "87.236.16.105"
-  },
-  {
     "hostname": "summitceo.ru",
     "ips": [
       "178.248.234.187"
     ],
     "ip": "178.248.234.187"
-  },
-  {
-    "hostname": "support-uber.com",
-    "ips": [
-      "35.71.159.45",
-      "75.2.53.3"
-    ],
-    "ip": "35.71.159.45"
-  },
-  {
-    "hostname": "surgut.ru",
-    "ips": [
-      "31.31.196.177"
-    ],
-    "ip": "31.31.196.177"
   },
   {
     "hostname": "sushiwok.ru",
@@ -12773,45 +7803,12 @@
     "ip": "138.16.207.46"
   },
   {
-    "hostname": "svoi.ru",
-    "ips": [
-      "78.155.198.39"
-    ],
-    "ip": "78.155.198.39"
-  },
-  {
-    "hostname": "sweb.ru",
-    "ips": [
-      "77.222.44.206"
-    ],
-    "ip": "77.222.44.206"
-  },
-  {
     "hostname": "swentr.site",
     "ips": [
       "185.79.236.174",
       "89.191.237.192"
     ],
     "ip": "185.79.236.174"
-  },
-  {
-    "hostname": "t-access.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "t-bank-app.ru",
-    "ips": [
-      "193.17.93.93"
-    ],
-    "ip": "193.17.93.93"
-  },
-  {
-    "hostname": "t-bank-app.su",
-    "ips": [
-      "193.17.93.93"
-    ],
-    "ip": "193.17.93.93"
   },
   {
     "hostname": "t-calls.ru",
@@ -12840,13 +7837,6 @@
       "178.130.128.39"
     ],
     "ip": "178.130.128.39"
-  },
-  {
-    "hostname": "t-finance.group",
-    "ips": [
-      "178.210.92.7"
-    ],
-    "ip": "178.210.92.7"
   },
   {
     "hostname": "t-finance.ru",
@@ -12884,16 +7874,6 @@
     "ip": "178.130.128.39"
   },
   {
-    "hostname": "t-pulse.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "t-static.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "t-stekovka.ru",
     "ips": [
       "178.130.128.54"
@@ -12915,25 +7895,11 @@
     "ip": "178.130.128.39"
   },
   {
-    "hostname": "t-tech.team",
-    "ips": [
-      "31.31.196.17"
-    ],
-    "ip": "31.31.196.17"
-  },
-  {
     "hostname": "t-technologies.ru",
     "ips": [
       "178.130.128.39"
     ],
     "ip": "178.130.128.39"
-  },
-  {
-    "hostname": "t-tolk.ru",
-    "ips": [
-      "5.35.16.82"
-    ],
-    "ip": "5.35.16.82"
   },
   {
     "hostname": "t.finance",
@@ -12955,26 +7921,6 @@
       "81.161.99.145"
     ],
     "ip": "81.161.99.145"
-  },
-  {
-    "hostname": "t2.ru",
-    "ips": [
-      "212.193.146.117",
-      "212.193.146.120",
-      "212.193.152.80",
-      "37.220.161.251",
-      "37.220.161.64",
-      "37.220.163.23",
-      "78.41.110.143"
-    ],
-    "ip": "212.193.146.117"
-  },
-  {
-    "hostname": "tagbank.ru",
-    "ips": [
-      "31.31.196.77"
-    ],
-    "ip": "31.31.196.77"
   },
   {
     "hostname": "tak-pravilno.com",
@@ -13002,7 +7948,8 @@
     "ips": [
       "185.16.148.2",
       "185.16.148.34",
-      "185.16.148.66"
+      "185.16.148.66",
+      "178.22.89.168"
     ],
     "ip": "185.16.148.2"
   },
@@ -13047,18 +7994,6 @@
     "ip": "5.61.21.185"
   },
   {
-    "hostname": "targetads.io",
-    "ips": [
-      "185.215.4.40"
-    ],
-    "ip": "185.215.4.40"
-  },
-  {
-    "hostname": "tatar",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "tatarstan.ru",
     "ips": [
       "85.233.75.12"
@@ -13080,31 +8015,11 @@
     "ip": "37.9.112.5"
   },
   {
-    "hostname": "taxiaid.org",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "taxiguru.org",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "taxitax.org",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "taxsee.com",
     "ips": [
       "195.209.117.20"
     ],
     "ip": "195.209.117.20"
-  },
-  {
-    "hostname": "tb-esim.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "tbank-online.com",
@@ -13116,7 +8031,8 @@
   {
     "hostname": "tbank.ru",
     "ips": [
-      "178.130.128.27"
+      "178.130.128.27",
+      "132.243.177.54"
     ],
     "ip": "178.130.128.27"
   },
@@ -13149,87 +8065,11 @@
     "ip": "95.163.58.173"
   },
   {
-    "hostname": "tehnodom.com",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "tele2.ru",
-    "ips": [
-      "212.193.146.140",
-      "212.193.146.142",
-      "212.193.147.121",
-      "212.193.152.137",
-      "212.193.152.85",
-      "37.220.161.200",
-      "37.220.161.212",
-      "78.41.111.154"
-    ],
-    "ip": "212.193.146.140"
-  },
-  {
-    "hostname": "telega.info",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "telega.me",
-    "ips": [
-      "176.57.67.178"
-    ],
-    "ip": "176.57.67.178"
-  },
-  {
-    "hostname": "tendawifi.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "terratraf.com",
-    "ips": [
-      "31.172.81.222"
-    ],
-    "ip": "31.172.81.222"
-  },
-  {
-    "hostname": "terratraf.io",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "test",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "tetrika-school.ru",
-    "ips": [
-      "185.169.155.68"
-    ],
-    "ip": "185.169.155.68"
-  },
-  {
-    "hostname": "thbank.ru",
-    "ips": [
-      "109.232.248.147"
-    ],
-    "ip": "109.232.248.147"
-  },
-  {
     "hostname": "thequestion.ru",
     "ips": [
       "213.180.204.242"
     ],
     "ip": "213.180.204.242"
-  },
-  {
-    "hostname": "tilda.cc",
-    "ips": [
-      "194.48.203.4"
-    ],
-    "ip": "194.48.203.4"
   },
   {
     "hostname": "tilda.ru",
@@ -13241,29 +8081,9 @@
   {
     "hostname": "tilda.ws",
     "ips": [
-      "178.248.234.146",
-      "194.48.203.15",
-      "194.48.203.16",
-      "194.48.203.17"
+      "178.248.234.146"
     ],
     "ip": "178.248.234.146"
-  },
-  {
-    "hostname": "tildaapi.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "tildacdn.com",
-    "ips": [
-      "95.213.201.187"
-    ],
-    "ip": "95.213.201.187"
-  },
-  {
-    "hostname": "tildacdn.net",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "time-messenger.ru",
@@ -13301,13 +8121,6 @@
     "ip": "185.65.148.89"
   },
   {
-    "hostname": "timewebcloud.kz",
-    "ips": [
-      "188.225.31.204"
-    ],
-    "ip": "188.225.31.204"
-  },
-  {
     "hostname": "tinkoff-edu.ru",
     "ips": [
       "178.130.129.41"
@@ -13320,11 +8133,6 @@
       "178.130.128.39"
     ],
     "ip": "178.130.128.39"
-  },
-  {
-    "hostname": "tinkoff.ai",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "tinkoff.ru",
@@ -13362,13 +8170,6 @@
     "ip": "178.248.232.177"
   },
   {
-    "hostname": "tinkoffmobile.com",
-    "ips": [
-      "194.58.112.174"
-    ],
-    "ip": "194.58.112.174"
-  },
-  {
     "hostname": "tinsurance.ru",
     "ips": [
       "178.130.128.27"
@@ -13381,13 +8182,6 @@
       "178.130.128.27"
     ],
     "ip": "178.130.128.27"
-  },
-  {
-    "hostname": "tips.tips",
-    "ips": [
-      "81.163.17.211"
-    ],
-    "ip": "81.163.17.211"
   },
   {
     "hostname": "tischenko.su",
@@ -13418,13 +8212,6 @@
     "ip": "194.107.116.136"
   },
   {
-    "hostname": "tochka.com",
-    "ips": [
-      "91.206.127.19"
-    ],
-    "ip": "91.206.127.19"
-  },
-  {
     "hostname": "tok.media",
     "ips": [
       "194.190.139.88"
@@ -13434,16 +8221,9 @@
   {
     "hostname": "tokenator.top",
     "ips": [
-      "185.178.208.190"
+      "193.233.15.196"
     ],
-    "ip": "185.178.208.190"
-  },
-  {
-    "hostname": "tom.ru",
-    "ips": [
-      "217.18.130.26"
-    ],
-    "ip": "217.18.130.26"
+    "ip": "193.233.15.196"
   },
   {
     "hostname": "tomedu.ru",
@@ -13467,40 +8247,11 @@
     "ip": "90.156.233.120"
   },
   {
-    "hostname": "top-staging.mail.ru",
-    "ips": [
-      "95.163.61.39"
-    ],
-    "ip": "95.163.61.39"
-  },
-  {
-    "hostname": "toyota-bank.ru",
-    "ips": [
-      "79.98.186.99"
-    ],
-    "ip": "79.98.186.99"
-  },
-  {
     "hostname": "tpension.ru",
     "ips": [
       "178.130.128.27"
     ],
     "ip": "178.130.128.27"
-  },
-  {
-    "hostname": "tplinkwifi.net",
-    "ips": [
-      "3.224.42.34"
-    ],
-    "ip": "3.224.42.34"
-  },
-  {
-    "hostname": "tplogin.cn",
-    "ips": [
-      "120.79.37.191",
-      "120.79.8.76"
-    ],
-    "ip": "120.79.37.191"
   },
   {
     "hostname": "trace-flow.ru",
@@ -13512,13 +8263,6 @@
     "ip": "155.212.204.159"
   },
   {
-    "hostname": "tracing-http.megamarket.tech",
-    "ips": [
-      "91.206.127.218"
-    ],
-    "ip": "91.206.127.218"
-  },
-  {
     "hostname": "tracker-api.my.com",
     "ips": [
       "90.156.232.26"
@@ -13528,7 +8272,8 @@
   {
     "hostname": "tracker.my.com",
     "ips": [
-      "95.163.61.3"
+      "95.163.61.3",
+      "90.156.232.26"
     ],
     "ip": "95.163.61.3"
   },
@@ -13552,25 +8297,6 @@
       "178.130.128.39"
     ],
     "ip": "178.130.128.39"
-  },
-  {
-    "hostname": "trbcdn.net",
-    "ips": [
-      "151.236.80.22"
-    ],
-    "ip": "151.236.80.22"
-  },
-  {
-    "hostname": "ts.net",
-    "ips": [
-      "76.76.21.21"
-    ],
-    "ip": "76.76.21.21"
-  },
-  {
-    "hostname": "tsaritsyn.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "tsbnk.ru",
@@ -13599,13 +8325,6 @@
       "213.180.204.113"
     ],
     "ip": "213.180.204.113"
-  },
-  {
-    "hostname": "tusco.ru",
-    "ips": [
-      "92.53.96.101"
-    ],
-    "ip": "92.53.96.101"
   },
   {
     "hostname": "tutu.ru",
@@ -13650,23 +8369,11 @@
     "ip": "185.163.159.218"
   },
   {
-    "hostname": "twcstorage.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "tyumen.ru",
     "ips": [
       "195.226.222.207"
     ],
     "ip": "195.226.222.207"
-  },
-  {
-    "hostname": "ubrr.ru",
-    "ips": [
-      "109.232.248.1"
-    ],
-    "ip": "109.232.248.1"
   },
   {
     "hostname": "ubs.com",
@@ -13678,86 +8385,11 @@
   {
     "hostname": "uchi.ru",
     "ips": [
-      "109.238.90.119"
+      "185.180.200.189",
+      "217.20.152.192",
+      "83.222.28.201"
     ],
-    "ip": "109.238.90.119"
-  },
-  {
-    "hostname": "uchilk.ru",
-    "ips": [
-      "87.236.16.13"
-    ],
-    "ip": "87.236.16.13"
-  },
-  {
-    "hostname": "ucoz.ae",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.club",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.co",
-    "ips": [
-      "31.77.78.74"
-    ],
-    "ip": "31.77.78.74"
-  },
-  {
-    "hostname": "ucoz.co.il",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.co.uk",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.com",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.com.br",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.com.ro",
-    "ips": [
-      "31.77.78.74"
-    ],
-    "ip": "31.77.78.74"
-  },
-  {
-    "hostname": "ucoz.de",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.es",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
+    "ip": "185.180.200.189"
   },
   {
     "hostname": "ucoz.fr",
@@ -13767,102 +8399,11 @@
     "ip": "109.234.166.27"
   },
   {
-    "hostname": "ucoz.hu",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.kz",
-    "ips": [
-      "194.4.58.30"
-    ],
-    "ip": "194.4.58.30"
-  },
-  {
-    "hostname": "ucoz.lv",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.md",
-    "ips": [
-      "31.77.78.74"
-    ],
-    "ip": "31.77.78.74"
-  },
-  {
-    "hostname": "ucoz.net",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.org",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.pl",
-    "ips": [
-      "31.77.78.74"
-    ],
-    "ip": "31.77.78.74"
-  },
-  {
     "hostname": "ucoz.ru",
     "ips": [
       "185.86.95.99"
     ],
     "ip": "185.86.95.99"
-  },
-  {
-    "hostname": "ucoz.site",
-    "ips": [
-      "103.90.74.34"
-    ],
-    "ip": "103.90.74.34"
-  },
-  {
-    "hostname": "ucoz.ua",
-    "ips": [
-      "31.77.78.74"
-    ],
-    "ip": "31.77.78.74"
-  },
-  {
-    "hostname": "ucozmail.com",
-    "ips": [
-      "31.77.78.74"
-    ],
-    "ip": "31.77.78.74"
-  },
-  {
-    "hostname": "ucozmedia.com",
-    "ips": [
-      "91.199.137.76"
-    ],
-    "ip": "91.199.137.76"
-  },
-  {
-    "hostname": "ucozmedia.ru",
-    "ips": [
-      "190.115.16.5"
-    ],
-    "ip": "190.115.16.5"
-  },
-  {
-    "hostname": "ucoztemplates.com",
-    "ips": [
-      "195.216.243.66"
-    ],
-    "ip": "195.216.243.66"
   },
   {
     "hostname": "udm.ru",
@@ -13880,97 +8421,11 @@
     "ip": "217.14.197.193"
   },
   {
-    "hostname": "uguide.ru",
-    "ips": [
-      "195.216.243.80"
-    ],
-    "ip": "195.216.243.80"
-  },
-  {
-    "hostname": "uguide.su",
-    "ips": [
-      "195.216.243.80"
-    ],
-    "ip": "195.216.243.80"
-  },
-  {
-    "hostname": "ukit.ai",
-    "ips": [
-      "195.216.243.78"
-    ],
-    "ip": "195.216.243.78"
-  },
-  {
-    "hostname": "ukit.com",
-    "ips": [
-      "190.115.31.163"
-    ],
-    "ip": "190.115.31.163"
-  },
-  {
-    "hostname": "ukit.group",
-    "ips": [
-      "193.109.247.181"
-    ],
-    "ip": "193.109.247.181"
-  },
-  {
-    "hostname": "ukit.me",
-    "ips": [
-      "185.129.100.126"
-    ],
-    "ip": "185.129.100.126"
-  },
-  {
-    "hostname": "ukoz.ru",
-    "ips": [
-      "31.77.78.74"
-    ],
-    "ip": "31.77.78.74"
-  },
-  {
-    "hostname": "ukraina.ru",
-    "ips": [
-      "185.169.155.233"
-    ],
-    "ip": "185.169.155.233"
-  },
-  {
-    "hostname": "ulan-ude.ru",
-    "ips": [
-      "81.177.140.28"
-    ],
-    "ip": "81.177.140.28"
-  },
-  {
-    "hostname": "ulyanovsk-sgo-cit73.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "uma.media",
     "ips": [
-      "155.212.235.232",
       "81.161.98.179"
     ],
-    "ip": "155.212.235.232"
-  },
-  {
-    "hostname": "umbank.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "umschool.net",
-    "ips": [
-      "95.181.177.116"
-    ],
-    "ip": "95.181.177.116"
-  },
-  {
-    "hostname": "uni.rest",
-    "ips": [],
-    "ip": ""
+    "ip": "81.161.98.179"
   },
   {
     "hostname": "unicredit.ru",
@@ -13994,13 +8449,6 @@
     "ip": "178.130.129.253"
   },
   {
-    "hostname": "unirest.tech",
-    "ips": [
-      "51.250.45.50"
-    ],
-    "ip": "51.250.45.50"
-  },
-  {
     "hostname": "united.ru",
     "ips": [
       "193.104.28.134"
@@ -14022,13 +8470,6 @@
     "ip": "91.103.224.21"
   },
   {
-    "hostname": "uralsib.ru",
-    "ips": [
-      "185.71.67.109"
-    ],
-    "ip": "185.71.67.109"
-  },
-  {
     "hostname": "userapi.com",
     "ips": [
       "87.240.129.187",
@@ -14043,41 +8484,6 @@
       "87.240.190.64"
     ],
     "ip": "87.240.129.187"
-  },
-  {
-    "hostname": "usocial.pro",
-    "ips": [
-      "190.115.16.80"
-    ],
-    "ip": "190.115.16.80"
-  },
-  {
-    "hostname": "uteka.ru",
-    "ips": [
-      "95.129.238.96"
-    ],
-    "ip": "95.129.238.96"
-  },
-  {
-    "hostname": "uweb.ru",
-    "ips": [
-      "195.216.243.80"
-    ],
-    "ip": "195.216.243.80"
-  },
-  {
-    "hostname": "vamzakaz.ru",
-    "ips": [
-      "90.156.201.83"
-    ],
-    "ip": "90.156.201.83"
-  },
-  {
-    "hostname": "vbrr.ru",
-    "ips": [
-      "185.71.64.90"
-    ],
-    "ip": "185.71.64.90"
   },
   {
     "hostname": "vc.ru",
@@ -14115,20 +8521,6 @@
     "ip": "87.250.251.23"
   },
   {
-    "hostname": "vfbank.ru",
-    "ips": [
-      "109.232.248.65"
-    ],
-    "ip": "109.232.248.65"
-  },
-  {
-    "hostname": "vigo.tech",
-    "ips": [
-      "176.57.66.114"
-    ],
-    "ip": "176.57.66.114"
-  },
-  {
     "hostname": "viju.ru",
     "ips": [
       "178.248.237.198"
@@ -14150,28 +8542,11 @@
     "ip": "46.29.153.39"
   },
   {
-    "hostname": "viqeo.tv",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "viqeotv.com",
-    "ips": [
-      "198.202.211.1"
-    ],
-    "ip": "198.202.211.1"
-  },
-  {
     "hostname": "visor.sberbank.ru",
     "ips": [
       "84.252.151.171"
     ],
     "ip": "84.252.151.171"
-  },
-  {
-    "hostname": "vk-analytics.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "vk-apps.com",
@@ -14188,16 +8563,6 @@
     "ip": "95.213.27.254"
   },
   {
-    "hostname": "vk-cdn.me",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "vk-cdn.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "vk-portal.net",
     "ips": [
       "87.240.129.191"
@@ -14210,13 +8575,6 @@
       "83.166.238.23"
     ],
     "ip": "83.166.238.23"
-  },
-  {
-    "hostname": "vk-stadium.ru",
-    "ips": [
-      "185.215.4.26"
-    ],
-    "ip": "185.215.4.26"
   },
   {
     "hostname": "vk.cc",
@@ -14258,11 +8616,6 @@
     "ip": "87.240.129.187"
   },
   {
-    "hostname": "vk.kz",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "vk.link",
     "ips": [
       "87.240.129.187",
@@ -14300,11 +8653,6 @@
       "89.221.239.148"
     ],
     "ip": "89.221.239.148"
-  },
-  {
-    "hostname": "vkcache.com",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "vkcdnservice.com",
@@ -14352,11 +8700,6 @@
       "176.123.178.3"
     ],
     "ip": "176.123.178.1"
-  },
-  {
-    "hostname": "vkcs.cloud",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "vkfest.ru",
@@ -14443,30 +8786,11 @@
     "ip": "95.163.39.87"
   },
   {
-    "hostname": "vkplay-arena.ru",
-    "ips": [
-      "84.201.161.127"
-    ],
-    "ip": "84.201.161.127"
-  },
-  {
     "hostname": "vkplay.live",
     "ips": [
       "89.221.236.4"
     ],
     "ip": "89.221.236.4"
-  },
-  {
-    "hostname": "vkplay.ru",
-    "ips": [
-      "95.163.61.43"
-    ],
-    "ip": "95.163.61.43"
-  },
-  {
-    "hostname": "vktech-static.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "vkuser.net",
@@ -14502,11 +8826,6 @@
       "95.213.37.126"
     ],
     "ip": "95.213.37.126"
-  },
-  {
-    "hostname": "vkuserlive.com",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "vkuserlive.net",
@@ -14590,20 +8909,6 @@
     "ip": "195.88.225.208"
   },
   {
-    "hostname": "vladikavkaz.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
-    "hostname": "vladimir.ru",
-    "ips": [
-      "178.210.74.11"
-    ],
-    "ip": "178.210.74.11"
-  },
-  {
     "hostname": "vladivostok.ru",
     "ips": [
       "37.200.76.142"
@@ -14611,37 +8916,11 @@
     "ip": "37.200.76.142"
   },
   {
-    "hostname": "vlb100.ru",
-    "ips": [
-      "87.236.16.177"
-    ],
-    "ip": "87.236.16.177"
-  },
-  {
-    "hostname": "vlbb.ru",
-    "ips": [
-      "158.160.218.165"
-    ],
-    "ip": "158.160.218.165"
-  },
-  {
-    "hostname": "vlg.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "vmailru.net",
     "ips": [
       "89.221.239.148"
     ],
     "ip": "89.221.239.148"
-  },
-  {
-    "hostname": "volganet.net",
-    "ips": [
-      "5.188.28.104"
-    ],
-    "ip": "5.188.28.104"
   },
   {
     "hostname": "volgograd.ru",
@@ -14658,11 +8937,6 @@
     "ip": "185.16.214.91"
   },
   {
-    "hostname": "voronezh.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "vrn.ru",
     "ips": [
       "94.141.32.31"
@@ -14670,44 +8944,11 @@
     "ip": "94.141.32.31"
   },
   {
-    "hostname": "vscale.blog",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
-    "hostname": "vscale.io",
-    "ips": [
-      "176.57.64.55"
-    ],
-    "ip": "176.57.64.55"
-  },
-  {
-    "hostname": "vscale.ru",
-    "ips": [
-      "85.119.149.23"
-    ],
-    "ip": "85.119.149.23"
-  },
-  {
     "hostname": "vsemrabota.ru",
     "ips": [
       "185.62.202.4"
     ],
     "ip": "185.62.202.4"
-  },
-  {
-    "hostname": "vtb-direct.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "vtb-grants.fut.ru",
-    "ips": [
-      "185.129.100.112"
-    ],
-    "ip": "185.129.100.112"
   },
   {
     "hostname": "vtb.com",
@@ -14740,11 +8981,6 @@
       "198.49.23.145"
     ],
     "ip": "198.49.23.144"
-  },
-  {
-    "hostname": "vyatka.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "waildberies.ru",
@@ -14806,23 +9042,6 @@
     "ip": "185.62.202.6"
   },
   {
-    "hostname": "wb-basket.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "wb-cloud.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "wb-sale.ru",
-    "ips": [
-      "5.23.51.23"
-    ],
-    "ip": "5.23.51.23"
-  },
-  {
     "hostname": "wb.am",
     "ips": [
       "185.138.253.40",
@@ -14877,31 +9096,11 @@
     "ip": "213.184.155.75"
   },
   {
-    "hostname": "wbbasket.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "wbcontent.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "wbdubna.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "wbkids.ru",
     "ips": [
       "185.62.202.4"
     ],
     "ip": "185.62.202.4"
-  },
-  {
-    "hostname": "wbmail.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "wbmotivator.ru",
@@ -14928,11 +9127,6 @@
       "213.184.155.68"
     ],
     "ip": "185.138.253.40"
-  },
-  {
-    "hostname": "wbrep.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "wbstatic.net",
@@ -14974,28 +9168,11 @@
     "ip": "213.184.159.5"
   },
   {
-    "hostname": "web-analytics.wildberries.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "webtypikon.ru",
-    "ips": [
-      "78.108.80.175"
-    ],
-    "ip": "78.108.80.175"
-  },
-  {
     "hostname": "webvisor.com",
     "ips": [
       "87.250.251.77"
     ],
     "ip": "87.250.251.77"
-  },
-  {
-    "hostname": "webvisor.org",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "weildberries.ru",
@@ -15060,27 +9237,6 @@
       "155.212.203.195"
     ],
     "ip": "155.212.203.195"
-  },
-  {
-    "hostname": "whitesaas.com",
-    "ips": [
-      "45.12.65.149"
-    ],
-    "ip": "45.12.65.149"
-  },
-  {
-    "hostname": "whoosh-bike.ru",
-    "ips": [
-      "185.215.4.20"
-    ],
-    "ip": "185.215.4.20"
-  },
-  {
-    "hostname": "whoosh.bike",
-    "ips": [
-      "185.129.100.112"
-    ],
-    "ip": "185.129.100.112"
   },
   {
     "hostname": "wibes.com",
@@ -15287,13 +9443,6 @@
     "ip": "194.1.214.251"
   },
   {
-    "hostname": "wildberries.uz",
-    "ips": [
-      "213.148.29.1"
-    ],
-    "ip": "213.148.29.1"
-  },
-  {
     "hostname": "wildberriess.ru",
     "ips": [
       "194.1.214.251"
@@ -15378,49 +9527,11 @@
     "ip": "194.1.214.251"
   },
   {
-    "hostname": "win-line.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "winelab.ru",
     "ips": [
       "178.248.238.7"
     ],
     "ip": "178.248.238.7"
-  },
-  {
-    "hostname": "wink.am",
-    "ips": [
-      "195.209.80.203",
-      "195.209.81.204",
-      "212.193.147.139",
-      "212.193.153.157",
-      "212.193.155.246"
-    ],
-    "ip": "195.209.80.203"
-  },
-  {
-    "hostname": "wink.ru",
-    "ips": [
-      "212.193.153.133",
-      "212.193.153.141",
-      "212.193.153.154",
-      "212.193.157.252",
-      "37.220.163.129",
-      "37.220.163.130",
-      "37.220.163.151",
-      "37.220.163.152",
-      "37.220.163.156",
-      "46.235.186.238",
-      "46.235.186.254",
-      "46.235.189.201",
-      "78.41.111.11",
-      "78.41.111.199",
-      "93.93.89.134",
-      "93.93.89.154"
-    ],
-    "ip": "212.193.153.133"
   },
   {
     "hostname": "winline.ru",
@@ -15459,11 +9570,6 @@
     "ip": "185.79.236.168"
   },
   {
-    "hostname": "www.asusrouter.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "www.kinopoisk.ru",
     "ips": [
       "213.180.199.9"
@@ -15476,17 +9582,12 @@
       "138.113.158.123",
       "153.43.159.17",
       "153.43.41.20",
-      "77.41.255.7"
+      "77.41.255.7",
+      "138.113.24.64",
+      "157.185.156.194",
+      "174.35.112.242"
     ],
     "ip": "138.113.158.123"
-  },
-  {
-    "hostname": "www.routerlogin.com",
-    "ips": [
-      "75.2.84.193",
-      "99.83.191.32"
-    ],
-    "ip": "75.2.84.193"
   },
   {
     "hostname": "www.tns-counter.ru",
@@ -15497,11 +9598,6 @@
     "ip": "194.226.130.227"
   },
   {
-    "hostname": "x5.ai",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "x5.com",
     "ips": [
       "85.10.159.177"
@@ -15509,31 +9605,11 @@
     "ip": "85.10.159.177"
   },
   {
-    "hostname": "x5.digital",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "x5.group",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "x5.media",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "x5.ru",
     "ips": [
       "91.206.100.17"
     ],
     "ip": "91.206.100.17"
-  },
-  {
-    "hostname": "x5.team",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "x5.tech",
@@ -15557,44 +9633,11 @@
     "ip": "91.206.100.36"
   },
   {
-    "hostname": "x5l.ru",
-    "ips": [
-      "188.72.103.101"
-    ],
-    "ip": "188.72.103.101"
-  },
-  {
-    "hostname": "x5media.ru",
-    "ips": [
-      "176.57.65.141"
-    ],
-    "ip": "176.57.65.141"
-  },
-  {
     "hostname": "x5paket.ru",
     "ips": [
       "193.232.108.16"
     ],
     "ip": "193.232.108.16"
-  },
-  {
-    "hostname": "x5q.ru",
-    "ips": [
-      "188.72.103.101"
-    ],
-    "ip": "188.72.103.101"
-  },
-  {
-    "hostname": "x5static.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "x5w.ru",
-    "ips": [
-      "95.181.182.182"
-    ],
-    "ip": "95.181.182.182"
   },
   {
     "hostname": "xapi.ozon.by",
@@ -15611,16 +9654,6 @@
       "185.73.195.108"
     ],
     "ip": "185.73.194.77"
-  },
-  {
-    "hostname": "xapi.ozon.com.by",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "xapi.ozon.com.kz",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "xapi.ozon.kz",
@@ -15645,14 +9678,6 @@
       "185.73.195.98"
     ],
     "ip": "185.73.195.97"
-  },
-  {
-    "hostname": "xlnk.ms",
-    "ips": [
-      "158.160.155.117",
-      "201.24.57.220"
-    ],
-    "ip": "158.160.155.117"
   },
   {
     "hostname": "xmail.ru",
@@ -15698,21 +9723,6 @@
     "ip": "178.237.20.20"
   },
   {
-    "hostname": "xn----7sbhmncai5a0arm7c1e.xn--p1ai",
-    "ips": [
-      "178.130.128.28"
-    ],
-    "ip": "178.130.128.28"
-  },
-  {
-    "hostname": "xn----8sbahiqzthbd0bn.xn--p1ai",
-    "ips": [
-      "185.73.193.68",
-      "185.73.194.82"
-    ],
-    "ip": "185.73.193.68"
-  },
-  {
     "hostname": "xn----8sbaroledu6bi7j.com",
     "ips": [
       "178.237.20.20"
@@ -15727,123 +9737,6 @@
     "ip": "178.237.20.20"
   },
   {
-    "hostname": "xn----8sbkfzespdwig.xn--p1ai",
-    "ips": [
-      "5.35.16.82"
-    ],
-    "ip": "5.35.16.82"
-  },
-  {
-    "hostname": "xn----8sbwjbxyd.xn--p1ai",
-    "ips": [
-      "178.130.128.54"
-    ],
-    "ip": "178.130.128.54"
-  },
-  {
-    "hostname": "xn----otbzjdu.xn--p1ai",
-    "ips": [
-      "87.236.16.23"
-    ],
-    "ip": "87.236.16.23"
-  },
-  {
-    "hostname": "xn--80a9a4b.xn--p1ai",
-    "ips": [
-      "178.177.13.149",
-      "188.162.60.210"
-    ],
-    "ip": "178.177.13.149"
-  },
-  {
-    "hostname": "xn--80aaafbpzn5blfby1p.xn--p1ai",
-    "ips": [
-      "51.250.123.126"
-    ],
-    "ip": "51.250.123.126"
-  },
-  {
-    "hostname": "xn--80aaeib8abrryx4k.xn--p1ai",
-    "ips": [
-      "51.250.123.126"
-    ],
-    "ip": "51.250.123.126"
-  },
-  {
-    "hostname": "xn--80aafgovrgbc7am.xn--p1ai",
-    "ips": [
-      "185.73.193.68",
-      "185.73.194.82"
-    ],
-    "ip": "185.73.193.68"
-  },
-  {
-    "hostname": "xn--80acbjgmges7ca.xn--p1ai",
-    "ips": [
-      "213.184.155.74",
-      "85.198.77.14",
-      "85.198.79.101"
-    ],
-    "ip": "213.184.155.74"
-  },
-  {
-    "hostname": "xn--80acbjgsdq2cl.xn--p1ai",
-    "ips": [
-      "213.184.155.74",
-      "85.198.77.14",
-      "85.198.79.101"
-    ],
-    "ip": "213.184.155.74"
-  },
-  {
-    "hostname": "xn--80acgfbsl1azdqr.xn--p1ai",
-    "ips": [
-      "194.213.117.42"
-    ],
-    "ip": "194.213.117.42"
-  },
-  {
-    "hostname": "xn--80adfddrquddgz.xn--p1ai",
-    "ips": [
-      "31.31.197.139"
-    ],
-    "ip": "31.31.197.139"
-  },
-  {
-    "hostname": "xn--80adxhks",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "xn--80aglfyfk.xn--p1ai",
-    "ips": [
-      "185.70.104.105"
-    ],
-    "ip": "185.70.104.105"
-  },
-  {
-    "hostname": "xn--80aglzei.xn--p1ai",
-    "ips": [
-      "185.70.104.105"
-    ],
-    "ip": "185.70.104.105"
-  },
-  {
-    "hostname": "xn--80aj3b.xn--p1ai",
-    "ips": [
-      "178.177.13.149",
-      "188.162.60.210"
-    ],
-    "ip": "178.177.13.149"
-  },
-  {
-    "hostname": "xn--80ajghhoc2aj1c8b.xn--p1ai",
-    "ips": [
-      "95.129.236.157"
-    ],
-    "ip": "95.129.236.157"
-  },
-  {
     "hostname": "xn--80aqcf7a6do.com",
     "ips": [
       "178.237.20.20"
@@ -15851,195 +9744,11 @@
     "ip": "178.237.20.20"
   },
   {
-    "hostname": "xn--80arpq.xn--p1ai",
-    "ips": [
-      "178.177.13.149",
-      "188.162.60.210"
-    ],
-    "ip": "178.177.13.149"
-  },
-  {
-    "hostname": "xn--80asehdb",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "xn--80asgb.xn--p1ai",
-    "ips": [
-      "185.180.201.1",
-      "89.221.239.1",
-      "90.156.232.4"
-    ],
-    "ip": "185.180.201.1"
-  },
-  {
-    "hostname": "xn--80aswg",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "xn--90ab.com",
     "ips": [
       "194.1.214.251"
     ],
     "ip": "194.1.214.251"
-  },
-  {
-    "hostname": "xn--90ab2c.xn--p1ai",
-    "ips": [
-      "195.242.82.13",
-      "195.242.83.13"
-    ],
-    "ip": "195.242.82.13"
-  },
-  {
-    "hostname": "xn--90absjljw3g.xn--p1ai",
-    "ips": [
-      "91.218.230.232"
-    ],
-    "ip": "91.218.230.232"
-  },
-  {
-    "hostname": "xn--90aefb9d.xn--p1ai",
-    "ips": [
-      "193.168.47.254"
-    ],
-    "ip": "193.168.47.254"
-  },
-  {
-    "hostname": "xn--90aifd0az.shop",
-    "ips": [
-      "194.67.71.111"
-    ],
-    "ip": "194.67.71.111"
-  },
-  {
-    "hostname": "xn--90aifd0azb.xn--p1acf",
-    "ips": [
-      "194.67.71.143"
-    ],
-    "ip": "194.67.71.143"
-  },
-  {
-    "hostname": "xn--90aivcdt6dxbc.xn--p1ai",
-    "ips": [
-      "185.169.155.16"
-    ],
-    "ip": "185.169.155.16"
-  },
-  {
-    "hostname": "xn--b1aechhj6bof8g5a.site",
-    "ips": [
-      "31.31.205.163"
-    ],
-    "ip": "31.31.205.163"
-  },
-  {
-    "hostname": "xn--b1afabzvcegckfhg.xn--p1ai",
-    "ips": [
-      "92.50.233.170"
-    ],
-    "ip": "92.50.233.170"
-  },
-  {
-    "hostname": "xn--b1agatafrepfl.xn--p1ai",
-    "ips": [
-      "185.70.104.105"
-    ],
-    "ip": "185.70.104.105"
-  },
-  {
-    "hostname": "xn--b1agpaeoen.xn--p1ai",
-    "ips": [
-      "185.70.104.105"
-    ],
-    "ip": "185.70.104.105"
-  },
-  {
-    "hostname": "xn--b1agzk.xn--p1ai",
-    "ips": [
-      "185.70.104.105"
-    ],
-    "ip": "185.70.104.105"
-  },
-  {
-    "hostname": "xn--b1agzk9c.xn--p1ai",
-    "ips": [
-      "185.70.104.105"
-    ],
-    "ip": "185.70.104.105"
-  },
-  {
-    "hostname": "xn--c1acbl2abdlkab1og.xn--p1ai",
-    "ips": [
-      "194.190.139.72"
-    ],
-    "ip": "194.190.139.72"
-  },
-  {
-    "hostname": "xn--c1avg",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "xn--d1abkf4ap.fun",
-    "ips": [
-      "194.67.71.72"
-    ],
-    "ip": "194.67.71.72"
-  },
-  {
-    "hostname": "xn--d1acchc3adyj9k.xn--p1ai",
-    "ips": [
-      "31.129.32.242"
-    ],
-    "ip": "31.129.32.242"
-  },
-  {
-    "hostname": "xn--d1acj3b",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "xn--d1acpjx3f.xn--p1ai",
-    "ips": [
-      "213.180.204.242"
-    ],
-    "ip": "213.180.204.242"
-  },
-  {
-    "hostname": "xn--e1adjldbbpv.xn--90ais",
-    "ips": [
-      "185.99.142.184",
-      "185.99.142.185"
-    ],
-    "ip": "185.99.142.184"
-  },
-  {
-    "hostname": "xn--e1aigb.xn--p1ai",
-    "ips": [
-      "185.180.201.1",
-      "89.221.239.1",
-      "90.156.232.4"
-    ],
-    "ip": "185.180.201.1"
-  },
-  {
-    "hostname": "xn--h1ao.site",
-    "ips": [
-      "194.67.71.39"
-    ],
-    "ip": "194.67.71.39"
-  },
-  {
-    "hostname": "xn--p1acf",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "xn--p1ai",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "xray.mail.ru",
@@ -16076,18 +9785,6 @@
     "ip": "87.250.250.50"
   },
   {
-    "hostname": "yads.tech",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "yaklass.ru",
-    "ips": [
-      "109.238.88.251"
-    ],
-    "ip": "109.238.88.251"
-  },
-  {
     "hostname": "yakutia.ru",
     "ips": [
       "62.33.246.87"
@@ -16109,26 +9806,11 @@
     "ip": "91.242.171.7"
   },
   {
-    "hostname": "yandex",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "yandex-ad.cn",
     "ips": [
       "213.180.204.50"
     ],
     "ip": "213.180.204.50"
-  },
-  {
-    "hostname": "yandex-bank.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "yandex-metrica.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "yandex-team.com",
@@ -16294,11 +9976,6 @@
     "ip": "213.180.204.242"
   },
   {
-    "hostname": "yandex.kg",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "yandex.kz",
     "ips": [
       "45.138.0.2"
@@ -16391,18 +10068,6 @@
     "ip": "5.255.255.77"
   },
   {
-    "hostname": "yandex.st",
-    "ips": [
-      "37.9.64.225"
-    ],
-    "ip": "37.9.64.225"
-  },
-  {
-    "hostname": "yandex.sx",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "yandex.taxi",
     "ips": [
       "87.250.250.8"
@@ -16471,19 +10136,6 @@
     "ip": "213.180.193.90"
   },
   {
-    "hostname": "yandexcloud.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "yandexcom.net",
-    "ips": [
-      "35.71.159.45",
-      "75.2.53.3"
-    ],
-    "ip": "35.71.159.45"
-  },
-  {
     "hostname": "yandexdataschool.com",
     "ips": [
       "5.45.196.232"
@@ -16498,14 +10150,6 @@
     "ip": "5.45.196.232"
   },
   {
-    "hostname": "yandexgo.com",
-    "ips": [
-      "35.71.181.51",
-      "75.2.68.44"
-    ],
-    "ip": "35.71.181.51"
-  },
-  {
     "hostname": "yandexlyceum.ru",
     "ips": [
       "5.45.196.232"
@@ -16513,24 +10157,11 @@
     "ip": "5.45.196.232"
   },
   {
-    "hostname": "yandexmetrica.com",
-    "ips": [],
-    "ip": ""
-  },
-  {
     "hostname": "yandexwebcache.net",
     "ips": [
       "213.180.193.145"
     ],
     "ip": "213.180.193.145"
-  },
-  {
-    "hostname": "yango-ads.com",
-    "ips": [
-      "199.60.103.136",
-      "199.60.103.36"
-    ],
-    "ip": "199.60.103.136"
   },
   {
     "hostname": "yango-b2b.com",
@@ -16550,179 +10181,11 @@
     "ip": "132.243.82.52"
   },
   {
-    "hostname": "yango.africa",
-    "ips": [
-      "15.197.233.36",
-      "76.223.71.32"
-    ],
-    "ip": "15.197.233.36"
-  },
-  {
-    "hostname": "yango.ao",
-    "ips": [
-      "15.197.233.36",
-      "76.223.71.32"
-    ],
-    "ip": "15.197.233.36"
-  },
-  {
-    "hostname": "yango.bh",
-    "ips": [
-      "15.197.233.36",
-      "76.223.71.32"
-    ],
-    "ip": "15.197.233.36"
-  },
-  {
-    "hostname": "yango.co.il",
-    "ips": [
-      "15.197.233.36",
-      "76.223.71.32"
-    ],
-    "ip": "15.197.233.36"
-  },
-  {
-    "hostname": "yango.com",
-    "ips": [
-      "15.197.233.36",
-      "76.223.71.32"
-    ],
-    "ip": "15.197.233.36"
-  },
-  {
-    "hostname": "yango.fi",
-    "ips": [
-      "15.197.233.36",
-      "76.223.71.32"
-    ],
-    "ip": "15.197.233.36"
-  },
-  {
-    "hostname": "yango.qa",
-    "ips": [
-      "15.197.233.36",
-      "76.223.71.32"
-    ],
-    "ip": "15.197.233.36"
-  },
-  {
-    "hostname": "yango.taxi",
-    "ips": [
-      "15.197.233.36",
-      "76.223.71.32"
-    ],
-    "ip": "15.197.233.36"
-  },
-  {
-    "hostname": "yango.tech",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "yangofellowship.com",
-    "ips": [
-      "15.197.233.36",
-      "76.223.71.32"
-    ],
-    "ip": "15.197.233.36"
-  },
-  {
-    "hostname": "yap.ru",
-    "ips": [
-      "31.172.76.104",
-      "31.172.76.118",
-      "31.172.76.178",
-      "31.172.76.191"
-    ],
-    "ip": "31.172.76.104"
-  },
-  {
-    "hostname": "yapfiles.ru",
-    "ips": [
-      "103.228.170.122"
-    ],
-    "ip": "103.228.170.122"
-  },
-  {
-    "hostname": "yaplakal.com",
-    "ips": [
-      "5.187.1.122"
-    ],
-    "ip": "5.187.1.122"
-  },
-  {
     "hostname": "yaroslavl.ru",
     "ips": [
       "217.15.134.80"
     ],
     "ip": "217.15.134.80"
-  },
-  {
-    "hostname": "yastat.net",
-    "ips": [
-      "37.9.64.225"
-    ],
-    "ip": "37.9.64.225"
-  },
-  {
-    "hostname": "yastatic-net.ru",
-    "ips": [
-      "37.9.64.225"
-    ],
-    "ip": "37.9.64.225"
-  },
-  {
-    "hostname": "yastatic.net",
-    "ips": [
-      "37.9.64.225"
-    ],
-    "ip": "37.9.64.225"
-  },
-  {
-    "hostname": "yb-payment.ru",
-    "ips": [
-      "213.165.196.135",
-      "213.165.196.237"
-    ],
-    "ip": "213.165.196.135"
-  },
-  {
-    "hostname": "yccdn-test.cdn.yandex.net",
-    "ips": [
-      "188.72.103.4"
-    ],
-    "ip": "188.72.103.4"
-  },
-  {
-    "hostname": "yccdn.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "yclients.com",
-    "ips": [
-      "109.238.90.138"
-    ],
-    "ip": "109.238.90.138"
-  },
-  {
-    "hostname": "ydb.tech",
-    "ips": [
-      "185.206.167.37"
-    ],
-    "ip": "185.206.167.37"
-  },
-  {
-    "hostname": "yndx.net",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "yoobusiness.ru",
-    "ips": [
-      "185.129.100.112"
-    ],
-    "ip": "185.129.100.112"
   },
   {
     "hostname": "yookassa.ru",
@@ -16759,28 +10222,18 @@
   {
     "hostname": "youla.io",
     "ips": [
-      "95.163.61.105"
+      "95.163.61.105",
+      "185.180.201.252"
     ],
     "ip": "95.163.61.105"
   },
   {
     "hostname": "youla.ru",
     "ips": [
-      "95.163.61.105"
+      "95.163.61.105",
+      "185.180.201.252"
     ],
     "ip": "95.163.61.105"
-  },
-  {
-    "hostname": "yourgood.app",
-    "ips": [
-      "176.57.65.16"
-    ],
-    "ip": "176.57.65.16"
-  },
-  {
-    "hostname": "yuzhno-sakhalinsk.ru",
-    "ips": [],
-    "ip": ""
   },
   {
     "hostname": "zabedu.ru",
@@ -16788,13 +10241,6 @@
       "95.189.97.10"
     ],
     "ip": "95.189.97.10"
-  },
-  {
-    "hostname": "zapishu.me",
-    "ips": [
-      "89.110.99.74"
-    ],
-    "ip": "89.110.99.74"
   },
   {
     "hostname": "zarplata.ru",
@@ -16812,55 +10258,10 @@
     "ip": "178.19.246.107"
   },
   {
-    "hostname": "zdravcity.ru",
-    "ips": [
-      "185.178.208.215"
-    ],
-    "ip": "185.178.208.215"
-  },
-  {
-    "hostname": "zenit-card.ru",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "zenit.ru",
-    "ips": [
-      "185.71.64.169"
-    ],
-    "ip": "185.71.64.169"
-  },
-  {
     "hostname": "ziraatbank.ru",
     "ips": [
       "195.177.207.207"
     ],
     "ip": "195.177.207.207"
-  },
-  {
-    "hostname": "zte.home",
-    "ips": [],
-    "ip": ""
-  },
-  {
-    "hostname": "zub.ru",
-    "ips": [
-      "95.129.232.55"
-    ],
-    "ip": "95.129.232.55"
-  },
-  {
-    "hostname": "zvuk-b2b.com",
-    "ips": [
-      "185.215.4.42"
-    ],
-    "ip": "185.215.4.42"
-  },
-  {
-    "hostname": "zvuk.com",
-    "ips": [
-      "91.221.164.24"
-    ],
-    "ip": "91.221.164.24"
   }
 ]
